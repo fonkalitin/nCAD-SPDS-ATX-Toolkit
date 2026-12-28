@@ -116,12 +116,12 @@
     },
     {
       "path": "PRPR_APISTART_NC/PRPR_APISTART_NC.csproj",
-      "sha256": "37dc4abffa61ecbc49dbdf6158482d60f86294fcfa2793021c78339064837640",
+      "sha256": "66d34dd8545037393167cc1aec63e1072158791d5baa37387ddb570d1db6ef46",
       "origin": "authored_product_content"
     },
     {
       "path": "PRPR_APISTART_NC/README.md",
-      "sha256": "4286b7630243e4c9fdd1026ebc9738b2a9bf69420da77d7c5e049cc2dccd7330",
+      "sha256": "9b0c956afa0dfdb9982df2d9c9a90b18b9c9d0b66389edf44b194b6d3302aa7e",
       "origin": "authored_product_content"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "path": "PRPR_APISTART_NC/src/Commands.cs",
-      "sha256": "eacfdda3e2ab3894e12346dd94b769d8e08bf15666d77e16596cda27634fa9d8",
+      "sha256": "32ab630824cff3f2b846b7c295335a53cf5a11051fbafedb481e1b0ed070de73",
       "origin": "authored_product_content"
     },
     {
@@ -206,7 +206,7 @@
     },
     {
       "path": "PRPR_APISTART_NC/src/Json.cs",
-      "sha256": "196952437753aa186dfaf819e7db9f36be1c38c400c4c3490adf8388ee26f2ee",
+      "sha256": "e8d0b04bc691365bd9597a12523f3a09c7a5e76c57116d88b23f42436c2ff1e5",
       "origin": "authored_product_content"
     },
     {
@@ -246,7 +246,7 @@
     },
     {
       "path": "PRPR_APISTART_NC/src/ObjectReader.cs",
-      "sha256": "1bbeb86886a45767ef59e35defaeaaecf80e77945c5d829ca0bca6f13eab8e89",
+      "sha256": "f34479b42b9fc5a76148285facbac5dfa4b9a56f8cc4a40dcc62e7279c3c581c",
       "origin": "authored_product_content"
     },
     {
@@ -291,7 +291,7 @@
     },
     {
       "path": "PRPR_APISTART_NC/src/TableCells.cs",
-      "sha256": "922c836328b34dbb0adef24bf3acd8c5699d86cc6880e54ac434b8029cb739df",
+      "sha256": "0b880259c2d797d13a6163df0cf426316dfc1ea082a32d457aa3a4f675d4ea35",
       "origin": "authored_product_content"
     },
     {
@@ -306,7 +306,7 @@
     },
     {
       "path": "PRPR_APISTART_NC/tools/prpr_nc_graph.py",
-      "sha256": "74ffc0082e7efb80dd7e913882362b11d50863760a32526bb64ba616dec2861a",
+      "sha256": "15898c61104bab5b101cfc0cd41f30a0bc22bdf961ab18a0249f92e861dbb3ff",
       "origin": "authored_product_content"
     },
     {
@@ -421,7 +421,7 @@
     },
     {
       "path": "docs/review-2026-12-28/MCP_AUDIT.md",
-      "sha256": "f4618b08dc6e9da0de23e79194db1e91f894ca705d0fa85f8b33d50a2ead1b0f",
+      "sha256": "a7b12fbdb0833fee9809f8d002bf7b319f67d448744c8c60e46a68ff78bb1742",
       "origin": "authored_product_content"
     },
     {
@@ -2011,7 +2011,7 @@
     },
     {
       "path": "knowledge/atx/textbook/atx_agent_textbook.json",
-      "sha256": "43fc80acc998c8f0fbf6f047c766ae7c3d47f87691f70dab1b541f95a446b09d",
+      "sha256": "93388f9267ef5e08baba7e8daa83adba0cd4cf0a8ef936e16df06feb6a2888fa",
       "origin": "authored_knowledge"
     },
     {
@@ -2131,7 +2131,7 @@
     },
     {
       "path": "skills/blocks-fields-markers/references/05-mcdi-autocalc-forms.md",
-      "sha256": "5cae0c7858ab02c7927c5865a2fd939997b3605ab0c4f6bb76c5618a55fc1146",
+      "sha256": "69c8ebc080db0986caab66fbd169a24cc8a2c4299eb386e9b332d4a7b7f43c5c",
       "origin": "authored_skill"
     },
     {
@@ -2186,7 +2186,7 @@
     },
     {
       "path": "tests/test_public_hygiene.py",
-      "sha256": "f5360cb3ee48ce22e3df97c873f48bc289b424478f5cffdb40bd23643a3c985a",
+      "sha256": "32f56ee4605c498392755111076b617c08cf6e6995453eba9461c19169c997bf",
       "origin": "authored_product_content"
     },
     {
