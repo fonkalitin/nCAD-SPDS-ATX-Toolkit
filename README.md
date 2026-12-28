@@ -18,7 +18,7 @@
 | [SVP_2TT_PT_LS](examples/svp/svp_2tt_pt_ls/README.md) | TE101/TE102 → TT101/TT102 через JBAI101; PT201 и LS301 напрямую |
 | [SVP_2FT_LT_TT](examples/svp/svp_2ft_lt_tt/README.md) | FT101/FT102 через JBAI101; TE101 → TT101 и LT201 напрямую |
 
-Каждый пример содержит исходный состав, DXF листа A2 и, где удалось снять превью, PNG. Штамп в этих листах учебный: `XXXX-XX-АТХ2`.
+Каждый пример содержит исходный состав, DXF листа A2 и PNG-превью. Штамп в этих листах учебный: `XXXX-XX-АТХ2`.
 
 Навык чтения и постановки такой задачи: [skills/svp-wiring-scheme/SKILL.md](skills/svp-wiring-scheme/SKILL.md). Правила графики: [knowledge/svp-sheet-rules.md](knowledge/svp-sheet-rules.md).
 
