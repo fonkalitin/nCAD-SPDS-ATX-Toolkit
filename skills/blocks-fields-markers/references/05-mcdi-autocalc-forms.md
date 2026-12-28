@@ -38,7 +38,7 @@
   ```csharp
   Connection conn = new Connection();
   Folder root = conn.GetRoot();
-  Folder target = root.GetSubFolder("PROMPROEKTOR") ?? root.CreateSubFolder("PROMPROEKTOR");
+  Folder target = root.GetSubFolder(folderName) ?? root.CreateSubFolder(folderName);
   target.Import(mcdiFilePath);
   ```
   Конфиг `prPr_DBConfig.ini` (`[MCDI_N]`, `[dbStructure]`, `[spdsDB]`); шаблон

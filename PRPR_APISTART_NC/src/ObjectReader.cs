@@ -1,5 +1,5 @@
 // Ядро реверс-инжиниринга: перечисление, классификация и чтение объектов DWG.
-// Видит объекты PROM (McParametricObject/CustomEntity), штатные СПДС
+// Видит параметрические и пользовательские объекты, штатные СПДС
 // (McUMarker/McTable/McGroup/McFormat) и обычные примитивы (McEntity).
 //
 // Уверенные вызовы SDK — напрямую; НЕуверенные сигнатуры (bounds, ReferenceItems,
@@ -33,7 +33,7 @@ namespace SpdsApiNc
             var ids = new List<McObjectId>();
             try
             {
-                // Прямой паттерн PROM PromProektorApi.FindObjects (Multicad.DatabaseServices.ObjectFilter):
+                // Прямой обход через Multicad.DatabaseServices.ObjectFilter:
                 ObjectFilter filter = ObjectFilter.Create();
                 filter.AllObjects = true;                 // все типы; область по умолчанию — текущий лист
                 if (wholeDocument)
@@ -798,7 +798,7 @@ namespace SpdsApiNc
         }
 
         // ---- Таблица: ячейки ----------------------------------------------------
-        // Канон PROM: McTable.Rows.Count / Columns.Count + GetCellText / GetCellFormula / GetCellValue.
+        // Канон чтения таблицы: McTable.Rows.Count / Columns.Count + GetCellText / GetCellFormula / GetCellValue.
         // Старые RowCount/Cell() на СПДС-таблицах дают 0 — отсюда пустой снимок.
         public static Dictionary<string, object> ReadTable(McObjectId id)
         {

@@ -1,13 +1,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <!--
-    PRPR_APISTART_NC — автономный плагин nanoCAD (Multicad .NET): HTTP-API чтения СПДС и типизированной вставки ATX-схем через загруженный PRPR_ATX. НЕ зависит от ПромПроектора.
-    Видит и объекты PROM (McParametricObject/CustomEntity), и штатные объекты
-    СПДС (McUMarker, McTable, McGroup, McFormat), и обычные примитивы (McEntity).
+    PRPR_APISTART_NC — автономный плагин nanoCAD (Multicad .NET): HTTP-API чтения СПДС и типизированной вставки ATX-схем через загруженный PRPR_ATX.
+    Видит параметрические и пользовательские объекты, штатные объекты
+    СПДС (McUMarker, McTable, McGroup, McFormat) и обычные примитивы (McEntity).
 
-    Сборка (Visual Studio MSBuild, НЕ dotnet build — COM/SDK nanoCAD):
-      путь к SDK задаётся свойством NanocadSdk (по умолчанию — SDK 26.0 из репо PROM).
-      Переопределить: /p:NanocadSdk="C:\...\include-x64"
+    Сборка: путь к управляемым DLL nanoCAD задаётся свойством NanocadSdk.
+      По умолчанию — bin_nPlat установленного nanoCAD x64 26.0.
+      Переопределить: /p:NanocadSdk="C:\Program Files\Nanosoft\nanoCAD x64 26.0\bin_nPlat"
   -->
 
   <PropertyGroup>
@@ -25,7 +25,7 @@
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
     <!-- Путь к управляемым DLL SDK nanoCAD (reference-only, в выход не копируются). -->
-    <NanocadSdk Condition="'$(NanocadSdk)'==''">$(MSBuildThisFileDirectory)..\..\_MAIN_FullStack_\PROM_PROEKTOR\SDK 26.0\include-x64</NanocadSdk>
+    <NanocadSdk Condition="'$(NanocadSdk)'==''">C:\Program Files\Nanosoft\nanoCAD x64 26.0\bin_nPlat</NanocadSdk>
   </PropertyGroup>
 
   <ItemGroup>
@@ -40,7 +40,7 @@
     <Reference Include="hostdbmgd">      <HintPath>$(NanoCadHostBin)\hostdbmgd.dll</HintPath>      <Private>false</Private></Reference>
   </ItemGroup>
 
-  <!-- System.Text.Json не используем (конфликт версий с рантаймом nanoCAD, см. PROM CLAUDE.md).
+  <!-- System.Text.Json не используем (конфликт версий с рантаймом nanoCAD).
        JSON сериализуем вручную минимальным писателем (Json.cs). -->
 
   <!-- dist/ — актуальная DLL для NETLOAD. Не зависит от bin/ (часто залочен nanoCAD). -->

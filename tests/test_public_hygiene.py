@@ -12,7 +12,8 @@ FORBIDDEN = re.compile(
     r"2012-01900|222994|20237|"
     r"Резервуар №|Гидрозатвор Г-1|ПНМ[12]|Н-218|\b0301\b|"
     r"C:\\\\Users|C:/Users|D:\\\\_WORK|D:/_WORK|vbaProject|20285|20431|20543|"
-    r"\bОЛ[0-9]?\b|служебная_книга",
+    r"\bОЛ[0-9]?\b|служебная_книга|"
+    r"_MAIN_FullStack_|PROM_PROEKTOR|ПромПроектор|PROMPROEKTOR|PromProektor",
     re.I,
 )
 SCAN_DIRS = ("knowledge", "docs", "skills", "examples", "tools")
@@ -36,6 +37,28 @@ class PublicHygieneTest(unittest.TestCase):
                 match = FORBIDDEN.search(text)
                 if match:
                     hits.append(f"{path.relative_to(ROOT)}: {match.group(0)}")
+        self.assertEqual(hits, [])
+
+    def test_public_sources_have_no_neighbor_sdk_paths(self):
+        banned = re.compile(
+            r"_MAIN_FullStack_|PROM_PROEKTOR|ПромПроектор|PROMPROEKTOR|PromProektor|"
+            r"SDK 26\.0[/\\]include-x6",
+            re.I,
+        )
+        hits = []
+        skip = {".git", "__pycache__", "runtime"}
+        exts = {".md", ".json", ".py", ".txt", ".csv", ".xml", ".yml", ".cs", ".csproj", ".ps1", ".props", ".targets"}
+        for path in ROOT.rglob("*"):
+            if not path.is_file() or path.suffix.lower() not in exts:
+                continue
+            if any(part in skip for part in path.parts):
+                continue
+            if path.name == "test_public_hygiene.py":
+                continue
+            text = path.read_text(encoding="utf-8", errors="ignore")
+            match = banned.search(text)
+            if match:
+                hits.append(f"{path.relative_to(ROOT)}: {match.group(0)}")
         self.assertEqual(hits, [])
 
     def test_public_tree_has_no_macro_containers(self):

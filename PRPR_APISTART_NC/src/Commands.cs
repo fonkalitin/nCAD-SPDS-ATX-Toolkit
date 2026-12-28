@@ -1,5 +1,5 @@
 // Команды nanoCAD: запуск/остановка API реверс-инжиниринга объектов СПДС.
-// Независимы от ПромПроектора. CommandFlags: NoCheck | NoPrefix (правило платформы).
+// CommandFlags: NoCheck | NoPrefix (правило платформы).
 using System;
 using Multicad.Runtime;
 using HostMgd.ApplicationServices;   // Application.ShowAlertDialog / Editor

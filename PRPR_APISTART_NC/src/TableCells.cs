@@ -286,7 +286,7 @@ namespace SpdsApiNc
 
         /// <summary>
         /// POST /api/reportPreset {id, ids:[...]} — отчёт собирает ТОЛЬКО указанные объекты.
-        /// Канон PROM_PROEKTOR (docs/PATTERNS.md): TryModify → для каждой ReportSource-строки
+        /// Канон пересборки отчёта: TryModify → для каждой ReportSource-строки
         /// filter.AreaForSearch = SelectionPreset, filter.SelectionPreset = List&lt;McObjectId&gt;,
         /// затем регенерация (AfterAdd/BeforeAdd + McObjectManager.UpdateAll).
         /// </summary>

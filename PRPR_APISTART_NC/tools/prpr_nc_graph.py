@@ -5,7 +5,7 @@ prpr_nc_graph.py — снятие графа объектов СПДС чере�
 
 Клиент под API ЭТОГО плагина (порт 8732): getObject отдаёт bounds + properties +
 connected одним вызовом; connected[*] = {Source, Target, ClassID, to}.
-(Для API ПромПроектора 8731 — отдельный prpr_api_dump.py в migration/tools.)
+Клиент работает только с API этого плагина.
 
 Предусловие: чертёж открыт в nanoCAD, NETLOAD плагина, выполнена PRPR_APISTART_NC.
 

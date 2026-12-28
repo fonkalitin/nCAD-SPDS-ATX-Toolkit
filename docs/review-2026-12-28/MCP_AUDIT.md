@@ -13,7 +13,7 @@
 | MCP-05 / P1 | [ApiServer.cs](../../PRPR_APISTART_NC/src/ApiServer.cs):525–562, особенно new byte[len]:553; HandleClient не задаёт ReadTimeout | Размер тела нативного HTTP не ограничен, неполное тело допускается до JSON parse; зависшие клиенты занимают потоки. Ограничить длину, время чтения, число клиентов, отклонять неполные заголовки/тело. |
 | MCP-06 / P1 | [gateway_http.py](../../tools/nanocad-combine/gateway_http.py):112–114 и обработчик исключений в конце do_POST | JSON params=[1] проходит проверку верхнего dict, затем вызывает AttributeError, который обработчик не ловит. Валидировать envelope, params и arguments; возвращать корректную ошибку JSON-RPC, не разрывать соединение без ответа. |
 | MCP-07 / P2 | [setup.ps1](../../setup.ps1):7,10,18 | Проверяется наличие python, но не версия, x64, tkinter; SDK ставится по плавающему каналу, Python зависимости без lock. Зафиксировать поддерживаемые версии и lock, проверять prerequisites до установки. |
-| MCP-08 / P2 | [PRPR_APISTART_NC.csproj](../../PRPR_APISTART_NC/PRPR_APISTART_NC.csproj): комментарий и default NanocadSdk указывают PROM_PROEKTOR, предписывают MSBuild; [build.ps1](../../build.ps1) реально использует dotnet build и bin_nPlat | Каноническая сборка через build.ps1 автономна относительно PROM, но самостоятельный build csproj зависит от соседнего репозитория. Согласовать defaults/README и выдавать понятную ошибку SDK. |
+| MCP-08 / P2 | [PRPR_APISTART_NC.csproj](../../PRPR_APISTART_NC/PRPR_APISTART_NC.csproj): default NanocadSdk должен указывать на установленный nanoCAD `bin_nPlat`; [build.ps1](../../build.ps1) уже собирает через dotnet build и этот каталог | Каноническая сборка через build.ps1 автономна. Согласовать defaults/README и выдавать понятную ошибку, если SDK не найден. |
 
 ## Что уже сделано хорошо
 
@@ -56,7 +56,7 @@
 
 1. Добавить prerequisites checker Python/архитектуры/tkinter/nanoCAD bin/bin_nPlat; lock Python и фиксированную SDK версию.
 2. Документировать внешний бинарный CAD bridge: версия, происхождение, лицензия, checksum, политика обновления; он остаётся внешней зависимостью, а не собственным исходным мостом.
-3. Убрать PROM default из csproj либо заменить обязательным явным свойством. Каноническая точка входа сборки — build.ps1.
+3. Default NanocadSdk в csproj указывает на установленный nanoCAD. Каноническая точка входа сборки — build.ps1.
 4. Приёмка в чистом каталоге без соседних репозиториев и старого runtime: setup, build, все offline тесты, handshake всех доступных адаптеров. Отдельно живой smoke на новой копии DWG.
 
 ### M5 — каталог возможностей (P2)

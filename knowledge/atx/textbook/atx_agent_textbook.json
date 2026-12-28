@@ -8537,7 +8537,7 @@
         "Диалоги: `ShowForm(\"Form1\")`, `UniDialog(DBFLD, ..., VFLD, ..., BFLD, ..., RADIO, ...)`,",
         "Экспорт в отчёты: `export, \"04.01. ...\"`, `export_table1, \"...\"` и др.",
         "Импорт MCDI в runtime (.NET):",
-        "Folder target = root.GetSubFolder(\"PROMPROEKTOR\") ?? root.CreateSubFolder(\"PROMPROEKTOR\");",
+        "Folder target = root.GetSubFolder(folderName) ?? root.CreateSubFolder(folderName);",
         "Конфиг `prPr_DBConfig.ini` (`[MCDI_N]`, `[dbStructure]`, `[spdsDB]`); шаблон",
         "`nCAD-SPDS-ATX/templates/07_MCDI_Database_Import.cs`.",
         "Богатый корпус: `_MCDI_ObjectCode/00_docs/SPDS_MCDI_SCRIPT_GUIDE.md` (23 раздела),",

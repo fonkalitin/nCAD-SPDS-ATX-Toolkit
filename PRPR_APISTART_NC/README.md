@@ -1,9 +1,9 @@
 # PRPR_APISTART_NC — автономный API реверс-инжиниринга объектов СПДС из DWG
 
 Независимый плагин **nanoCAD** (Multicad .NET 6, x64), поднимающий HTTP-API для чтения
-объектов из **любого** открытого чертежа. **Не зависит от ПромПроектора**.
+объектов из **любого** открытого чертежа.
 
-Видит: PROM CustomEntity / Parametric, штатные СПДС (`McUMarker`, `McTable`, `McGroup`, …),
+Видит: пользовательские и параметрические объекты, штатные СПДС (`McUMarker`, `McTable`, `McGroup`, …),
 обычные `McEntity`. Включая **GeometryCache** (`/api/getGeometry`).
 
 ## Загрузка
@@ -78,7 +78,7 @@ dotnet build PRPR_APISTART_NC.csproj -c Release -p:Platform=x64
 copy bin\x64\Release\PRPR_APISTART_NC.dll dist\
 ```
 
-SDK: `NanocadSdk` → `..\..\_MAIN_FullStack_\PROM_PROEKTOR\SDK 26.0\include-x64`.
+SDK: `NanocadSdk` → `C:\Program Files\Nanosoft\nanoCAD x64 26.0\bin_nPlat`.
 
 ## Клиент геометрии
 
