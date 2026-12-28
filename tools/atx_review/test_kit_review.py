@@ -45,13 +45,13 @@ class WordingTests(unittest.TestCase):
 
 
 class CableSumTests(unittest.TestCase):
-    def test_scheme_matches_bom_and_soi(self):
+    def test_scheme_matches_bom_and_so(self):
         payload = json.loads((ETALON / "cable_sums.json").read_text(encoding="utf-8"))
         result = compare_cable_sums(payload)
         blue = next(row for row in result["rows"] if row["mark"].endswith("2х2х1,0 (Синий)"))
         self.assertEqual(blue["scheme_m"], 470)
         self.assertEqual(blue["bom_m"], 470)
-        self.assertEqual(blue["soi_m"], 470)
+        self.assertEqual(blue["so_m"], 470)
 
 
 class RenderTests(unittest.TestCase):

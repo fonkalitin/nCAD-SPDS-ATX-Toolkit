@@ -20,8 +20,8 @@ def sum_by_mark(rows: list[dict[str, Any]]) -> dict[str, float]:
 def compare_cable_sums(payload: dict[str, Any]) -> dict[str, Any]:
     scheme = sum_by_mark(payload.get("scheme") or [])
     bom = sum_by_mark(payload.get("bom") or [])
-    soi = {_norm_mark(mark): float(length) for mark, length in (payload.get("soi") or {}).items()}
-    marks = sorted(set(scheme) | set(bom) | set(soi))
+    so = {_norm_mark(mark): float(length) for mark, length in (payload.get("so") or {}).items()}
+    marks = sorted(set(scheme) | set(bom) | set(so))
     rows = []
     mismatches = []
     for mark in marks:
@@ -29,21 +29,21 @@ def compare_cable_sums(payload: dict[str, Any]) -> dict[str, Any]:
             "mark": mark,
             "scheme_m": scheme.get(mark, 0.0),
             "bom_m": bom.get(mark, 0.0),
-            "soi_m": soi.get(mark, 0.0),
+            "so_m": so.get(mark, 0.0),
         }
-        item["scheme_eq_soi"] = item["scheme_m"] == item["soi_m"]
-        item["bom_eq_soi"] = item["bom_m"] == item["soi_m"]
+        item["scheme_eq_so"] = item["scheme_m"] == item["so_m"]
+        item["bom_eq_so"] = item["bom_m"] == item["so_m"]
         item["scheme_eq_bom"] = item["scheme_m"] == item["bom_m"]
         rows.append(item)
-        if not (item["scheme_eq_soi"] and item["bom_eq_soi"] and item["scheme_eq_bom"]):
+        if not (item["scheme_eq_so"] and item["bom_eq_so"] and item["scheme_eq_bom"]):
             mismatches.append(item)
     return {
         "rows": rows,
         "mismatches": mismatches,
-        "scheme_equals_soi_but_bom_differs": [
+        "scheme_equals_so_but_bom_differs": [
             item["mark"]
             for item in rows
-            if item["scheme_eq_soi"] and not item["bom_eq_soi"]
+            if item["scheme_eq_so"] and not item["bom_eq_so"]
         ],
     }
 

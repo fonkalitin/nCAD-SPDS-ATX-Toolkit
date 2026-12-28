@@ -206,7 +206,7 @@
         "tag": {"type": "string"},
         "material": {"type": "string", "default": "цельнопластиковый"},
         "wall_thickness": {"type": "integer", "minimum": 30},
-        "color": {"type": "string", "default": "RAL 5017"},
+        "color": {"type": "string", "default": "синий"},
         "ip_rating": {"type": "string", "default": "IP65"},
         "has_heating": {"type": "boolean", "default": true},
         "has_impulse_line_heating": {"type": "boolean", "default": true},
@@ -248,7 +248,7 @@
         "documents_refs": {"type": "array", "items": {"$ref": "#/definitions/document_reference"}}
       }
     },
-    "PZK": {
+    "ПЗК": {
       "description": "Перечень закладных конструкций — документальная сущность (Слой 1)",
       "properties": {
         "id": {"type": "string"},

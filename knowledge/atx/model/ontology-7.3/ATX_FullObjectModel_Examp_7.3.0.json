@@ -75,7 +75,7 @@
       ],
       "connected_to_junction_box": "JBD6046",
       "connected_via_cable": "CABLE_PT3044",
-      "inquiry_sheet_ref": "OL4-PT",
+      "inquiry_sheet_ref": "ОЛ4-PT",
       "specification_position_ref": "POS-12"
     },
     {
@@ -126,7 +126,7 @@
           ]
         }
       ],
-      "inquiry_sheet_ref": "OL3-TT"
+      "inquiry_sheet_ref": "ОЛ3-TT"
     },
     {
       "id": "ex_uv6046",
@@ -178,7 +178,7 @@
       ],
       "connected_to_junction_box": "JBD6046",
       "connected_via_cable": "CABLE_UV6046",
-      "inquiry_sheet_ref": "OL-UV",
+      "inquiry_sheet_ref": "ОЛ-UV",
       "specification_position_ref": "POS-45"
     },
     {
@@ -453,7 +453,7 @@
       "tag": "KIP-001",
       "material": "цельнопластиковый",
       "wall_thickness": 35,
-      "color": "RAL 5017",
+      "color": "синий",
       "ip_rating": "IP65",
       "has_heating": true,
       "has_impulse_line_heating": true,
@@ -493,9 +493,9 @@
     }
   ],
 
-  "pzk_examples": [
+  "ПЗК_examples": [
     {
-      "id": "ex_pzk_001",
+      "id": "ex_пзк_001",
       "document_number": "ПЗК-АТХ-01",
       "sheet_number": "1",
       "rows": [
@@ -565,8 +565,8 @@
   "inquiry_sheet_examples": [
     {
       "id": "ex_ol3_tt",
-      "sheet_number": "OL3-TT",
-      "full_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL3-TT",
+      "sheet_number": "ОЛ3-TT",
+      "full_mark": "CODE-OBJECT-RD-NUMBER-ATX-ОЛ3-TT",
       "equipment_type": "temperature_transmitter",
       "kip_position_refs": ["ex_tt1098"],
       "specifications": {
@@ -578,8 +578,8 @@
     },
     {
       "id": "ex_ol4_pt",
-      "sheet_number": "OL4-PT",
-      "full_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL4-PT",
+      "sheet_number": "ОЛ4-PT",
+      "full_mark": "CODE-OBJECT-RD-NUMBER-ATX-ОЛ4-PT",
       "equipment_type": "pressure_transmitter",
       "kip_position_refs": ["ex_pt3044"],
       "specifications": {
@@ -591,8 +591,8 @@
     },
     {
       "id": "ex_ol_uv",
-      "sheet_number": "OL-UV",
-      "full_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL-UV",
+      "sheet_number": "ОЛ-UV",
+      "full_mark": "CODE-OBJECT-RD-NUMBER-ATX-ОЛ-UV",
       "equipment_type": "shut_off_valve",
       "kip_position_refs": ["ex_uv6046"],
       "specifications": {
@@ -649,12 +649,12 @@
       "spec_type": "summary",
       "spec_number": "СО-01",
       "items": [
-        {"position": "PT3044", "name": "Преобразователь давления", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL4-PT", "quantity": 1, "inquiry_sheet_ref": "ex_ol4_pt"},
-        {"position": "TT1098", "name": "Термопреобразователь", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL3-TT", "quantity": 1, "inquiry_sheet_ref": "ex_ol3_tt"},
-        {"position": "UV6046", "name": "Клапан-отсекатель", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL-UV", "quantity": 1, "inquiry_sheet_ref": "ex_ol_uv"},
+        {"position": "PT3044", "name": "Преобразователь давления", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-ОЛ4-PT", "quantity": 1, "inquiry_sheet_ref": "ex_ol4_pt"},
+        {"position": "TT1098", "name": "Термопреобразователь", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-ОЛ3-TT", "quantity": 1, "inquiry_sheet_ref": "ex_ol3_tt"},
+        {"position": "UV6046", "name": "Клапан-отсекатель", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-ОЛ-UV", "quantity": 1, "inquiry_sheet_ref": "ex_ol_uv"},
         {"position": "JBD6046", "name": "Коробка клеммная", "quantity": 1, "specifications": {"terminal_count": 20}},
-        {"position": "TT1013...TT1024", "name": "Термопреобразователь", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL3-TT", "quantity": 12, "position_range": {"prefix": "TT", "start": 1013, "end": 1024, "count": 12}},
-        {"position": "PT2001...PT2048, PT2052, PT2054, PT2057...PT2061, PT2103", "name": "Преобразователь давления", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL4-PT", "quantity": 58}
+        {"position": "TT1013...TT1024", "name": "Термопреобразователь", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-ОЛ3-TT", "quantity": 12, "position_range": {"prefix": "TT", "start": 1013, "end": 1024, "count": 12}},
+        {"position": "PT2001...PT2048, PT2052, PT2054, PT2057...PT2061, PT2103", "name": "Преобразователь давления", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-ОЛ4-PT", "quantity": 58}
       ]
     }
   ],
@@ -728,7 +728,7 @@
       "kip_cabinet": ["ex_cabinet_001"],
       "air_header": ["ex_air_header"],
       "gas_alarm_post": ["ex_gap_1001"],
-      "pzk": ["ex_pzk_001"],
+      "ПЗК": ["ex_пзк_001"],
       "zakladnaya": ["ex_zk_3044", "ex_zk_1098", "ex_zk_6046"],
       "inquiry_sheet": ["ex_ol3_tt", "ex_ol4_pt", "ex_ol_uv"],
       "installation_view": ["ex_view_a", "ex_view_g"],

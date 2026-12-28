@@ -150,15 +150,15 @@ def render_html(findings: dict, cable_compare: dict | None) -> str:
         )
         parts.append("<table><tr><th>Марка</th><th>Схемы, м</th><th>Перечни листов, м</th><th>СО, м</th><th>Статус</th></tr>")
         for row in cable_compare["rows"]:
-            ok = row["scheme_eq_soi"] and row["bom_eq_soi"] and row["scheme_eq_bom"]
+            ok = row["scheme_eq_so"] and row["bom_eq_so"] and row["scheme_eq_bom"]
             status = "pass" if ok else "fail"
             parts.append(
-                "<tr class=\"{status}\"><td>{mark}</td><td>{scheme}</td><td>{bom}</td><td>{soi}</td><td>{status}</td></tr>".format(
+                "<tr class=\"{status}\"><td>{mark}</td><td>{scheme}</td><td>{bom}</td><td>{so}</td><td>{status}</td></tr>".format(
                     status=status,
                     mark=mark_html(row["mark"]),
                     scheme=_e(row["scheme_m"]),
                     bom=_e(row["bom_m"]),
-                    soi=_e(row["soi_m"]),
+                    so=_e(row["so_m"]),
                 )
             )
         parts.append("</table>")
