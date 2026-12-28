@@ -1,11 +1,12 @@
 {
-  "status": "reviewed_first_start_and_atx_cases",
+  "status": "reviewed_knowledge_model_mcp",
   "history": "new repository history only",
-  "scope": "first-start stack, SVP generation examples, sheet review report, realistic ATX prompts",
+  "scope": "ATX knowledge base, ontology 7.3, skills, MCP/CAD stack, SVP examples, review report",
   "held_back": [
     "native DWG until full cleanup",
     "named facility kits",
     "customer source documents",
+    "corpus extracts and questionnaire indexes",
     "nanoCAD SDK"
   ],
   "files": [
@@ -16,12 +17,12 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "84e8fe1e1b221f3908f39892f811998c0b265aed4bbafa4dca2d8b7a5c5a1b48",
+      "sha256": "174a42021f212c772b0de4922dcecb3546adf98fc418a7206f97d7d790dba053",
       "origin": "authored_product_content"
     },
     {
       "path": "FIRST_START.md",
-      "sha256": "546df12c12eb759c2a08957a550ce3396bda0e1fe97ec7d5a7e7513906d2bae2",
+      "sha256": "ac50b1c0d3d81374627e9a227d7dd8d8d9e8dde0151c3f0232a987b05e6ea27e",
       "origin": "authored_product_content"
     },
     {
@@ -241,7 +242,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "80341270a525d8cdf317d86f85f3eef5f144766e2524aace91008609b13e92fb",
+      "sha256": "d58ddb99341d05ae306c313c83ee08d1abef30695944539e0e65dc0f564a6179",
       "origin": "authored_product_content"
     },
     {
@@ -252,6 +253,21 @@
     {
       "path": "build.ps1",
       "sha256": "9797dd850978a51488da2250a5f48646eb3d0f95a1d98684ea7c8d70763bdd9a",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "docs/AGENT_SYSTEM.md",
+      "sha256": "0a1c9943b4046853f6557f487d7915463d0c843591595e408a3b6c78cba76383",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "docs/DATA_HYGIENE.md",
+      "sha256": "097cf3c5b80802949cf0b1718c952a5734fbf1796427875842f49320564d97eb",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "docs/templates/LEARNING_RECORD.md",
+      "sha256": "12a5fde579ace82beb390fd11bb99f89117d997c7c0c17b87a04bb42034b1110",
       "origin": "authored_product_content"
     },
     {
@@ -296,22 +312,22 @@
     },
     {
       "path": "examples/prompts/01-generate-svp.md",
-      "sha256": "f894fd750ec7e17f803d1ed922f644ef3ed2d865daa1fe770cd2654e30d35aeb",
+      "sha256": "8452c65668f683d048be2292df6d9affe1ba4672999358d84a325612974fb161",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/prompts/02-review-svp-drawings.md",
-      "sha256": "fadc2293a0707034e5b21e2f830517533ab40fa2286301e614d5092f212a37ef",
+      "sha256": "a970db6183dd47cb85bbff9b36b119a8634c5f3c67869e644098443b2f1fdd75",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/prompts/03-highlight-dwg-errors.md",
-      "sha256": "6732e69f0be3b8dddb61d81afd69809c27e00dd8254df86c35789a6ecbd68f15",
+      "sha256": "deeda002a013a32a12ee36871c415c749f1b6e37d915d49be8fa906925d2a25b",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/prompts/04-review-atx-kit.md",
-      "sha256": "7c6bb58eec6bb66ddb22f5f3c0db22b2d130f424aec1aecb4fa8c5b784c5ada1",
+      "sha256": "6b810f41f0c388cec1993d8efe4f0463bb08acc59a0a9b41efa0578043da6c97",
       "origin": "authored_product_content"
     },
     {
@@ -405,49 +421,359 @@
       "origin": "authored_product_content"
     },
     {
+      "path": "knowledge/atx/PROMPT_SVP_FROM_SOURCE.md",
+      "sha256": "b42dfb1f28ee0e81f9b0e36a036e78222fbdef792cb70995d046b7b2eb253ca8",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/START_HERE.md",
+      "sha256": "130675c75a79ad2b682f6af45e591f8781f5ac2bf3e114c4d94ca09581d08584",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/checklists/atx-rd-expanded.json",
+      "sha256": "d044432b97f982af6328e60255e2650dfbd0d3d5a3b0a6a7cacb3fbedc03d1d9",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/docs/205_SVP_USER_CORRECTIONS_ETALON.md",
+      "sha256": "c8a48805bb178293633c297d3f3ef03acfe789dbe376d965a323668dd23c8299",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/docs/206_SVP_NATIVE_SPDS_LINKS.md",
+      "sha256": "09d2ba2d209e76e9c35c98661188c80f157f0397493a2d651c5e6cfc4a0111e2",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/docs/207_SPDS_DB_SVP_TEMPLATES.md",
+      "sha256": "d8d5408259aff1f2c3d359f7827c4f00a04d8a7eb2689a448808fb8618b73a28",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/docs/208_SVP_NATIVE_PROBE.md",
+      "sha256": "878d7b98b05cd9d2e3c0e63740b6fd152db2d789207365bed202df2d9db209da",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/docs/210_SVP_FROM_MINIMAL_SOURCE.md",
+      "sha256": "28b797a0ab36d45ea044077e47d7ef7c9bd71b9bf8b7a43911d311bb1f57e786",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/docs/212_ATX_RD_KIT_REVIEW_WORDING_AND_ETALON.md",
+      "sha256": "467d49c8bdbd44bd299681294710fdca869665d51d5e12db57d79f5545e44458",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/docs/213_ATX_SHEET_FORMATS.md",
+      "sha256": "d7dfd529daffd3565d71eb860db216ce3c92c669032b3b0932a3d4d6f16dac5a",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/docs/ATX_MODEL_SOURCE_CROSSWALK.md",
+      "sha256": "b17ef5d5480509551417c6bd3381b4225d98ddd1397f67da396370cbca253b0a",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/docs/ATX_REVIEW_CANON.md",
+      "sha256": "944f1fbb5e68983fcbbb14af31e35a43ed80af65f3fba88cd5afe367bf7c2242",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/rd-kit-review/README.md",
+      "sha256": "1c033f01cc62bdf3b8a7b427956636bf97a73d3c39e8d5d85f41393eef52d7bb",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/rd-kit-review/REVIEW_SCHEME.md",
+      "sha256": "6b3d5904722e6a3b2cd7a29a0f907fd23506ff5c5c15f87439d8c2d128945fc2",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/spds_db_svp_templates.json",
+      "sha256": "4ceb3742f28de4c0e11a34eae2ab1a8411e08a42c50053262c70620906d5208a",
+      "origin": "authored_knowledge"
+    },
+    {
       "path": "knowledge/atx/etalon/svp_2ft_lt_tt/gen_svp_2FT_LT_TT.py",
-      "sha256": "aeca5f1b1992a697b25502ccae0727cb473638acb4cd7395653aa63f838df1a0",
-      "origin": "authored_product_content"
+      "sha256": "c35baae291dfe658b70b7bf5c364ad35387982270b3558a80184c312759f9d95",
+      "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/etalon/svp_2tt_pt_ls/gen_svp_2TT_PT_LS.py",
-      "sha256": "90c4d2e758aebc47095a0644e51aea7058d8ac4b1837729deceeb399efbe9f0c",
-      "origin": "authored_product_content"
+      "sha256": "a0f57a37b9ca191a933639ac189420b943b7b5959cec24df4c491c81dae11e0f",
+      "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/etalon/svp_3pt_2ls/gen_svp.py",
-      "sha256": "2159d3e5593dd1a46800defa1b9675db976614a5dab252842685f3a3d9affb66",
-      "origin": "authored_product_content"
+      "sha256": "a7e8968424135b43646be67d2b8199c7fe847f379eb02c0e4ac13959892dae5a",
+      "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/etalon/svp_3pt_2ls/mcp_client.py",
       "sha256": "52759d1a84885be8424efe12f4b44f2ba56ea84e06dbbfa0ccd12df83916deaf",
-      "origin": "authored_product_content"
+      "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/etalon/svp_3pt_2ls/new_r2.py",
       "sha256": "91c6c3c76249df3305701aedf2e49e99ffc18d6271b060cd5d1b6dd5765185b7",
-      "origin": "authored_product_content"
+      "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/etalon/svp_3pt_2ls/push_mcp.py",
       "sha256": "f05dcf63c494af958a8690decf954a0b8840cd96e8d76441145d27a93e0629cc",
-      "origin": "authored_product_content"
+      "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/etalon/svp_3pt_2ls/save_doc.py",
       "sha256": "59887f88b6b97d0fd88f94f974896720302722f225d3a605cb9f704ee869ac32",
-      "origin": "authored_product_content"
+      "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/etalon/svp_3pt_2ls/spds_payloads.json",
       "sha256": "07df0a4537f8c9bb91a4b7e250244cfddd47e41cd2a417d785565ca53e6dc433",
-      "origin": "authored_product_content"
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/conn1.json",
+      "sha256": "8b1160a7622e2dd6ceaa019cf6f82a38b7b44219d860bfd1cd4694f9b16acc68",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/conn2.json",
+      "sha256": "7cdd5f92397d770f8601d826ffa01e3afecd7b8b15ca7c55ec0bc81fff8e333d",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/connect1.json",
+      "sha256": "4c4aac723124eb112e1a213cf585d2d4bbb36a459be4c673699136d474d8de76",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/connect2.json",
+      "sha256": "1f70643d8861ff887357280f4c2599426dda484af7dfb9314cb12e7d83ab0881",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/group_kip_cable.json",
+      "sha256": "3892dd7cfca6430e2b47f0df3d02d190e02f7d8bf95b8716d337a5ef9b0c67c4",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/group_place7.json",
+      "sha256": "14975878bae1fa75f75569e24df59244e949d27eeca304541cbfae6da546822e",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/inspect_group_trace.json",
+      "sha256": "1bbd18a989e800fc0b532bf33c753be50598091c29fe7d161dc2af5611030737",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/marker_cable.json",
+      "sha256": "fd65fd3b7f70386177c46ea9a1cacc17313c2af48eabc2125bd2326437db9fd7",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/marker_core.json",
+      "sha256": "16d9fce3e4b5c69d364d6209a1a70f49fc09ff64122c0ec31ee7b0823f5833cb",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/param_jb.json",
+      "sha256": "e240a969ff60bd4ade15f538c70456f646553ac58db8ea7252b07fce83b548f4",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/report_all_markers.json",
+      "sha256": "3e44f1592e1ce48af753ce1aa47f81f57653fceac15b80f10c362419e87c2c0a",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/report_cable_marker_writeback.json",
+      "sha256": "7ca44f4177db8825541c3e0dee0ff0f214b313b4b57150530fef5e62a2f7eefc",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/report_core_and_cables.json",
+      "sha256": "ec6504ea2f20374a45d404d968332d03f4071f36368512cbd320def14bf191d7",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/report_device_and_cables.json",
+      "sha256": "1a69f98b738bb1115605c2b0ec400925b1c8a9c3c700564ffce45ee84a38b07c",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/report_filters_initial.json",
+      "sha256": "3a7993cfda9def4d35d464e4cbadde597304714291529164eeb218f913d9e870",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/report_rebuild_no_trigger.json",
+      "sha256": "d1db8174ad07654e0c11c1ac8e0d425b4e3eb03f43793be63875ddff3bb92a05",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/table_jb.json",
+      "sha256": "e784e4f2e2e611637c0f94975615477d34a84af2568ea94f227340d6448522ab",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/table_list.json",
+      "sha256": "e484f45ba01c049aaf3c2db1428a66a8a94b2fc109173b074cf062eed181df16",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/table_list_after.json",
+      "sha256": "d1db8174ad07654e0c11c1ac8e0d425b4e3eb03f43793be63875ddff3bb92a05",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/trace1.json",
+      "sha256": "2da174670d16df48e5ee2aa4819313c996b0454d0c4072c1ba3d067480d78ba3",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/trace2.json",
+      "sha256": "31cd73c6c205136434b492af6dbb150618e7d96e8421b67d233eb3b199182bcb",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/type_Connection.json",
+      "sha256": "5b108a5f7b952dbdf0a090a46a1530d604f89eb1e998e6333ba67bd5e7828dae",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/type_Element.json",
+      "sha256": "8d60353c059f1d62ad7f8639828177839c12e5e64133a61131cbf84121b15ef9",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/type_McConnectorObj2.json",
+      "sha256": "32f6a2a12fdfe6edaadfeb09a47b3834d42656f795fe9a0f6538943af8f4b817",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/type_McGeomParam.json",
+      "sha256": "249f94395b55b533069a377c3d86eda0bf30e94282df61d40d3525f2f1184c3b",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/type_McGroup.json",
+      "sha256": "11fdcaecf82fc150dcb6f107f4b526fb9dd84a499cfad57ebb72e9dfb646ef52",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/type_McTraceCustomPlacer.json",
+      "sha256": "de997703b1d2af7e808692ef57b5de2fb6c6c49c8a45aa0a45bd1945723d05d3",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/etalon/svp_native_probe/type_McTraceObj2.json",
+      "sha256": "7c4bad3b333483ec1b677b6356f1ee301ea75d663f8d5616cb24153f20841b17",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/expert-kb/ENGINEERING_GUIDE.md",
+      "sha256": "bb888fa8ac1830c30025324ebcec83ddc65293606200c22a6876b3d62069a6f3",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/expert-kb/IMPLEMENTATION.md",
+      "sha256": "d5b8761cfa6f69746f043de054ba254a4506727d161fd8203a6db7b3b530e10c",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/expert-kb/QUESTIONNAIRE_GUIDE.md",
+      "sha256": "ae2a975b5e7618ed8a0cb4b3e555696f3f3d32e0a0457bd14c722db5450b19c2",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/expert-kb/README.md",
+      "sha256": "63f3574d144171f790eebf2861aae61f7c83d22f95a278af04e501ef9cc3b0cd",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/expert-kb/SOURCES_REVIEW.md",
+      "sha256": "1b80014987ec450f2adeb4de388322d43e047ec6cb64ddd9bbcfdd1b6cac354e",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/expert-kb/kb.schema.json",
+      "sha256": "076a9ca463345d3a6577c77c52444086e6163bc052e2417faa4ad601a32c6ddb",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/expert-kb/knowledge-map.json",
+      "sha256": "5514764c0f8cbb74f7bd2d5b17c0c8a81009861c5e0ccd771d0a4aff05608516",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/expert-kb/sources-reviewed.json",
+      "sha256": "2daf6000011cf64f63c2dfbe4e9a8bffb5be464ec6a0ab9135f6b276d14d75bd",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/model/ontology-7.3/ATX_DOC_SET_HIERARCHY.md",
+      "sha256": "ffd9ca596e6e6f61e1f257010bb39677ca9e79e1f98ad1a6ee22c0a4cef11e24",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/model/ontology-7.3/ATX_FullObjectModel_Atrib_7.3.0.json",
+      "sha256": "0bcb87c752722140a7f1abf4746b96a732ab3036fdc9ffeba5800123c07cd645",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/model/ontology-7.3/ATX_FullObjectModel_Examp_7.3.0.json",
+      "sha256": "f8ba76bb34527ccd079650dfc5ce50bb7c1967fa5855cfd82ab5af87f54ad941",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/model/ontology-7.3/ATX_FullObjectModel_ver7.3.0.json",
+      "sha256": "1b37ebd864fc2f6888a8a4406c5058584a2a8eccfdd2d9f0a88444d3735264df",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/model/ontology-7.3/ATX_PROJECT_HIERARCHY_EXAMPLE.json",
+      "sha256": "3fe4b402e424b48df93391ee63eaaee2abcc611a24cb05e6f930c2766809fead",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/model/ontology-7.3/README.md",
+      "sha256": "90b2005722b6e16e3ac087741fa066bbce1fd0dc556ca760e57a7036b624205a",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/reference/README.md",
+      "sha256": "a85b9e4a4391a62463c569bb91796dc19c96e395344616e5924fed15517055a3",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/reference/external-wiring-v1/README.md",
+      "sha256": "ccb2eef1e310f7f9bfc712bb63b160ffb5b05ecdd0af1714e8464d34d868f5de",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/reference/external-wiring-v1/geometry.json",
+      "sha256": "c0d9f7628c617290ce0bdec2e1bef4ee23d9aa99b6a6a0c3729d88397612a6e7",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/reference/external-wiring-v1/reference.json",
+      "sha256": "2ad776421c1e80556ebe0cbdeff3e9f6dfbcc885e6e366ab2cda7d574a3c2c6a",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/mcp/README.md",
+      "sha256": "5f8c7050ae3a7e29e762d52b36bc07846b6156b788042180cd89a5368fed92af",
+      "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/svp-sheet-rules.md",
-      "sha256": "e6fce4f014a7e05e5f51ef734523cc49c258095f37b300eedf136c9b6557e48e",
-      "origin": "authored_product_content"
+      "sha256": "c7f8ed3479b1ca436153d7cae59428d813e6ed71cc147ac360657ced05cb4eb3",
+      "origin": "authored_knowledge"
     },
     {
       "path": "register-autostart.ps1",
@@ -465,13 +791,168 @@
       "origin": "authored_product_content"
     },
     {
+      "path": "skills/README.md",
+      "sha256": "099a97e7c1077335683b1be2fb0f23b2c9e967e7d9d2f18a88c5f6a985bdc090",
+      "origin": "authored_skill"
+    },
+    {
       "path": "skills/atx-rd-kit-review/SKILL.md",
-      "sha256": "8e4b336e7fdf0be6a5d053729b92504c97e96619ce7a48ea26e971ad0a4c1fbc",
-      "origin": "authored_product_content"
+      "sha256": "a9e5344823a8352b68dc7bbce779397ac45976486ba00853ecbc1c9279496d1d",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/atx-rd-kit-review/reference.md",
+      "sha256": "88a52ccf5879d665ad33b68eaac610ffa89cbb7b98721930e4c58c729271feba",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/atx-review-audit/SKILL.md",
+      "sha256": "177757ad17030918b540c81a2ebe31b88c383453640c8442762191a48b7b1176",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/atx-semantic-review/SKILL.md",
+      "sha256": "de2a4ad1cfaadb4b1ff8ce6434851216a58d64c1adee9bb5760bffb35d048015",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/SKILL.md",
+      "sha256": "8be51a51ab30ce3676415c3c9f51cc6beb8b21e555691172ec29b75ebe64a1ba",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/examples/block_cable_callout.json",
+      "sha256": "f56c3cb8d12c55defae22276022f18f75f01b428770315c302e9ba818b655adf",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/examples/block_cable_tag.json",
+      "sha256": "fd832497b4aace43aa2db5deaf559813e3acb5a8d94cf683233258327dc308e7",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/examples/marker_cable.json",
+      "sha256": "9ea19082b4bec120a8c2907925a7948ab3292878f41ff6ca63c32bb121829c17",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/examples/marker_length.json",
+      "sha256": "d4cd354196e73872d485e9d7074d538f85e710459895e713c413ec0ee2df9461",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/examples/marker_link.json",
+      "sha256": "120b09079d91e36de8c3e24385342fd6de97bb2739c998a9c0469e8a1c4b259e",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/examples/marker_reference.json",
+      "sha256": "13aaddb6546e2e4132e718ccdef877f6e4adeb78b2f941c1e80151d7399eb687",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/references/01-blocks-fields.md",
+      "sha256": "cc9f4b30f9a4a4415f3123ccf5ad1fa3a1cc6d45b2db204d6fb69e0453efea1c",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/references/02-markers-links.md",
+      "sha256": "4a4a8fa0ae8ea7241de6254168294811f8b5a4ec24c929c7edc3621ca60c3638",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/references/04-svp-application.md",
+      "sha256": "e5f2c52634f2d791e28cf5446d84af9f5f14877dbde40bf588cd8b4ea64ba900",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/references/05-mcdi-autocalc-forms.md",
+      "sha256": "5cae0c7858ab02c7927c5865a2fd939997b3605ab0c4f6bb76c5618a55fc1146",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/blocks-fields-markers/scripts/dump_dxf_fields.py",
+      "sha256": "92870bf331147d6a1b819e19eb4cd4e386ea93d912a766e5183f22ef3650ccbe",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/nanocad-live-stand/SKILL.md",
+      "sha256": "a9c4fbf8f8dd658e09a2854ac66ed69033fc13c1591c9683a24ed9e2a0c771a2",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/spds-native-links/SKILL.md",
+      "sha256": "0430a082efa6441848241c1e4e1635ec4ec069690434176c383611b5da774eff",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/svp-cable-materials/SKILL.md",
+      "sha256": "433933d798969401d35a33a0241625d956ce84dd8ca3e5596e343193aff79b64",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "skills/svp-from-source-data/SKILL.md",
+      "sha256": "8ada29e6beb36653cc7830927b454b0b6a4c3d952e5920d72eca368f4a6452b1",
+      "origin": "authored_skill"
     },
     {
       "path": "skills/svp-wiring-scheme/SKILL.md",
-      "sha256": "339cb5eae5bb44c45b7c0865a85b4f86ef8a3fcfad51d77da2f74ad068b7d3a8",
+      "sha256": "0a45209052d64e3ec9d7858fb4ee3b9d3d73801ed59dca21fdf24938a1c09e42",
+      "origin": "authored_skill"
+    },
+    {
+      "path": "tools/atx-wiring/build_anonymous_reference.py",
+      "sha256": "5ad588aebf0367bb84b5087810922cc00b7595725966ccda095c3fdb03290fd5",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx-wiring/export_snapshot.py",
+      "sha256": "ba7c3f12db789a896e2ad6bfa5adbb55855a4d1b8edfb37a82248c7d0537c61b",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx-wiring/format_reference.json",
+      "sha256": "01efacd94a6c54dd3e998d3240994b8ae359ee34c4de9640cfec2a1d90d9551e",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx-wiring/test_anonymous_reference.py",
+      "sha256": "3438650a63bc4d489e081032f797d3a47f894dacd73c84bc0813ccc4b98b3774",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx-wiring/test_validate_snapshot.py",
+      "sha256": "f8d08537dc7aa7f4c2867245abd0fe9182475f6083bfafc18a50a2a0ffe0a708",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx-wiring/validate_snapshot.py",
+      "sha256": "51ffba139b5a57c6d8637bdffe78264f88551d1d304fd7a855ed36d32341bd7a",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/README.md",
+      "sha256": "3d36edbeaf6ec232d01c78d490384f744d6633120f1616dabe4ff310d063a850",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/analyze_snapshot.py",
+      "sha256": "c0c34ddb81dcd1fe99ebd0876522d61511c3b36a262f0a191a238edf63cd511b",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/assemble_project.py",
+      "sha256": "deb54e10b50ca82556f32bf808a3181addc071d65684064fe6bda49302c5a366",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/audit_issues.py",
+      "sha256": "bc58efb3d8833dcf75dc8bcb61c14cb044fd148f6cfe7da09c0e8cb0de04834c",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/build_model.py",
+      "sha256": "45a1559b1245a6b2a0536b9d98ae64c9aa5255371b48e5902d3312ffa27a2a9a",
       "origin": "authored_product_content"
     },
     {
@@ -482,6 +963,16 @@
     {
       "path": "tools/atx_review/doc_refs.py",
       "sha256": "3bce51e0ee5e70db52c302b867c856d972fd48926a37b9d2edf6cc3392f661b0",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/examples/ordinary_dwg_inspection.json",
+      "sha256": "dce5458a7903b9e4d6a5354dd443137efe8715ff763613a395984438d96a2f87",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/ingest_generic_dwg.py",
+      "sha256": "733bd98cf66540ed90382cec28e94d757a051efa8086d81438e2337170a06be5",
       "origin": "authored_product_content"
     },
     {
@@ -505,8 +996,63 @@
       "origin": "authored_product_content"
     },
     {
+      "path": "tools/atx_review/review_policy.json",
+      "sha256": "e30231bf4f6169444eea1d033b1ddcd5a995527e18b0e7df9359d1ef36ba5d53",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/review_state.py",
+      "sha256": "0b2ede2e529d8cc76fdbc35028058f3901049d7bdd663125dcfd602e0219e6e5",
+      "origin": "authored_product_content"
+    },
+    {
       "path": "tools/atx_review/run_kit_review.py",
       "sha256": "a728c4c69d2de98378c6832adf2c06c3266d85b880c04fc2287a3fbdaae3e3ec",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/test_analyze_snapshot.py",
+      "sha256": "0e6f8f5b991bf96e9f7307d812db30f1402a999d65267e1365c4e7a7aba007a3",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/test_assemble_project.py",
+      "sha256": "45c986f19e6aa8035f2cf2e505809923fe702999b5d2bab42a0761c840d61717",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/test_audit_issues.py",
+      "sha256": "7361cd0e638486d035dec72ceff72fce3314289679d3503e3bb39daa11dab127",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/test_build_model.py",
+      "sha256": "25c4aca2f5f638d215d89001238aad3e9887ac0252e3f2132dbef6dd7d5944d6",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/test_ingest_generic_dwg.py",
+      "sha256": "a50b4a1ed2491e843b74f764bf4c41d74e33d1510ce89db5a074fe4ff2766740",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/test_kit_review.py",
+      "sha256": "e06e080a4d41dbfd820cdba672e9c7223a52b4fb4bcd85449f55155dd591dbab",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/test_review_state.py",
+      "sha256": "0f1890059e2662371c5672770bf014ea8b4b0e926d02af85b7461b780af48d31",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/test_workflow.py",
+      "sha256": "88a4b511f9015141b4c35ac79b45a02cd36308ab0a2626437999c170655625a0",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/atx_review/workflow.py",
+      "sha256": "6b359075d5381362e20a798c6920776fc0e7083a3b97380baec2d7cc1016ec9e",
       "origin": "authored_product_content"
     },
     {
@@ -515,13 +1061,8 @@
       "origin": "authored_product_content"
     },
     {
-      "path": "tools/electrical/electrical_budget.py",
-      "sha256": "45376628dc0db6a9f0b5e105723173641a4e7845243e167546c7904ee6fc5f98",
-      "origin": "authored_product_content"
-    },
-    {
-      "path": "tools/electrical/test_electrical_budget.py",
-      "sha256": "54da95281db1c5ffa69552e6e1abfe1ee857697769b43e1290dc06ddd7256339",
+      "path": "tools/dll_public_api.ps1",
+      "sha256": "7d8e72bf800e5a4a190e194879436db6fb91e183bfbc6bafb67daf9997202be0",
       "origin": "authored_product_content"
     },
     {
@@ -8865,8 +9406,43 @@
       "origin": "authored_product_content"
     },
     {
+      "path": "tools/spds_db/elements.py",
+      "sha256": "c63f53869e10657385567df2984fd07e6aec1b1d89eada87c37e5b773a48d9e2",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/spds_db/kip_list.py",
+      "sha256": "862e08ac279ee579332e8706357699ddc0e906fdfda3a9c34be78f49bbf12a14",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/spds_db/sset_filter.py",
+      "sha256": "ca469d3ae0b49e444a7d537b6675fee368620eb5a6478c0e1fb58aac2608e829",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/spds_db/svp_native.py",
+      "sha256": "f190dde777c57097dbd8fbaba29c07415292f660bd85bb0064f582622b13b6ed",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/spds_db/svp_templates.py",
+      "sha256": "b7c53eac51a4a7a1160d3aa8d59d3b070844742941b11ee75fe675dc04c56ff5",
+      "origin": "authored_product_content"
+    },
+    {
       "path": "tools/svp/build_svp.py",
       "sha256": "554432320fa20c0e0dbbdc9330cdc4950b7b88e4c4cda27bcaf147030d0a225b",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/svp/build_svp_blocks.py",
+      "sha256": "356e0fd7280c87eca3079af36025080d9cffba0103d8198d046cd4733c72c602",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/svp/build_svp_markers.py",
+      "sha256": "205556f31c08887d95e9aadb71d7dde031916644589ed5f630402b02da0916be",
       "origin": "authored_product_content"
     },
     {
