@@ -25,6 +25,7 @@
 | [SVP_2TT_PT_LS](examples/svp/svp_2tt_pt_ls/README.md) | TE101/TE102 → TT101/TT102 через JBAI101; PT201 и LS301 напрямую |
 | [SVP_2FT_LT_TT](examples/svp/svp_2ft_lt_tt/README.md) | FT101/FT102 через JBAI101; TE101 → TT101 и LT201 напрямую |
 | [Учебная книга, 22 листа](examples/svp/svp_book/README.md) | площадка А, парк ёмкостей, резервуары, эстакады |
+| [Сгенерированная книга DWG](examples/svp/generated_book/README.md) | эталон генерации в одном DWG |
 
 ![SVP_3PT_2LS](examples/svp/svp_3pt_2ls/SVP_3PT_2LS.png)
 

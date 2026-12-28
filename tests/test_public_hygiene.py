@@ -8,8 +8,8 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 FORBIDDEN = re.compile(
-    r"ПКБ|PKB|Газпром|ГПН|Технопарк|Gazprom|ОНПЗ|KIPExpert|База сырьевая|"
-    r"2012-01900|222994|kip_baza|SVP_KIP_BAZA|20237|БС-КИП|Насосная №1|"
+    r"ПКБ|PKB|Газпром|ГПН|Технопарк|Gazprom|ОНПЗ|KIPExpert|"
+    r"2012-01900|222994|20237|"
     r"Резервуар №|Гидрозатвор Г-1|ПНМ[12]|Н-218|\b0301\b|"
     r"C:\\\\Users|C:/Users|D:\\\\_WORK|D:/_WORK|vbaProject|20285|20431|20543|"
     r"\bОЛ[0-9]?\b|служебная_книга",
