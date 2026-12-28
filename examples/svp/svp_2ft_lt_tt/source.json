@@ -1,0 +1,26 @@
+{
+  "id": "svp_2ft_lt_tt",
+  "title": "Схема соединений внешних проводок: FT через коробку, TE-TT и LT напрямую",
+  "origin": "generated_svp_sheet",
+  "format": "A2",
+  "stamp": "XXXX-XX-АТХ2",
+  "subsystem": "РСУ",
+  "cabinet": "ШК-1",
+  "junction_box": {
+    "tag": "JBAI101",
+    "terminals": 6,
+    "trunk_cable": "C-JBAI101",
+    "trunk_length_m": 158
+  },
+  "devices": [
+    {"tag": "FT101", "param": "Расход", "place": "Трубопровод Т-1", "terms": ["+", "-"], "length_m": 15, "route": "jb", "cable": "C-FT101"},
+    {"tag": "FT102", "param": "Расход", "place": "Трубопровод Т-2", "terms": ["+", "-"], "length_m": 15, "route": "jb", "cable": "C-FT102"},
+    {"tag": "TE101", "param": "Температура", "place": "Емкость Е-1", "terms": ["1", "2", "3"], "length_m": 3, "route": "local", "to": "TT101", "cable": "C-TE101"},
+    {"tag": "TT101", "param": "Температура", "place": "Емкость Е-1, у TE101", "terms": ["1", "2", "3", "+", "-"], "length_m": 158, "route": "direct", "cable": "C-TT101"},
+    {"tag": "LT201", "param": "Уровень", "place": "Емкость Е-1", "terms": ["+", "-"], "length_m": 158, "route": "direct", "cable": "C-LT201"}
+  ],
+  "notes": [
+    "Длины кабелей уточнить по месту при монтаже.",
+    "Позиции, места и тип сигнала расходомеров и уровнемера в этой генерации были условными."
+  ]
+}

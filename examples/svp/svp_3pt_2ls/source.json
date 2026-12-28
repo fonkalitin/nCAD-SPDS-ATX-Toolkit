@@ -1,0 +1,26 @@
+{
+  "id": "svp_3pt_2ls",
+  "title": "Схема соединений внешних проводок: PT через коробку, LS напрямую",
+  "origin": "generated_svp_sheet",
+  "format": "A2",
+  "stamp": "XXXX-XX-АТХ2",
+  "subsystem": "РСУ",
+  "cabinet": "ШК-1",
+  "junction_box": {
+    "tag": "JBAI101",
+    "terminals": 8,
+    "trunk_cable": "C-JBAI101",
+    "trunk_length_m": 50
+  },
+  "devices": [
+    {"tag": "PT101", "param": "Давление", "place": "Емкость Е-1", "terms": ["+", "-"], "length_m": 15, "route": "jb", "cable": "C-PT101"},
+    {"tag": "PT102", "param": "Давление", "place": "Насос Н-1, нагнетание", "terms": ["+", "-"], "length_m": 15, "route": "jb", "cable": "C-PT102"},
+    {"tag": "PT103", "param": "Давление", "place": "Насос Н-2, нагнетание", "terms": ["+", "-"], "length_m": 15, "route": "jb", "cable": "C-PT103"},
+    {"tag": "LS201", "param": "Уровень", "place": "Емкость Е-1, верхний", "terms": ["+", "-", "3", "4"], "length_m": 60, "route": "direct", "cable": "C-LS201"},
+    {"tag": "LS202", "param": "Уровень", "place": "Емкость Е-1, нижний", "terms": ["+", "-", "3", "4"], "length_m": 60, "route": "direct", "cable": "C-LS202"}
+  ],
+  "notes": [
+    "Длины кабелей уточнить по месту при монтаже.",
+    "Позиции, места и длины учебной схемы условные, если задание не дало иных значений."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "svp_2tt_pt_ls",
+  "title": "Схема соединений внешних проводок: TE-TT через коробку, PT и LS напрямую",
+  "origin": "generated_svp_sheet",
+  "format": "A2",
+  "stamp": "XXXX-XX-АТХ2",
+  "subsystem": "РСУ",
+  "cabinet": "ШК-1",
+  "junction_box": {
+    "tag": "JBAI101",
+    "terminals": 6,
+    "trunk_cable": "C-JBAI101",
+    "trunk_length_m": 50
+  },
+  "devices": [
+    {"tag": "TE101", "param": "Температура", "place": "Емкость Е-1", "terms": ["1", "2", "3"], "length_m": 3, "route": "local", "to": "TT101", "cable": "C-TE101"},
+    {"tag": "TT101", "param": "Температура", "place": "Емкость Е-1, у TE101", "terms": ["1", "2", "3", "+", "-"], "length_m": 15, "route": "jb", "cable": "C-TT101"},
+    {"tag": "TE102", "param": "Температура", "place": "Насос Н-1, корпус", "terms": ["1", "2", "3"], "length_m": 3, "route": "local", "to": "TT102", "cable": "C-TE102"},
+    {"tag": "TT102", "param": "Температура", "place": "Насос Н-1, у TE102", "terms": ["1", "2", "3", "+", "-"], "length_m": 15, "route": "jb", "cable": "C-TT102"},
+    {"tag": "PT201", "param": "Давление", "place": "Насос Н-1, нагнетание", "terms": ["+", "-"], "length_m": 40, "route": "direct", "cable": "C-PT201"},
+    {"tag": "LS301", "param": "Уровень", "place": "Емкость Е-1, верхний", "terms": ["+", "-", "3", "4"], "length_m": 60, "route": "direct", "cable": "C-LS301"}
+  ],
+  "notes": [
+    "Длины кабелей уточнить по месту при монтаже.",
+    "Местный кабель TE→TT в учебной генерации принят 3 м."
+  ]
+}
