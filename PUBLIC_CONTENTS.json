@@ -292,22 +292,22 @@
     },
     {
       "path": "examples/atx-review/svp-sheets/SUZ_svp-sheets.xlsx",
-      "sha256": "a12b539d26c9eed029d229c492c668017cc7cba978474834790f9f2f648d66fc",
+      "sha256": "5e2e053742aad11083f83b72dc705dfc29dad816b80d66d6a51267ee25dd4c41",
       "origin": "generated_svp_review"
     },
     {
       "path": "examples/atx-review/svp-sheets/cable_sums.json",
-      "sha256": "9a196c19c427f49f8fa03c3b62afc19928e7c5285b378e9c3770f36f63230221",
+      "sha256": "45698664724c8616df9df19b883c8d505d30127a8f84f06335bab2d7ef866191",
       "origin": "generated_svp_review"
     },
     {
       "path": "examples/atx-review/svp-sheets/findings.json",
-      "sha256": "5419978c20fc9248c5967ebc0b1c96c986176142bd9755cb6aa5c6b3680ba973",
+      "sha256": "d6e44c058b6b5de40d350906903dd29967a65f15aea2e5fc8d6783a4d912989f",
       "origin": "generated_svp_review"
     },
     {
       "path": "examples/atx-review/svp-sheets/Отчет_проверки_учебных_листов_СВП.html",
-      "sha256": "f812b96bcb8c9dea5fa1769b61cbfac1be1acdbf8a3d2430c10fb7b8604eff3d",
+      "sha256": "3680c9e33e718a33a137fd94b42f61528abcc16d1f560144a466e6958ce965c7",
       "origin": "generated_svp_review"
     },
     {
@@ -432,7 +432,7 @@
     },
     {
       "path": "knowledge/atx/checklists/atx-rd-expanded.json",
-      "sha256": "d044432b97f982af6328e60255e2650dfbd0d3d5a3b0a6a7cacb3fbedc03d1d9",
+      "sha256": "67bf0506be06c51bf22be76486faa6cf20c95fbaa732816c563d0822f594368f",
       "origin": "authored_knowledge"
     },
     {
@@ -722,17 +722,17 @@
     },
     {
       "path": "knowledge/atx/model/ontology-7.3/ATX_FullObjectModel_Atrib_7.3.0.json",
-      "sha256": "0bcb87c752722140a7f1abf4746b96a732ab3036fdc9ffeba5800123c07cd645",
+      "sha256": "c7113df09890be10df6db5951f3d5b7c6e275ff5f4a2f05d2f22d474cedcd77b",
       "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/model/ontology-7.3/ATX_FullObjectModel_Examp_7.3.0.json",
-      "sha256": "f8ba76bb34527ccd079650dfc5ce50bb7c1967fa5855cfd82ab5af87f54ad941",
+      "sha256": "c580dfc42025c23ba6efdb175fc42e7d1fcd4ec55697387e751e2fa286a6d114",
       "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/model/ontology-7.3/ATX_FullObjectModel_ver7.3.0.json",
-      "sha256": "1b37ebd864fc2f6888a8a4406c5058584a2a8eccfdd2d9f0a88444d3735264df",
+      "sha256": "7e05b698cd034c9fdf02139e3ea03742070fb86b8f06225cfc9b925088fa5692",
       "origin": "authored_knowledge"
     },
     {
@@ -957,12 +957,12 @@
     },
     {
       "path": "tools/atx_review/cable_sums.py",
-      "sha256": "012e1efa7a4efa743f547b9c63de1970ce34bdd62d72e15da5580144f5a0e47a",
+      "sha256": "b646c01378662e173cced5ad72a0d51cf2ef06774de1bccd7bcd88b682e85189",
       "origin": "authored_product_content"
     },
     {
       "path": "tools/atx_review/doc_refs.py",
-      "sha256": "3bce51e0ee5e70db52c302b867c856d972fd48926a37b9d2edf6cc3392f661b0",
+      "sha256": "89734aa2c48c5ce6094a4692a7fe4a798c10b01820afb38d90694b395278ca6e",
       "origin": "authored_product_content"
     },
     {
@@ -992,7 +992,7 @@
     },
     {
       "path": "tools/atx_review/render_kit_report.py",
-      "sha256": "980e9f9eff20e770d4ba4d65b140154d4a388b67750637ce6214441cb5c936e8",
+      "sha256": "13bfe8d5221d1b2b5c8671e48bb091a442f3ee088ee4d3d8e37294f36704c3d8",
       "origin": "authored_product_content"
     },
     {
@@ -1037,7 +1037,7 @@
     },
     {
       "path": "tools/atx_review/test_kit_review.py",
-      "sha256": "e06e080a4d41dbfd820cdba672e9c7223a52b4fb4bcd85449f55155dd591dbab",
+      "sha256": "2c0ddb35a9dfc1373bdca9569648357c713e9d166a6a97154ed794466ad84f6b",
       "origin": "authored_product_content"
     },
     {
