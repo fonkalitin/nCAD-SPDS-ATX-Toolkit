@@ -1,0 +1,630 @@
+{
+  "stamp": "XXXX-XX-АТХ2",
+  "sheets": [
+    {
+      "id": "A_GAS",
+      "file": "SVP_A_GAS",
+      "title": "Площадка А. Загазованность",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBAI101",
+      "devices": [
+        {
+          "tag": "AT1",
+          "param": "Загазованность",
+          "place": "Площадка А, у насосов Н-1/Н-2",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT2",
+          "param": "Загазованность",
+          "place": "Площадка А, у насосов Н-1/Н-2",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "A_LS_ESD",
+      "file": "SVP_A_LS_ESD",
+      "title": "Площадка А. Сигнализаторы ПАЗ",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBD101",
+      "devices": [
+        {
+          "tag": "LS1",
+          "param": "Уровень",
+          "place": "Насос Н-1, линия 1",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS2",
+          "param": "Уровень",
+          "place": "Насос Н-2, линия 1",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS3",
+          "param": "Уровень",
+          "place": "Насос Н-3, линия 1",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "A_TANK_ESD",
+      "file": "SVP_A_TANK_ESD",
+      "title": "Площадка А. Уровень ёмкостей ПАЗ",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBD102",
+      "devices": [
+        {
+          "tag": "LS4",
+          "param": "Уровень",
+          "place": "Ёмкость Б-1",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS12",
+          "param": "Уровень",
+          "place": "Ёмкость Б-2",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS14",
+          "param": "Уровень",
+          "place": "Ёмкость Б-3",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "A_PT",
+      "file": "SVP_A_PT",
+      "title": "Площадка А. Давление ёмкостей",
+      "subsystem": "РСУ",
+      "junction_box": "JBAI102",
+      "devices": [
+        {
+          "tag": "PT2",
+          "param": "Давление",
+          "place": "Ёмкость Б-1",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "PT3",
+          "param": "Давление",
+          "place": "Ёмкость Б-2",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "PT4",
+          "param": "Давление",
+          "place": "Ёмкость Б-3",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "A_TT",
+      "file": "SVP_A_TT",
+      "title": "Площадка А. Температура затворной жидкости",
+      "subsystem": "РСУ",
+      "junction_box": "JBAI103",
+      "devices": [
+        {
+          "tag": "TE1",
+          "param": "Температура",
+          "place": "Насос Н-1, обратная линия затворной жидкости",
+          "route": "local",
+          "length_m": 3
+        },
+        {
+          "tag": "TT1",
+          "param": "Температура",
+          "place": "Насос Н-1, у TE1",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "TE2",
+          "param": "Температура",
+          "place": "Насос Н-2, обратная линия затворной жидкости",
+          "route": "local",
+          "length_m": 3
+        },
+        {
+          "tag": "TT2",
+          "param": "Температура",
+          "place": "Насос Н-2, у TE2",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "TE3",
+          "param": "Температура",
+          "place": "Насос Н-3, обратная линия затворной жидкости",
+          "route": "local",
+          "length_m": 3
+        },
+        {
+          "tag": "TT3",
+          "param": "Температура",
+          "place": "Насос Н-3, у TE3",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "A_LS_DCS",
+      "file": "SVP_A_LS_DCS",
+      "title": "Площадка А. Сигнализаторы РСУ",
+      "subsystem": "РСУ",
+      "junction_box": "JBD103",
+      "devices": [
+        {
+          "tag": "LS11",
+          "param": "Уровень",
+          "place": "Ёмкость Б-1",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS13",
+          "param": "Уровень",
+          "place": "Ёмкость Б-2",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS15",
+          "param": "Уровень",
+          "place": "Ёмкость Б-3",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "POST_GAS",
+      "file": "SVP_POST_GAS",
+      "title": "Пост арматуры. Загазованность",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBAI104",
+      "devices": [
+        {
+          "tag": "AT3",
+          "param": "Загазованность",
+          "place": "Пост арматуры",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT4",
+          "param": "Загазованность",
+          "place": "Пост арматуры",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "PARK_GAS_NW",
+      "file": "SVP_PARK_GAS_NW",
+      "title": "Парк ёмкостей. Загазованность северо-запад",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBAI105",
+      "devices": [
+        {
+          "tag": "AT5",
+          "param": "Загазованность",
+          "place": "Обвалование, северо-запад",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT6",
+          "param": "Загазованность",
+          "place": "Обвалование, север",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT7",
+          "param": "Загазованность",
+          "place": "Обвалование, север",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "PARK_GAS_NE",
+      "file": "SVP_PARK_GAS_NE",
+      "title": "Парк ёмкостей. Загазованность северо-восток",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBAI106",
+      "devices": [
+        {
+          "tag": "AT8",
+          "param": "Загазованность",
+          "place": "Обвалование, северо-восток",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT9",
+          "param": "Загазованность",
+          "place": "Обвалование, восток",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT10",
+          "param": "Загазованность",
+          "place": "Обвалование, восток",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "PARK_GAS_SE",
+      "file": "SVP_PARK_GAS_SE",
+      "title": "Парк ёмкостей. Загазованность юго-восток",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBAI107",
+      "devices": [
+        {
+          "tag": "AT11",
+          "param": "Загазованность",
+          "place": "Обвалование, юго-восток",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT12",
+          "param": "Загазованность",
+          "place": "Обвалование, юг",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT13",
+          "param": "Загазованность",
+          "place": "Обвалование, юг",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "PARK_GAS_SW",
+      "file": "SVP_PARK_GAS_SW",
+      "title": "Парк ёмкостей. Загазованность юго-запад",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBAI108",
+      "devices": [
+        {
+          "tag": "AT14",
+          "param": "Загазованность",
+          "place": "Обвалование, юго-запад",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT15",
+          "param": "Загазованность",
+          "place": "Обвалование, запад",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "TANK_A_LS",
+      "file": "SVP_TANK_A_LS",
+      "title": "Резервуар Р-1. Верхний уровень",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBD104",
+      "devices": [
+        {
+          "tag": "LS18",
+          "param": "Уровень",
+          "place": "Резервуар Р-1, HH",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS19",
+          "param": "Уровень",
+          "place": "Резервуар Р-1, HH",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "TANK_B_LS",
+      "file": "SVP_TANK_B_LS",
+      "title": "Резервуар Р-2. Верхний уровень",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBD105",
+      "devices": [
+        {
+          "tag": "LS20",
+          "param": "Уровень",
+          "place": "Резервуар Р-2, HH",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS21",
+          "param": "Уровень",
+          "place": "Резервуар Р-2, HH",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "TANK_C_LS",
+      "file": "SVP_TANK_C_LS",
+      "title": "Резервуар Р-3. Верхний уровень",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBD106",
+      "devices": [
+        {
+          "tag": "LS22",
+          "param": "Уровень",
+          "place": "Резервуар Р-3, HH",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS23",
+          "param": "Уровень",
+          "place": "Резервуар Р-3, HH",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "VESSEL_A_ESD",
+      "file": "SVP_VESSEL_A_ESD",
+      "title": "Ёмкость Е-1. ПАЗ",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBAI109",
+      "devices": [
+        {
+          "tag": "LT8",
+          "param": "Уровень",
+          "place": "Ёмкость Е-1",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT16",
+          "param": "Загазованность",
+          "place": "Площадка у ёмкости Е-1",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS17",
+          "param": "Уровень",
+          "place": "Ёмкость Б-4",
+          "route": "direct",
+          "length_m": 250
+        }
+      ]
+    },
+    {
+      "id": "VESSEL_A_DCS",
+      "file": "SVP_VESSEL_A_DCS",
+      "title": "Ёмкость Е-1 / насос Н-4. РСУ",
+      "subsystem": "РСУ",
+      "junction_box": "JBAI110",
+      "devices": [
+        {
+          "tag": "TE4",
+          "param": "Температура",
+          "place": "Насос Н-4, обратная линия затворной жидкости",
+          "route": "local",
+          "length_m": 3
+        },
+        {
+          "tag": "TT4",
+          "param": "Температура",
+          "place": "Насос Н-4, у TE4",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "PT1",
+          "param": "Давление",
+          "place": "Ёмкость Б-4",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS16",
+          "param": "Уровень",
+          "place": "Ёмкость Б-4",
+          "route": "direct",
+          "length_m": 250
+        }
+      ]
+    },
+    {
+      "id": "VESSEL_C_ESD",
+      "file": "SVP_VESSEL_C_ESD",
+      "title": "Ёмкость Е-3. ПАЗ",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBAI111",
+      "devices": [
+        {
+          "tag": "LT9",
+          "param": "Уровень",
+          "place": "Ёмкость Е-3",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT20",
+          "param": "Загазованность",
+          "place": "Площадка у ёмкости Е-3",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS25",
+          "param": "Уровень",
+          "place": "Ёмкость Б-5",
+          "route": "direct",
+          "length_m": 250
+        }
+      ]
+    },
+    {
+      "id": "VESSEL_C_DCS",
+      "file": "SVP_VESSEL_C_DCS",
+      "title": "Ёмкость Е-3 / насос Н-5. РСУ",
+      "subsystem": "РСУ",
+      "junction_box": "JBAI112",
+      "devices": [
+        {
+          "tag": "TE5",
+          "param": "Температура",
+          "place": "Насос Н-5, обратная линия затворной жидкости",
+          "route": "local",
+          "length_m": 3
+        },
+        {
+          "tag": "TT5",
+          "param": "Температура",
+          "place": "Насос Н-5, у TE5",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "PT5",
+          "param": "Давление",
+          "place": "Ёмкость Б-5",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS24",
+          "param": "Уровень",
+          "place": "Ёмкость Б-5",
+          "route": "direct",
+          "length_m": 250
+        }
+      ]
+    },
+    {
+      "id": "SEAL_LS",
+      "file": "SVP_SEAL_LS",
+      "title": "Гидрозатвор ГЗ-1",
+      "subsystem": "РСУ",
+      "junction_box": "JBAI113",
+      "devices": [
+        {
+          "tag": "LT10",
+          "param": "Уровень",
+          "place": "Гидрозатвор ГЗ-1",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "LS26",
+          "param": "Уровень",
+          "place": "Гидрозатвор ГЗ-1",
+          "route": "direct",
+          "length_m": 250
+        }
+      ]
+    },
+    {
+      "id": "VESSEL_B_LT",
+      "file": "SVP_VESSEL_B_LT",
+      "title": "Ёмкость Е-2. Уровень",
+      "subsystem": "РСУ",
+      "junction_box": "",
+      "devices": [
+        {
+          "tag": "LT5",
+          "param": "Уровень",
+          "place": "Ёмкость Е-2",
+          "route": "direct",
+          "length_m": 250
+        }
+      ]
+    },
+    {
+      "id": "RACK_A_GAS",
+      "file": "SVP_RACK_A_GAS",
+      "title": "Эстакада путей. Загазованность",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBAI114",
+      "devices": [
+        {
+          "tag": "AT17",
+          "param": "Загазованность",
+          "place": "Эстакада путей, запад",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT18",
+          "param": "Загазованность",
+          "place": "Эстакада путей, центр",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT19",
+          "param": "Загазованность",
+          "place": "Эстакада путей, восток",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    },
+    {
+      "id": "RACK_B_GAS",
+      "file": "SVP_RACK_B_GAS",
+      "title": "Эстакада налива. Загазованность",
+      "subsystem": "ПАЗ",
+      "junction_box": "JBAI115",
+      "devices": [
+        {
+          "tag": "AT21",
+          "param": "Загазованность",
+          "place": "Пост налива 2",
+          "route": "jb",
+          "length_m": 15
+        },
+        {
+          "tag": "AT22",
+          "param": "Загазованность",
+          "place": "Пост налива 1",
+          "route": "jb",
+          "length_m": 15
+        }
+      ]
+    }
+  ]
+}

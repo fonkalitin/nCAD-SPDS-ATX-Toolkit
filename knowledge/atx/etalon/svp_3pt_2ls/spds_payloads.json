@@ -1,6 +1,6 @@
 {
  "format": {
-  "documentPath": "C:\\Users\\fonka\\source\\repos\\Nano-MCP-SPDS-combine-main\\runtime\\svp\\SVP_3PT_2LS_r2.dwg",
+  "documentPath": "runtime\\svp\\SVP_3PT_2LS_r2.dwg",
   "format": "A2",
   "horizontal": true,
   "standard": "SPDS",
@@ -100,7 +100,7 @@
    },
    "textHeight": 3.0,
    "layer": "СПДС_ТАБЛИЦЫ",
-   "documentPath": "C:\\Users\\fonka\\source\\repos\\Nano-MCP-SPDS-combine-main\\runtime\\svp\\SVP_3PT_2LS_r2.dwg",
+   "documentPath": "runtime\\svp\\SVP_3PT_2LS_r2.dwg",
    "title": "Таблица КИП"
   },
   {
@@ -132,7 +132,7 @@
    },
    "textHeight": 3.0,
    "layer": "СПДС_ТАБЛИЦЫ",
-   "documentPath": "C:\\Users\\fonka\\source\\repos\\Nano-MCP-SPDS-combine-main\\runtime\\svp\\SVP_3PT_2LS_r2.dwg",
+   "documentPath": "runtime\\svp\\SVP_3PT_2LS_r2.dwg",
    "title": "Аппаратная"
   },
   {
@@ -323,7 +323,7 @@
    },
    "textHeight": 2.5,
    "layer": "СПДС_ТАБЛИЦЫ",
-   "documentPath": "C:\\Users\\fonka\\source\\repos\\Nano-MCP-SPDS-combine-main\\runtime\\svp\\SVP_3PT_2LS_r2.dwg",
+   "documentPath": "runtime\\svp\\SVP_3PT_2LS_r2.dwg",
    "title": "Перечень элементов"
   }
  ]

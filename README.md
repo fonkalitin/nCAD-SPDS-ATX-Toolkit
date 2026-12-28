@@ -8,10 +8,11 @@
 
 | Слой | Куда смотреть |
 |---|---|
-| База знаний АТХ | [knowledge/atx](knowledge/atx/START_HERE.md): правила листа, форматы, связи СПДС, чеклист, экспертная база |
+| База знаний АТХ | [knowledge/atx](knowledge/atx/START_HERE.md): правила листа, форматы, связи СПДС, чеклист, экспертная база, [учебный датасет](knowledge/atx/textbook/atx_agent_textbook.json) |
 | Модель данных 7.3 | [онтология](knowledge/atx/model/ontology-7.3/README.md): каркас, атрибуты, примеры, иерархия комплекта |
 | Структуры СПДС | шаблоны БД, нативная проба, обезличенная геометрия листа внешних проводок |
-| Навыки | [skills/README.md](skills/README.md) |
+| Навыки | [skills/README.md](skills/README.md): СВП, материалы, блоки, стенд, эскиз, 3D, планы трасс, экспертиза |
+| Документы продукта | [CAPABILITIES.md](docs/CAPABILITIES.md), [канон внешних проводок](docs/39_ATX_EXTERNAL_WIRING_CANON.md), [планы трасс](knowledge/atx/docs/214_ATX_ROUTE_PLAN_PATTERNS.md) |
 | MCP | [knowledge/mcp/README.md](knowledge/mcp/README.md), шлюз `http://127.0.0.1:8765/mcp` |
 
 ## Кейс 1. Генерация схем соединений внешних проводок
@@ -23,6 +24,7 @@
 | [SVP_3PT_2LS](examples/svp/svp_3pt_2ls/README.md) | PT101…PT103 через JBAI101, LS201/LS202 напрямую |
 | [SVP_2TT_PT_LS](examples/svp/svp_2tt_pt_ls/README.md) | TE101/TE102 → TT101/TT102 через JBAI101; PT201 и LS301 напрямую |
 | [SVP_2FT_LT_TT](examples/svp/svp_2ft_lt_tt/README.md) | FT101/FT102 через JBAI101; TE101 → TT101 и LT201 напрямую |
+| [Учебная книга, 22 листа](examples/svp/svp_book/README.md) | площадка А, парк ёмкостей, резервуары, эстакады |
 
 ![SVP_3PT_2LS](examples/svp/svp_3pt_2ls/SVP_3PT_2LS.png)
 
@@ -38,6 +40,10 @@
 ## Кейс 3. Проверка комплекта документации АТХ
 
 [Проверить комплект документации АТХ](examples/prompts/04-review-atx-kit.md).
+
+Обезличенный эталон комплекта: [examples/atx-review/demo-kit](examples/atx-review/demo-kit/README.md).
+
+Черновики документов марки без метаданных и JSON-шаблоны: [examples/atx-docs](examples/atx-docs/README.md), [knowledge/atx/templates](knowledge/atx/templates/README.md).
 
 ## Стек после первого запуска
 

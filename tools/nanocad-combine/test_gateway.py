@@ -51,7 +51,7 @@ for line in sys.stdin:
         gateway = Gateway({"svp": {"command": [sys.executable, "-u", str(server)]}})
         try:
             self.assertFalse(gateway.errors)
-            self.assertTrue({"svp__sheets.list", "svp__scheme.preview"}.issubset(gateway.routes))
+            self.assertTrue({"svp__sheets.list", "svp__scheme.preview", "svp__book.build"}.issubset(gateway.routes))
         finally:
             gateway.close()
 

@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    NcTextures — команда NCTEX: материалы с фото-текстурой и масштабом плитки в мм.
+    COM nanoCAD (IAcadMaterial) карт не умеет, а MATERIAL из DXF nanoCAD грузит без текстуры.
+    Сборка: MSBuild.exe tools\nanocad-textures\NcTextures.csproj /p:Configuration=Release
+    Загрузка: NETLOAD dist\NcTextures.dll (повторный NETLOAD того же имени игнорируется).
+  -->
+
+  <PropertyGroup>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <NanoCadHostBin Condition="'$(NanoCadHostBin)'==''">C:\Program Files\Nanosoft\nanoCAD x64 26.0\bin</NanoCadHostBin>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- Повышать после правки кода: новое имя сборки и команды NCTEX<ver> грузится без перезапуска. -->
+    <TexVer>3</TexVer>
+    <AssemblyName>NcTextures$(TexVer)</AssemblyName>
+    <RootNamespace>NcTextures</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="hostmgd">   <HintPath>$(NanoCadHostBin)\hostmgd.dll</HintPath>   <Private>false</Private></Reference>
+    <Reference Include="hostdbmgd"> <HintPath>$(NanoCadHostBin)\hostdbmgd.dll</HintPath> <Private>false</Private></Reference>
+  </ItemGroup>
+
+  <Target Name="WriteVer" BeforeTargets="CoreCompile">
+    <WriteLinesToFile File="$(IntermediateOutputPath)Ver.g.cs" Overwrite="true" WriteOnlyWhenDifferent="true"
+                      Lines="namespace NcTextures { static class Ver { public const string Cmd = &quot;NCTEX$(TexVer)&quot;%3B } }" />
+    <ItemGroup><Compile Include="$(IntermediateOutputPath)Ver.g.cs" /></ItemGroup>
+  </Target>
+
+  <Target Name="CopyToDist" AfterTargets="CoreCompile">
+    <MakeDir Directories="$(MSBuildProjectDirectory)\dist" />
+    <Copy SourceFiles="$(IntermediateOutputPath)$(AssemblyName).dll"
+          DestinationFiles="$(MSBuildProjectDirectory)\dist\$(AssemblyName).dll"
+          Condition="Exists('$(IntermediateOutputPath)$(AssemblyName).dll')" />
+  </Target>
+
+</Project>

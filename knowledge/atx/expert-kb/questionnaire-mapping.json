@@ -1,0 +1,728 @@
+{
+  "version": "1.0.0",
+  "scope": "Обезличенный словарь подписей опросных листов. Заполненные значения, имена файлов и контрольные суммы не входят.",
+  "coverage": {
+    "labels": 80,
+    "mapped": 58,
+    "structural": 8,
+    "unmapped": 14
+  },
+  "rows": [
+    {
+      "label": "Перечень позиций",
+      "status": "structural",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Заголовок/структурная строка"
+    },
+    {
+      "label": "Позиционное обозначение (количество):",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "neighbor_labels": [
+        "Лист №:"
+      ],
+      "concept_id": "identity",
+      "meaning": "Обозначения экземпляров и их количество; тег не гарантирует идентичность между документами.",
+      "design_consequence": "Сопоставить позиции со СВП и ведомостью, не считать число подписей количеством приборов."
+    },
+    {
+      "label": "Позиция (количество)",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "neighbor_labels": [
+        "Изм."
+      ],
+      "concept_id": "identity",
+      "meaning": "Обозначения экземпляров и их количество; тег не гарантирует идентичность между документами.",
+      "design_consequence": "Сопоставить позиции со СВП и ведомостью, не считать число подписей количеством приборов."
+    },
+    {
+      "label": "Технологические параметры",
+      "status": "structural",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Заголовок/структурная строка"
+    },
+    {
+      "label": "Агрегатное состояние",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "phase",
+      "meaning": "Фаза среды при рабочих условиях.",
+      "design_consequence": "Определяет пригодность принципа измерения и отбора импульса."
+    },
+    {
+      "label": "Среда",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "medium",
+      "meaning": "Состав и свойства измеряемой технологической среды.",
+      "design_consequence": "Проверить материалы смачиваемых частей, уплотнения, коррозию и опасные свойства."
+    },
+    {
+      "label": "Особые условия",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "special_conditions",
+      "meaning": "Дополнительные условия процесса или эксплуатации, не заданные основными графами.",
+      "design_consequence": "Раскрыть каждое условие отдельно; не путать со специальными условиями сертификата Ex."
+    },
+    {
+      "label": "Температура (раб./ расч .) ,",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "process_temperature",
+      "meaning": "Рабочая и расчетная температуры процесса — разные значения.",
+      "design_consequence": "Проверить пределы смачиваемых частей, разделителя и охлаждения; не подменять температурой воздуха."
+    },
+    {
+      "label": "Д авление (раб./ расч .) ,",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "process_pressure",
+      "meaning": "Рабочее и расчетное давление с отдельным указанием вида давления и единицы.",
+      "design_consequence": "Проверить прочность присоединения и перегрузку; диапазон измерения не равен расчетному давлению."
+    },
+    {
+      "label": "Плотность,",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "density",
+      "meaning": "Плотность при оговоренных температуре и давлении.",
+      "design_consequence": "Нужна для гидростатического уровня и пригодности сигнализатора; единицу восстановить из оригинала."
+    },
+    {
+      "label": "Вязкость,",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "viscosity",
+      "meaning": "Динамическая или кинематическая вязкость; вид величины должен быть указан.",
+      "design_consequence": "Оценить отклик, загрязнение чувствительного элемента и импульсной линии."
+    },
+    {
+      "label": "Место отбора импульса",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "pressure_tap",
+      "meaning": "Точка технологического отбора давления.",
+      "design_consequence": "Связать с аппаратом, импульсной линией и монтажным узлом."
+    },
+    {
+      "label": "Система управления",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "control_system",
+      "meaning": "Принадлежность канала к системе управления или защиты.",
+      "design_consequence": "Сопоставить канал РСУ/ПАЗ, требования независимости и кабельный маршрут."
+    },
+    {
+      "label": "Требования к датчику",
+      "status": "structural",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Заголовок/структурная строка"
+    },
+    {
+      "label": "Производитель и модель",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "product",
+      "meaning": "Идентификация изделия и исполнения, включая заказной код.",
+      "design_consequence": "По точной модификации искать питание, выводы, сертификат и ограничения."
+    },
+    {
+      "label": "Маркировка взрывозащиты",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "ex_marking",
+      "meaning": "Полная маркировка выбранного исполнения.",
+      "design_consequence": "Сопоставить зону, группу, температуру, сертификат и особые условия; одной буквы i/d недостаточно."
+    },
+    {
+      "label": "Выходной сигнал",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "signal",
+      "meaning": "Электрический интерфейс и диагностическое поведение выхода.",
+      "design_consequence": "Определяет тип входа, барьер/реле, питание и число жил; активность уточнять отдельно."
+    },
+    {
+      "label": "Измеряемый параметр",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "measurand",
+      "meaning": "Физическая величина или дискретное событие.",
+      "design_consequence": "Проверить функциональное назначение тега и настройку канала."
+    },
+    {
+      "label": "Шкала прибора (диапазон уставок ),",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "range",
+      "meaning": "Настроенный диапазон или диапазон допустимых уставок.",
+      "design_consequence": "Не смешивать предел сенсора, шкалу, уставку и аварийный предел."
+    },
+    {
+      "label": "Погрешность измерения",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "accuracy",
+      "meaning": "Требование к погрешности с базой нормирования и условиями.",
+      "design_consequence": "Проверить полную цепь измерения; проценты без базы нормирования неоднозначны."
+    },
+    {
+      "label": "Местный индикатор ( жк -экран )",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "display",
+      "meaning": "Наличие и исполнение местной индикации.",
+      "design_consequence": "Учесть климат, ориентацию и доступность чтения; не выводить наличие по модели без кода."
+    },
+    {
+      "label": "Внешняя окраска корпуса",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "finish",
+      "meaning": "Цвет/покрытие корпуса или компонента согласно контексту.",
+      "design_consequence": "Согласовать заказ и спецификацию; цвет не доказывает Ex или назначение электрической цепи."
+    },
+    {
+      "label": "Присоединение датчика",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "device_connection",
+      "meaning": "Присоединительный интерфейс прибора; назначение уточняется по соседним строкам.",
+      "design_consequence": "Проверить геометрию, резьбу/фланец и сторону интерфейса; не считать автоматически кабельным вводом."
+    },
+    {
+      "label": "Присоединение к технологическому процессу",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "neighbor_labels": [
+        "Резьбовое присоединение 2-х вентильный блок"
+      ],
+      "concept_id": "process_connection",
+      "meaning": "Механическая граница с процессом, включая арматуру/манифольд.",
+      "design_consequence": "Согласовать давление, температуру, материалы и монтажный узел."
+    },
+    {
+      "label": "Жидкость для заполнения капилляра и разделителя",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "fill_fluid",
+      "meaning": "Заполняющая жидкость выносного разделителя.",
+      "design_consequence": "Проверить диапазон температур, совместимость и динамику; не выбирать без паспорта."
+    },
+    {
+      "label": "Подвод импульсных трубок",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "impulse_tubing",
+      "meaning": "Способ и направление подведения импульсных линий.",
+      "design_consequence": "Определяет монтажные габариты, арматуру и трассу трубок."
+    },
+    {
+      "label": "Сторона высокого давления",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "high_pressure_side",
+      "meaning": "Порт высокого давления дифференциального прибора.",
+      "design_consequence": "Сопоставить H/L с технологическими отборами, чтобы исключить обратный знак."
+    },
+    {
+      "label": "Дополнительные п ринадлежности",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "accessories",
+      "meaning": "Состав поставки сверх базового прибора.",
+      "design_consequence": "Разделить поставку изготовителя и проектные материалы для исключения двойного учета."
+    },
+    {
+      "label": "Обжимные фитинги для присоединения импульсных линий из нерж. стали",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "tube_fittings",
+      "meaning": "Фитинги для трубной импульсной линии.",
+      "design_consequence": "Согласовать наружный диаметр трубки, материал, давление и ответную резьбу."
+    },
+    {
+      "label": "Требования к кабельным вводам",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "glands",
+      "meaning": "Требования к конкретным вводам и закрытию неиспользуемых отверстий.",
+      "design_consequence": "Проверить тип кабеля/брони, уплотняемые диаметры, резьбу, Ex, температуру и сертификат."
+    },
+    {
+      "label": "Количество к абельны х ввод ов",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "entry_schedule",
+      "meaning": "Число и тип занятых/резервных вводов и заглушек.",
+      "design_consequence": "Сопоставить число кабелей, расположение по сторонам и комплектность."
+    },
+    {
+      "label": "Диаметр кабеля, мм",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "cable_diameter",
+      "meaning": "Диаметр кабеля в месте уплотнения, а не сечение жилы.",
+      "design_consequence": "Выбрать диапазон ввода по паспортным допускам диаметра; для брони могут требоваться несколько диаметров.",
+      "unit": "mm"
+    },
+    {
+      "label": "Плотность среды,",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "density",
+      "meaning": "Плотность при оговоренных температуре и давлении.",
+      "design_consequence": "Нужна для гидростатического уровня и пригодности сигнализатора; единицу восстановить из оригинала."
+    },
+    {
+      "label": "Вязкость среды,",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "viscosity",
+      "meaning": "Динамическая или кинематическая вязкость; вид величины должен быть указан.",
+      "design_consequence": "Оценить отклик, загрязнение чувствительного элемента и импульсной линии."
+    },
+    {
+      "label": "Место установки",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "neighbor_labels": [
+        "Линия P2004 4"
+      ],
+      "concept_id": "installation_location",
+      "meaning": "Аппарат, линия или конструкция установки прибора.",
+      "design_consequence": "Уточняет монтаж, трассу и условия среды; сама строка не доказывает классификацию зоны."
+    },
+    {
+      "label": "Характеристики трубопровода / емкости",
+      "status": "structural",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Заголовок/структурная строка"
+    },
+    {
+      "label": "Тип ёмкости",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "vessel_type",
+      "meaning": "Конструкция аппарата установки.",
+      "design_consequence": "Определяет монтажный узел и возможность установки сенсора."
+    },
+    {
+      "label": "Размер трубопровода ( ДнхS ) / Ду , мм",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "pipe_size",
+      "meaning": "Наружный диаметр и стенка либо условный проход — разные обозначения.",
+      "design_consequence": "Не принимать одно число одновременно за DN и наружный диаметр.",
+      "unit": "mm"
+    },
+    {
+      "label": "Материал ёмкости (трубопровода)",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "vessel_material",
+      "meaning": "Материал элемента процесса в точке установки.",
+      "design_consequence": "Согласовать сварку/присоединение и коррозионную совместимость."
+    },
+    {
+      "label": "Длина штуцера, мм",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "nozzle_geometry",
+      "meaning": "Геометрия и ориентация монтажного штуцера.",
+      "design_consequence": "Проверить проход, длину сенсора, мертвую зону и доступ для демонтажа.",
+      "unit": "mm"
+    },
+    {
+      "label": "Диаметр штуцера, мм",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "nozzle_geometry",
+      "meaning": "Геометрия и ориентация монтажного штуцера.",
+      "design_consequence": "Проверить проход, длину сенсора, мертвую зону и доступ для демонтажа.",
+      "unit": "mm"
+    },
+    {
+      "label": "Расположение штуцера",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "neighbor_labels": [
+        "Сбоку"
+      ],
+      "concept_id": "nozzle_geometry",
+      "meaning": "Геометрия и ориентация монтажного штуцера.",
+      "design_consequence": "Проверить проход, длину сенсора, мертвую зону и доступ для демонтажа."
+    },
+    {
+      "label": "Схема подключения",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "wiring",
+      "meaning": "Паспортная электрическая схема конкретного исполнения.",
+      "design_consequence": "Нужны номера выводов, полярность и роль питания; сухой контакт не равен NAMUR."
+    },
+    {
+      "label": "Напряжение питания",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "supply",
+      "meaning": "Диапазон питания конкретного блока, не номинал сети вообще.",
+      "design_consequence": "Проверить min/max, AC/DC, потребление и бюджет падения напряжения до клемм нагрузки."
+    },
+    {
+      "label": "Тип датчика",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "sensor_type",
+      "meaning": "Принцип действия и исполнение чувствительного элемента.",
+      "design_consequence": "Определяет применимость к среде, пороги и схему интерфейса."
+    },
+    {
+      "label": "Длина сенсора, мм",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "sensor_length",
+      "meaning": "Длина чувствительного элемента согласно чертежу изготовителя.",
+      "design_consequence": "Сопоставить длину штуцера, погружение и препятствия; не считать длиной кабеля.",
+      "unit": "mm"
+    },
+    {
+      "label": "Эскиз монтажа прибора",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "drawing",
+      "meaning": "Графическое основание геометрии и ориентации.",
+      "design_consequence": "Нужен визуальный просмотр; извлеченный текст не заменяет рисунок."
+    },
+    {
+      "label": "Количество кабельных вводов",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "entry_schedule",
+      "meaning": "Число и тип занятых/резервных вводов и заглушек.",
+      "design_consequence": "Сопоставить число кабелей, расположение по сторонам и комплектность."
+    },
+    {
+      "label": "Диаметры кабелей, мм",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "cable_diameter",
+      "meaning": "Диаметр кабеля в месте уплотнения, а не сечение жилы.",
+      "design_consequence": "Выбрать диапазон ввода по паспортным допускам диаметра; для брони могут требоваться несколько диаметров.",
+      "unit": "mm"
+    },
+    {
+      "label": "Требования к вторичному преобразователю сигнала",
+      "status": "structural",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Заголовок/структурная строка"
+    },
+    {
+      "label": "Вторичный преобразователь",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "secondary_converter",
+      "meaning": "Отдельный интерфейсный/измерительный блок.",
+      "design_consequence": "Разделить питание/сигнал прибора и вторичного блока; «нет» не означает отсутствие барьера в шкафу."
+    },
+    {
+      "label": "Температура (раб./ расч .),",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "process_temperature",
+      "meaning": "Рабочая и расчетная температуры процесса — разные значения.",
+      "design_consequence": "Проверить пределы смачиваемых частей, разделителя и охлаждения; не подменять температурой воздуха."
+    },
+    {
+      "label": "Давление (раб./ расч .),",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "process_pressure",
+      "meaning": "Рабочее и расчетное давление с отдельным указанием вида давления и единицы.",
+      "design_consequence": "Проверить прочность присоединения и перегрузку; диапазон измерения не равен расчетному давлению."
+    },
+    {
+      "label": "Сторона « A »",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Сторона « D »",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "neighbor_labels": [
+        "Сторона « B »"
+      ],
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Сторона « C »",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Рис. 1 Общий эскиз коробки соединительной взрывозащищенной (вид спереди, крышка условно снята)",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Рис. 2 Общий эскиз коробки соединительной взрывозащищенной . Вариант 2 (вид спереди, крышка условно снята)",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Общие требования",
+      "status": "structural",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Заголовок/структурная строка"
+    },
+    {
+      "label": "Тип",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Материал корпуса",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "enclosure_material",
+      "meaning": "Материал оболочки коробки.",
+      "design_consequence": "Учитывать коррозию, механические условия и соединение защитных проводников."
+    },
+    {
+      "label": "Габаритные размеры",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "enclosure_dimensions",
+      "meaning": "Размеры коробки с явно заданными осями.",
+      "design_consequence": "Проверить компоновку клемм, вводов, радиусы изгиба и обслуживание."
+    },
+    {
+      "label": "Требования к кабельным вводам и заглушкам",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "glands",
+      "meaning": "Требования к конкретным вводам и закрытию неиспользуемых отверстий.",
+      "design_consequence": "Проверить тип кабеля/брони, уплотняемые диаметры, резьбу, Ex, температуру и сертификат."
+    },
+    {
+      "label": "Количество и тип кабельных вводов и заглушек",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "neighbor_labels": [
+        "Тип ввода",
+        "Наружный диаметр кабеля",
+        "Количество кабельных вводов на стороне"
+      ],
+      "concept_id": "entry_schedule",
+      "meaning": "Число и тип занятых/резервных вводов и заглушек.",
+      "design_consequence": "Сопоставить число кабелей, расположение по сторонам и комплектность."
+    },
+    {
+      "label": "« D » (слева)",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "neighbor_labels": [
+        "« C » (снизу)",
+        "« B » (справа)",
+        "Взрывозащищенные защитные пробки"
+      ],
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Требования к клеммам",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "terminals",
+      "meaning": "Функции и параметры клеммных элементов.",
+      "design_consequence": "Проверить сечение/гибкость/наконечник, число проводников, перемычки, напряжение, ток и условия Ex."
+    },
+    {
+      "label": "Количество",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "quantity",
+      "meaning": "Количество указанного в соседнем контексте изделия.",
+      "design_consequence": "Не суммировать разные уровни: приборы, клеммы и точки зажима."
+    },
+    {
+      "label": "Цвет",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "finish",
+      "meaning": "Цвет/покрытие корпуса или компонента согласно контексту.",
+      "design_consequence": "Согласовать заказ и спецификацию; цвет не доказывает Ex или назначение электрической цепи."
+    },
+    {
+      "label": "Дополнительные требования",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "additional_requirements",
+      "meaning": "Свободный текст требований конкретного ОЛ.",
+      "design_consequence": "Каждое требование разбирать отдельно; не переносить в универсальную норму."
+    },
+    {
+      "label": "Снаружи корпуса коробки",
+      "status": "structural",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "neighbor_labels": [
+        "Штырь для подключения защитного заземления (внешний / внутренний)"
+      ],
+      "reason": "Заголовок/структурная строка"
+    },
+    {
+      "label": "Кронштейны внешние для установки на вертикальную поверхность (скобы)",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Петли внешние для крепления крышки (откидная крышка)",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Кольца заземления под каждый кабельный ввод",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Внутри корпуса коробки",
+      "status": "structural",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "neighbor_labels": [
+        "DIN-рейка по ГОСТ Р МЭК 60715-2003 (для установки клемм)"
+      ],
+      "reason": "Заголовок/структурная строка"
+    },
+    {
+      "label": "Шина изолированная для подключения кабельных экранов (FE)",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Шина для подключения проводников заземления (PE)",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Монтажная панель",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Дополнительное оборудование (указать)",
+      "status": "unmapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "reason": "Нужно прочитать оригинальную структуру, рисунок или специальное требование; автоматическое толкование не назначено"
+    },
+    {
+      "label": "Эскиз коробки",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "drawing",
+      "meaning": "Графическое основание геометрии и ориентации.",
+      "design_consequence": "Нужен визуальный просмотр; извлеченный текст не заменяет рисунок."
+    },
+    {
+      "label": "Зона размещения",
+      "status": "mapped",
+      "interpretation_status": "expert_review",
+      "normative_basis": "not_verified",
+      "concept_id": "hazardous_location",
+      "meaning": "Указание среды размещения и классификации зоны, если заполнено.",
+      "design_consequence": "Проверить по классификации проекта, не назначать зону по названию технологического объекта."
+    }
+  ]
+}

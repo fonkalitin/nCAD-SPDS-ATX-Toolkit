@@ -1,0 +1,49 @@
+{
+  "source_id": "local-corpus-slice",
+  "inventory_scope": "корневой каталог исследованной выборки",
+  "files_total": 151,
+  "by_extension": {
+    ".pdf": 8,
+    ".dwg": 39,
+    "word_docs": 76,
+    ".xlsm": 6,
+    ".xls": 4,
+    ".csv": 18
+  },
+  "by_generalized_role": {
+    "pdf": 8,
+    "dwg_plan": 5,
+    "dwg_scheme_or_other": 34,
+    "OL_PT_PDT": 5,
+    "OL_LS": 2,
+    "OL_JB": 6,
+    "SMO": 5,
+    "xlsm": 6,
+    "OL_FE": 1,
+    "OL_TG": 2,
+    "OL_TE_TT": 3,
+    "OL_PG": 2,
+    "OL_FT": 2,
+    "OL_LT_LDT": 3,
+    "OL_XV": 2,
+    "OL_AT": 2,
+    "OL_PB": 4,
+    "VR": 6,
+    "DR": 3,
+    "ID": 3,
+    "PZK": 5,
+    "POL": 6,
+    "SO": 5,
+    "TZ": 4,
+    "IO": 2,
+    "IZM": 1,
+    "OL": 1,
+    "OTHER": 1,
+    "xls": 4,
+    "csv": 18
+  },
+  "content_review": {
+    "pending": 151
+  },
+  "caveat": "Счётчики описывают один локальный срез. Имена файлов, шифры и контрольные суммы исходников не публикуются."
+}

@@ -1,0 +1,163 @@
+{
+  "profile_id": "atx_dataset_profile",
+  "profile_version": "1.0.0",
+  "language": "ru",
+  "purpose": "Переиспользуемое описание состава выборки комплектов АТХ, структуры документов и наблюдаемых вариантов схем внешних проводок.",
+  "source": {
+    "root": "<внешний корпус примеров>",
+    "inventory_scope": "корневой каталог исследованной выборки",
+    "inventory_observed": {
+      "extensions": [".dwg", ".pdf", "word_docs", ".csv", ".xls", ".xlsm"],
+      "note": "Количества конкретной выгрузки не являются постоянной характеристикой базы."
+    },
+    "scope_caveat": "Filename-based project grouping is provisional until confirmed against title blocks and content."
+  },
+  "evidence_policy": {
+    "statuses": [
+      {"id": "printed_confirmed", "meaning": "Read in PDF or visually checked plotted/rendered DWG view."},
+      {"id": "native_candidate", "meaning": "Extracted from native DWG entities, without visual confirmation."},
+      {"id": "source_candidate", "meaning": "Found in Word, XLSM, XLS or CSV as a source or supporting value."},
+      {"id": "inferred", "meaning": "Relationship or meaning proposed from multiple clues, not directly labeled."},
+      {"id": "unknown", "meaning": "Missing, conflicting, or not checked."}
+    ],
+    "evidence_record_fields": [
+      "source_file",
+      "document_or_sheet",
+      "source_location_or_object",
+      "raw_value",
+      "extraction_method",
+      "revision_or_date_if_available",
+      "status"
+    ],
+    "preserve_raw_values": true,
+    "do_not_persist_as_project_ids": ["DWG handle", "ObjectId", "session cursor"]
+  },
+  "format_roles": {
+    "DWG": "Native geometry, layers, blocks, dimensions, modelspace frames and/or named layouts. Text extraction can miss nested blocks and graphic tables.",
+    "PDF": "Published sheet view useful for print-scale and visual verification. A file can contain multiple continuation sheets.",
+    "WORD": "Observed registers, equipment/material specifications, general notes, document indices, technical assignments, demolition and commissioning information.",
+    "XLS_XLSM": "Observed instrument, parameter, subsystem, line/equipment, material, medium, temperature, pressure and stamp-oriented tables. Workbook sheet names do not prove a DWG join key.",
+    "CSV": "Observed CP1251, semicolon-delimited, no header. Short and wide row shapes occur and require project-specific column interpretation."
+  },
+  "word_roles_observed": {
+    "ОЛ": "Position lists, quantity, sheet number and technical parameter tables.",
+    "JB": "Junction box sketch and side/terminal representation.",
+    "ПОЛ": "Questionnaire-sheet list.",
+    "СМО": "Position, installation place, medium, quantity, sheet and note.",
+    "СО": "Equipment and material specification.",
+    "ПЗК": "General equipment and installation notes.",
+    "ВР": "Inputs for commissioning cost estimate.",
+    "ДР": "Demolition instructions.",
+    "ИД": "Document index with format, designation, title, quantity and sheets.",
+    "ТЗ": "Technical assignment.",
+    "ТЗ.ЭО": "Technical assignment for electrical equipment.",
+    "ИЗМ": "Change-related authorization/document. Confirm exact role in the specific project."
+  },
+  "csv_shapes_observed": {
+    "encoding": "CP1251",
+    "delimiter": ";",
+    "header": false,
+    "first_four_fields_in_short_shape": ["position", "location_or_object", "parameter", "subsystem"],
+    "wide_shape_semantics": "Contains additional technological and auxiliary values. Map fields only after inspection of the specific project."
+  },
+  "project_group_patterns": [
+    {"patterns": ["external_electrical_wiring", "legacy_modelspace_frame"], "confidence": "medium"},
+    {"patterns": ["atx_plan", "external_electrical_wiring"], "confidence": "medium"},
+    {"patterns": ["external_electrical_wiring", "pneumatic_air_distribution", "atx_plan"], "confidence": "high"},
+    {"patterns": ["route_plan", "external_electrical_wiring"], "confidence": "medium"},
+    {"patterns": ["atx_plan", "tx_scheme", "multi_sheet_external_wiring"], "confidence": "high"},
+    {"patterns": ["route_plan", "multi_sheet_external_wiring", "cabinet_cross_reference"], "confidence": "high"},
+    {"patterns": ["named_layouts", "external_electrical_wiring", "register_layout"], "confidence": "high"}
+  ],
+  "diagram_types": [
+    {
+      "id": "external_electrical_wiring",
+      "purpose": "Connect field instruments and actuators through cable segments, junction boxes and terminals to cabinets or equipment.",
+      "typical_content": ["position_or_loop", "field_device", "junction_box", "cable_or_wire_mark", "terminal_mapping", "cabinet_or_terminal_row", "length_if_given", "PE_or_shield_note", "sheet_cross_reference"],
+      "confidence": "high"
+    },
+    {
+      "id": "principle_electrical_scheme",
+      "purpose": "Electrical principle representation. Some sampled title text co-occurs with external wiring title text, so classify by actual frame and content.",
+      "confidence": "medium"
+    },
+    {
+      "id": "pneumatic_air_distribution",
+      "purpose": "Show instrument air collector and pneumatic supply lines as a separate medium graph.",
+      "confidence": "high"
+    },
+    {
+      "id": "route_plan",
+      "purpose": "Show physical placement and cable/tube route context. Does not by itself establish terminal-level wiring.",
+      "confidence": "medium"
+    },
+    {
+      "id": "tabular_connection_scheme",
+      "purpose": "Repeat instrument loop rows with cable IDs and lengths, box/terminal details, notes and material list.",
+      "confidence": "high"
+    }
+  ],
+  "connection_path_patterns": [
+    {"id": "field_to_cabinet_via_jb", "sequence": ["field_instrument", "cable_segment", "junction_box", "cable_segment", "cabinet_or_terminal_row"], "medium": "electrical"},
+    {"id": "field_to_cabinet_with_intermediate_nodes", "sequence": ["field_instrument", "junction_or_transition_box", "intermediate_terminal_node", "cabinet"], "medium": "electrical"},
+    {"id": "thermoelectric_sensor_run", "sequence": ["temperature_sensor", "thermoelectric_or_compensating_wire", "junction_box", "cabinet"], "medium": "electrical", "preserve_if_explicit": ["wire_type", "polarity"]},
+    {"id": "cabinet_to_actuator", "sequence": ["cabinet_or_control_cabinet", "cable_segment", "actuator"], "medium": "electrical", "optional_separate_circuits": ["heating", "power"]},
+    {"id": "air_header_to_consumer", "sequence": ["instrument_air_header", "pneumatic_line", "field_consumer"], "medium": "pneumatic"},
+    {"id": "existing_connection", "sequence": ["existing_line_or_equipment", "connection_as_drawn"], "preserve_status": "existing"}
+  ],
+  "graphic_and_structural_patterns": {
+    "observed_sheet_compositions": [
+      "dense Modelspace with frames drawn as entities",
+      "multiple framed sheets in Modelspace, including start, continuation and end sheets",
+      "named layouts for scheme and registers",
+      "single-page A3 tabular wiring PDF",
+      "multi-page tabular wiring PDF with continuation sheets"
+    ],
+    "recurring_elements": ["frame", "title_block", "sheet_number", "continuation_marker", "position_or_loop_label", "wiring_line", "junction_box", "terminal", "notes", "element_list_or_material_table"],
+    "layer_names_are_normative": false,
+    "color_and_linetype_are_sufficient_for_semantic_classification": false,
+    "visual_check_required_for_nested_blocks_and_graphic_tables": true,
+    "style_catalog_completeness": "Partial. Full font, scale, color, linetype and lineweight inventory was not measured across all files."
+  },
+  "canonical_connection_record": {
+    "project_id": "string_or_unknown",
+    "document_id": "string_or_unknown",
+    "sheet_id": "string_or_unknown",
+    "loop_id": "string_or_unknown",
+    "from_node": "stable_node_id_or_unknown",
+    "to_node": "stable_node_id_or_unknown",
+    "medium": "unknown",
+    "cable_or_tube_mark": "string_or_unknown",
+    "product_type": "string_or_unknown",
+    "core_or_terminal_mapping": [],
+    "length_value": null,
+    "length_unit": "unknown",
+    "shield_pe_fe": {"status": "unknown", "details": null},
+    "existing_status": "unknown",
+    "source_evidence": []
+  },
+  "validation_rules": [
+    "Keep nodes separate from physical cable, wire and pneumatic line segments.",
+    "Keep raw source strings and source locations for every normalized value.",
+    "Do not merge PE, FE, shield, armor or signal cores without explicit evidence.",
+    "Keep electrical and pneumatic edges in separate medium classes.",
+    "Do not infer missing cable product, core count, cross-section, length or terminal mapping from another drawing.",
+    "Resolve sheet cross-references against the project document set and retain unresolved references as unknown.",
+    "Preserve conflicting values and report the conflict rather than silently selecting one.",
+    "Use title block and content to validate filename-based project grouping."
+  ],
+  "mcp_read_guidance": {
+    "cursor_warning": "A query cursor can become stale when document revision changes. Refresh structure and restart the query without reusing stale cursor state.",
+    "text_search_warning": "Text filters can miss nested block content and graphical tables. Cross-check native query, structure and rendered layout.",
+    "handle_scope": "Document/session-local only.",
+    "source_safety": "Read and inspect. Do not save source DWG unless a separate editing task explicitly requires it. Restore the initial active document after inspection."
+  },
+  "known_limits": [
+    "Only a representative set of DWGs received MCP and visual inspection. Counts and patterns are snapshots, not invariants.",
+    "Office macros were not executed.",
+    "All CSV column meanings beyond the observed first four short-form fields require project-level verification.",
+    "A complete abbreviation dictionary and universal layer/style standard were not established.",
+    "Filename prefix similarity alone does not establish project membership or revision lineage."
+  ],
+  "related_documentation": "../../docs/40_ATX_DATASET_STRUCTURE.md"
+}

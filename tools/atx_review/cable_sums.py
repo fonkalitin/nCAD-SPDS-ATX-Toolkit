@@ -20,7 +20,8 @@ def sum_by_mark(rows: list[dict[str, Any]]) -> dict[str, float]:
 def compare_cable_sums(payload: dict[str, Any]) -> dict[str, Any]:
     scheme = sum_by_mark(payload.get("scheme") or [])
     bom = sum_by_mark(payload.get("bom") or [])
-    so = {_norm_mark(mark): float(length) for mark, length in (payload.get("so") or {}).items()}
+    so_src = payload.get("so") or payload.get("soi") or {}
+    so = {_norm_mark(mark): float(length) for mark, length in so_src.items()}
     marks = sorted(set(scheme) | set(bom) | set(so))
     rows = []
     mismatches = []

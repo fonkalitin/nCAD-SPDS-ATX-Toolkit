@@ -669,7 +669,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0025"
@@ -696,7 +696,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0026"
@@ -723,7 +723,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0027"
@@ -750,7 +750,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0028"
@@ -777,7 +777,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0029"
@@ -804,7 +804,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0030"
@@ -831,7 +831,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0031"
@@ -858,7 +858,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0032"
@@ -885,7 +885,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0033"
@@ -912,7 +912,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0034"
@@ -939,7 +939,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0035"
@@ -966,7 +966,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0036"
@@ -993,7 +993,7 @@
       "rotation": 0,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0037"
@@ -1884,7 +1884,7 @@
       "rotation": 1.5707963267948966,
       "horizontal_mode": "TextLeft",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0070"
@@ -1938,7 +1938,7 @@
       "rotation": 1.5707963267948966,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0072"
@@ -1965,7 +1965,7 @@
       "rotation": 1.5707963267948966,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0073"
@@ -1992,7 +1992,7 @@
       "rotation": 1.5707963267948966,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0074"
@@ -4125,7 +4125,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0153"
@@ -4368,7 +4368,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0162"
@@ -4395,7 +4395,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0163"
@@ -4422,7 +4422,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0164"
@@ -4449,7 +4449,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0165"
@@ -4476,7 +4476,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0166"
@@ -4719,7 +4719,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0175"
@@ -4746,7 +4746,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0176"
@@ -4800,7 +4800,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0178"
@@ -5205,7 +5205,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0193"
@@ -5556,7 +5556,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextBase",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0206"
@@ -5583,7 +5583,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0207"
@@ -5610,7 +5610,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0208"
@@ -5691,7 +5691,7 @@
       "rotation": 0,
       "horizontal_mode": "TextCenter",
       "vertical_mode": "TextVerticalMid",
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0211"
@@ -5981,7 +5981,7 @@
       "attachment": "MiddleCenter",
       "text_height": 2.5,
       "width": 65.39992491574567,
-      "text_style": "ГОСТ 2.304 ПКБ"
+      "text_style": "ГОСТ 2.304"
     },
     "lineweight_100mm": 25,
     "id": "G0222"

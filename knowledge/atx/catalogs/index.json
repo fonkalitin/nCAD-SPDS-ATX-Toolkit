@@ -1,0 +1,73 @@
+{
+  "catalogs": [
+    {
+      "file": "questionnaire_types.json",
+      "id": "questionnaire-typical-values",
+      "role": "reference"
+    },
+    {
+      "file": "questionnaire_forms.json",
+      "id": "questionnaire-form-defaults",
+      "role": "reference"
+    },
+    {
+      "file": "card_lists.json",
+      "id": "instrument-card-lists",
+      "role": "reference"
+    },
+    {
+      "file": "connections.json",
+      "id": "instrument-process-connections",
+      "role": "reference"
+    },
+    {
+      "file": "cables.json",
+      "id": "cable-types",
+      "role": "reference"
+    },
+    {
+      "file": "cable_protection.json",
+      "id": "cable-protection",
+      "role": "reference"
+    },
+    {
+      "file": "mounting_materials.json",
+      "id": "mounting-materials",
+      "role": "reference"
+    },
+    {
+      "file": "smo_materials.json",
+      "id": "smo-materials",
+      "role": "reference"
+    },
+    {
+      "file": "terminals.json",
+      "id": "terminals",
+      "role": "reference"
+    },
+    {
+      "file": "wire_materials.json",
+      "id": "wire-materials",
+      "role": "reference"
+    },
+    {
+      "file": "tech_requirements.json",
+      "id": "questionnaire-tech-requirements",
+      "role": "reference"
+    },
+    {
+      "file": "cable_line.json",
+      "id": "single-line-cables",
+      "role": "reference"
+    },
+    {
+      "file": "cable_materials.json",
+      "id": "cable-materials",
+      "role": "reference"
+    }
+  ],
+  "notes": [
+    "Опорные списки, примеры шаблонов и значения по умолчанию для работы агента.",
+    "Это применяемые материалы, оборудование и параметры справочника, не заполнение текущего комплекта."
+  ]
+}

@@ -70,8 +70,17 @@ ROLE = {}
 HOSE_DROP, FIT_DROP = 5.57, 10.58
 # Экран в коробке: центр эллипса над перемычкой входа и под шиной выхода.
 SCR_RX, SCR_RY = 2.0, 1.0
-SCR_IN_Y, SCR_OUT_Y = 268.47, 213.84
-BUS_TOP, BUS_BOT = 256.48, 218.29
+# Раскладка листа 21: коробка опущена, полка 15 м ниже, вводы на краях коробки.
+JB_T0, JB_B0 = 273.08, 206.64
+JB_T, JB_B = 193.50, 127.06
+JB_SHIFT = JB_T - JB_T0
+GLAND_H = 2.99
+SHELF_DROP = 256.50
+JOG = [None, 234.50, 224.00]
+TRUNK_CAP = (87.50, 110.50)
+TRUNK_SHELF = 77.20
+SCR_IN_Y, SCR_OUT_Y = 268.47 + JB_SHIFT, 213.84 + JB_SHIFT
+BUS_TOP, BUS_BOT = 256.48 + JB_SHIFT, 218.29 + JB_SHIFT
 
 E = []
 
@@ -315,37 +324,37 @@ def room_end(cx):
 for d in DEVICES:
     kip(d)
 
-# ================================================================ коробка JBAI101 (эталон JBAI195, +123 по Y)
+# ================================================================ коробка JBAI101 (эталон JBAI10, +123 по Y)
 PT = [d for d in DEVICES if d["route"] == "jb"]
 T1 = PT[0]["out_x"]
-JL, JR, JB_B, JB_T = T1 - 12.5, T1 + 5.0 * JB_TERMS + 6.0 - 2.5, 206.64, 273.08
+JL, JR = T1 - 12.5, T1 + 5.0 * JB_TERMS + 6.0 - 2.5
 # Контур коробки и внешний контур клеммника - замкнутые полилинии; внутри клеммника - отрезки.
 rect(JL, JB_B, JR, JB_T, L_JB_BUS)
 SX0, SX1 = T1 - 2.5, T1 - 2.5 + 5.0 * JB_TERMS
-rect(SX0, 220.99, SX1, 253.48, L_JB)
-for y in (225.99, 248.48):
+rect(SX0, (220.99 + JB_SHIFT), SX1, (253.48 + JB_SHIFT), L_JB)
+for y in ((225.99 + JB_SHIFT), (248.48 + JB_SHIFT)):
     line(SX0, y, SX1, y, L_JB)
 for k in range(1, JB_TERMS):
-    line(SX0 + 5.0 * k, 220.99, SX0 + 5.0 * k, 253.48, L_JB)
+    line(SX0 + 5.0 * k, (220.99 + JB_SHIFT), SX0 + 5.0 * k, (253.48 + JB_SHIFT), L_JB)
 jb_marks = [m for d in PT for m in d["out_marks"]]
 for k in range(JB_TERMS):
     tx = T1 + 5.0 * k
-    text(tx, 250.98, str(k + 1), 2, rot=90, ha="center", va="middle", layer=L_JB)
-    text(tx, 223.49, str(k + 1), 2, rot=90, ha="center", va="middle", layer=L_JB)
+    text(tx, (250.98 + JB_SHIFT), str(k + 1), 2, rot=90, ha="center", va="middle", layer=L_JB)
+    text(tx, (223.49 + JB_SHIFT), str(k + 1), 2, rot=90, ha="center", va="middle", layer=L_JB)
     if k < len(jb_marks):
-        text(tx, 226.79, jb_marks[k], 3, rot=90, ha="left", va="middle", layer=L_WIRE, role="wire")
-        line(tx, 253.48, tx, BUS_TOP, L_JB)
-    line(tx, 220.99, tx, BUS_BOT, L_JB)
+        text(tx, (226.79 + JB_SHIFT), jb_marks[k], 3, rot=90, ha="left", va="middle", layer=L_WIRE, role="wire")
+        line(tx, (253.48 + JB_SHIFT), tx, BUS_TOP, L_JB)
+    line(tx, (220.99 + JB_SHIFT), tx, BUS_BOT, L_JB)
 # Перемычка пары на всю клетку 5 мм. Кабель садится на левую клемму пары, без разрыва.
 for i in range(len(PT)):
     tx = T1 + 10.0 * i
     line(tx, BUS_TOP, tx + 5.0, BUS_TOP, L_JB_BUS)
 # Выходная шина от первой до последней клеммы, без хвостов. Магистраль уходит с левого конца.
 line(T1, BUS_BOT, T1 + 5.0 * (JB_TERMS - 1), BUS_BOT, L_JB_BUS)
-FE_X, FE_Y = T1 - 8.5, 265.58
+FE_X, FE_Y = T1 - 8.5, (265.58 + JB_SHIFT)
 line(FE_X, FE_Y, FE_X, SCR_OUT_Y, L_FE)
 line(FE_X, FE_Y, T1 + 10.0 * (len(PT) - 1) + 5.29, FE_Y, L_FE)
-text(T1 - 6.5, 267.98, "FE", 2.5, rot=90, ha="left", va="bottom", layer=L_GND, role="fe")
+text(T1 - 6.5, (267.98 + JB_SHIFT), "FE", 2.5, rot=90, ha="left", va="bottom", layer=L_GND, role="fe")
 for i in range(len(PT)):
     tx = T1 + 10.0 * i
     screen(tx, SCR_IN_Y)
@@ -353,21 +362,28 @@ for i in range(len(PT)):
     line(tx + 5.29, SCR_IN_Y, tx + SCR_RX, SCR_IN_Y, L_FE)
 screen(T1, SCR_OUT_Y)
 line(FE_X, SCR_OUT_Y, T1 - SCR_RX, SCR_OUT_Y, L_FE)
-mtext(JR - 1.0, 272.08, SUBSYS, 3.5, 20, "bottom_right", rot=90, layer=L_JB, role="tag")
+mtext(JR - 1.0, (272.08 + JB_SHIFT), SUBSYS, 3.5, 20, "bottom_right", rot=90, layer=L_JB, role="tag")
 text(JR - 1.0, (JB_B + JB_T) / 2 - 2.6, JB_TAG, 3.5, rot=90, ha="center", va="bottom", layer=L_JB, role="tag")
 
+
+def jb_gland(cx, y0, y1):
+    """Кабельный ввод коробки: прямоугольник 6 × 2.99 мм, как сальник прибора."""
+    rect(cx - 3.0, y0, cx + 3.0, y1, L_KIP)
+
+
+
 # ---------------------------------------------------------------- кабели PT -> JBAI101 (только H/V)
-JOG = [None, 279.08, 276.08]
 for i, d in enumerate(PT):
     cx = d["out_x"]
     line(cx, GLAND_Y, cx, 319.02, L_RUN)
     hcapsule(cx, "C-" + d["tag"])
     tx = T1 + 10.0 * i
+    jb_gland(tx, JB_T, JB_T + GLAND_H)
     if abs(cx - tx) < 1e-6:
         line(cx, 314.02, cx, BUS_TOP, L_RUN)
     else:
         poly([(cx, 314.02), (cx, JOG[i]), (tx, JOG[i]), (tx, BUS_TOP)], False, L_RUN)
-shelf(292.0, PT[0]["out_x"] - 6.14, 394.0, [(d["out_x"], d["length"]) for d in PT], CAB_PT)
+shelf(SHELF_DROP, PT[0]["out_x"] - 6.14, 394.0, [(d["out_x"], d["length"]) for d in PT], CAB_PT)
 
 # ---------------------------------------------------------------- термосопротивления -> преобразователи (H/V)
 # Кабель уходит вниз под капсулу, идёт под блоками вправо и входит во входной ввод преобразователя снизу.
@@ -381,10 +397,11 @@ for d in LOCAL:
 shelf(309.0, LOCAL[0]["cx"] - 6.14, 394.0, [(d["cx"], d["length"]) for d in LOCAL], LOCAL[0]["cab"])
 
 # ---------------------------------------------------------------- магистраль JBAI101 -> аппаратная
-line(T1, BUS_BOT, T1, 71.46, L_RUN)
-vcapsule(T1, "C-" + JB_TAG, 48.46, 71.46)
-line(T1, 48.46, T1, 15.84, L_RUN)
-shelf(37.92, T1, 214.29, [(T1, TRUNK_LEN)], CAB_TR)
+jb_gland(T1, JB_B - GLAND_H, JB_B)
+line(T1, BUS_BOT, T1, TRUNK_CAP[1], L_RUN)
+vcapsule(T1, "C-" + JB_TAG, TRUNK_CAP[0], TRUNK_CAP[1])
+line(T1, TRUNK_CAP[0], T1, 15.84, L_RUN)
+shelf(TRUNK_SHELF, T1, 214.29, [(T1, TRUNK_LEN)], CAB_TR)
 room_end(T1)
 
 # ---------------------------------------------------------------- кабели LS -> аппаратная напрямую
@@ -413,7 +430,7 @@ spds_table("Аппаратная", HX0, 23.26, [57.39 - HX0, AX1 - 57.39], [18.0
 
 # ================================================================ перечень элементов (эталон 5A969E1C)
 PX = [404.39, 424.39, 532.39, 543.39, 589.39]
-P_TOP, P_HDR = 407.26, 390.13
+P_TOP, P_HDR = 391.26, 374.13
 TU_CAB, TU_HOSE, TU_FIT = "ТУ 3581-008-92800518-2016", "ТУ 4833-011-76960731-2008", "ТУ 3449-011-99856433-2011"
 # Кабели, рукава и вводы - по маркам: приборные кабели плюс магистраль коробки.
 CABLES = [(d["cab"], d["length"]) for d in DEVICES] + [(CAB_TR, TRUNK_LEN)]
@@ -435,6 +452,47 @@ ROWS += [("item", "", ["Рукав защитный металлический �
 ROWS += [("item", "", ["Резьбовой крепежный элемент с наружной резьбой,", "для присоединения металлорукава, " + fit],
           f"{total} шт.", TU_FIT)
          for fit, total in _sum_by("fit", lambda n: FIT_QTY)]
+
+# Счёт материалов: подключенная жила на обоих концах кабеля; бирка и хомут — на оба конца кабеля.
+N_CABLES = len(DEVICES) + 1
+N_CORE_ENDS = 0
+for d in DEVICES:
+    if d.get("route") == "local":
+        n_cores = len(d["terms"])
+    elif "out_marks" in d:
+        n_cores = len(d["out_marks"])
+    else:
+        n_cores = len(d["terms"])
+    N_CORE_ENDS += n_cores * 2
+N_TRUNK_CORES = sum(
+    len(d["out_marks"]) if "out_marks" in d else len(d["terms"])
+    for d in (PT if "PT" in globals() else [])
+)
+N_CORE_ENDS += N_TRUNK_CORES * 2
+N_CABLE_ENDS = N_CABLES * 2
+N_GND = len(DEVICES) + 1
+ROWS += [("item", "", ["Хомут для стяжки кабелей и проводов Р6.6,", "4,8х200 мм"],
+          f"{N_CABLE_ENDS} шт.", "DKC 25215")]
+ROWS += [("sec", "Материалы для оконцевания и маркировки")]
+ROWS += [
+    ("item", "", ["Наконечник кабельный гильзовый с изолирующей втулкой,", "AI 1-8, длина 8 мм, для жилы 1,0 мм2"],
+     f"{N_CORE_ENDS} шт.", "Phoenix Contact"),
+    ("item", "", ["Держатель маркировки проводника,", "PATG 2/23, диаметр проводника 2,0...4,0 мм"],
+     f"{N_CORE_ENDS} шт.", "Phoenix Contact"),
+    ("item", "", ["Вставная табличка для держателя маркировки,", "PABA WH/23, поле 4х23 мм, белая"],
+     f"{N_CORE_ENDS} шт.", "Phoenix Contact"),
+    ("item", "", ["Маркировка для кабелей с крышкой,", "KMK, диаметр кабеля 10...25 мм, 8х29 мм"],
+     f"{N_CABLE_ENDS} шт.", "Phoenix Contact"),
+    ("item", "", ["Маркировочные полосы для маркировки кабелей,", "ES/LP-BW-GB, поле 29х8 мм"],
+     f"{N_CABLE_ENDS} шт.", "Phoenix Contact"),
+]
+ROWS += [("sec", "Заземление")]
+ROWS += [
+    ("item", "", ["Заземлитель гибкий 1х6 с двумя медными", "лужёными наконечниками, П-750"],
+     f"{N_GND} шт.", "П-750"),
+    ("item", "", ["Полоса стальная 25х4 мм, горячеоцинкованная,", "для заземления, 1 м на точку принято"],
+     f"{N_GND} м", "DKC NC2254"),
+]
 ROWS += [
     ("sec", "Коробки соединительные"),
     ("item", JB_TAG, ["Коробка соединительная взрывозащищенная, в комплекте", "с клеммником и кабельными вводами"],
@@ -444,7 +502,7 @@ ROWS += [
 p_rows, p_cells, p_style = [8.0, P_TOP - P_HDR], [], []
 p_cells.append(["Перечень элементов", "", "", ""])
 p_cells.append(["Поз. обозначение", "Наименование", "Кол.", "Примечание"])
-p_style += [dict(row=0, col=0, textHeight=3.0)] + [dict(row=1, col=c, h="center", textHeight=3.0) for c in range(4)]
+p_style += [dict(row=0, col=0, h="center", textHeight=3.0)] + [dict(row=1, col=c, h="center", textHeight=3.0) for c in range(4)]
 for r in ROWS:
     if r[0] == "sec":
         p_rows.append(8.0)
@@ -570,9 +628,23 @@ def _format_prims():
     for (x1, y1, x2, y2), lw in (((0, 0, FW, FH), 25), ((20, 5, FW - 5, FH - 5), 60),
                                  ((SX, SY, SX + 185, SY + 55), 60)):
         out.append(("poly", layer, [(x1, y1, 0.0), (x2, y1, 0.0), (x2, y2, 0.0), (x1, y2, 0.0)], True, lw))
-    out.append(("mtext", layer, (SX + 123.5, SY + 47.5), [FORMAT["name"]], 5.0, 121, "middle_center", 0.0))
-    out.append(("mtext", layer, (SX + 92.5, SY + 20), ["Форматка СПДС " + FORMAT["format"]], 3.5, 120,
-                "middle_center", 0.0))
+    # Учебный штамп формы 3: графы и поля, без реквизитов объекта.
+    for y in (SY + 15, SY + 20, SY + 25, SY + 30, SY + 35, SY + 40, SY + 55):
+        out.append(("line", layer, (SX, y), (SX + 185, y), 25))
+    for x in (SX + 7, SX + 17, SX + 40, SX + 55, SX + 65):
+        out.append(("line", layer, (x, SY), (x, SY + 55), 25))
+    out.append(("line", layer, (SX + 65, SY + 15), (SX + 135, SY + 15), 25))
+    out.append(("line", layer, (SX + 135, SY), (SX + 135, SY + 55), 25))
+    out.append(("line", layer, (SX + 140, SY + 35), (SX + 140, SY + 55), 25))
+    out.append(("line", layer, (SX + 145, SY + 35), (SX + 145, SY + 55), 25))
+    out.append(("line", layer, (SX + 150, SY + 15), (SX + 150, SY + 55), 25))
+    fields = FORMAT.get("fields") or {}
+    out.append(("mtext", layer, (SX + 125.0, SY + 48.5), [FORMAT["name"]], 5.0, 70, "middle_center", 0.0))
+    out.append(("mtext", layer, (SX + 100.0, SY + 32.0), [fields.get("DrawingName1", "")], 3.0, 68, "middle_center", 0.0))
+    out.append(("mtext", layer, (SX + 100.0, SY + 22.5), [fields.get("Drawing type", "")], 2.5, 68, "middle_center", 0.0))
+    out.append(("mtext", layer, (SX + 160.0, SY + 42.0), [fields.get("Stage", "Р")], 3.5, 18, "middle_center", 0.0))
+    out.append(("mtext", layer, (SX + 167.5, SY + 22.5), [FORMAT["format"]], 3.5, 30, "middle_center", 0.0))
+    out.append(("mtext", layer, (SX + 100.0, SY + 8.0), [fields.get("Enterprise", "")], 3.0, 68, "middle_center", 0.0))
     return out
 
 
@@ -670,7 +742,7 @@ def to_dxf():
         Frontend(RenderContext(doc), MatplotlibBackend(ax), config=cfg).draw_layout(msp)
         ax.set_xlim(0, FW)
         ax.set_ylim(0, FH)
-        fig.savefig(OUT.with_name(OUT.stem + suffix + ".png"), dpi=110)
+        fig.savefig(OUT.with_name(OUT.stem + suffix + ".png"), dpi=220)
         plt.close(fig)
 
 

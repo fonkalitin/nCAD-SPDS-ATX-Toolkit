@@ -1,0 +1,4430 @@
+{
+  "catalog_id": "single-line-cables",
+  "role": "reference",
+  "count": 728,
+  "items": [
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "1х2х0,75",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "1х2х1,0",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "1х2х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "1х2х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "2х2х0,75",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "2х2х1,0",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "2х2х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "2х2х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "3х2х0,75",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "3х2х1,0",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "3х2х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "3х2х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "4х2х0,75",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "4х2х1,0",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "4х2х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "ИнСил-ОЭзнг(А)-LS",
+      "wires": "4х2х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "10х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "10х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "14х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "14х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "19х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "19х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "27х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "27х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "37х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "37х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "4х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "4х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "5х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "5х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "7х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвзнг(А)-LS",
+      "wires": "7х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "10х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "10х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "14х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "14х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "19х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "19х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "27х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "27х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "37х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "37х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "4х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "4х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "5х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "5х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "7х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-FRLS",
+      "wires": "7х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "10х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "10х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "14х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "14х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "19х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "19х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "27х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "27х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "37х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "37х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "4х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "4х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "5х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "5х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "7х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВБбШвнг(А)-LS",
+      "wires": "7х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "10х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "10х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "14х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "14х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "19х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "19х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "27х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "27х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "37х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "37х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "4х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "4х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "5х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "5х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "7х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-FRLS",
+      "wires": "7х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "10х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "10х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "14х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "14х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "19х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "19х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "27х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "27х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "37х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "37х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "4х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "4х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "5х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "5х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "7х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГЭнг(А)-LS",
+      "wires": "7х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "10х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "10х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "14х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "14х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "19х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "19х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "27х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "27х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "37х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "37х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "4х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "4х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "5х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "5х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "7х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГзнг(А)-LS",
+      "wires": "7х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "10х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "10х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "14х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "14х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "19х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "19х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "27х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "27х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "37х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "37х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "4х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "4х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "5х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "5х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "7х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-FRLS",
+      "wires": "7х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "10х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "10х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "14х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "14х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "19х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "19х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "27х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "27х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "37х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "37х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "4х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "4х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "5х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "5х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "7х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "контр.",
+      "type": "КВВГнг(А)-LS",
+      "wires": "7х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "1x1,5ок",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "2x1,5ок(N)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "3x1,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "3x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "3x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "3x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "3x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "3x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "3x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "3x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "3x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x1,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x1,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x10ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x10ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x120мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x120мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x150мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x150мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x16мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x16мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x185мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x185мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x2,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x2,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x240мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x240мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x25мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x25мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x35мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x35мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x4ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x4ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x50мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x50мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x6ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x6ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x70мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x70мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x95мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "4x95мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x120мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x150мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x185мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x240мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x70мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-FRLS",
+      "wires": "5x95мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "1x1,5ок",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "2x1,5ок(N)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "3x1,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "3x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "3x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "3x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "3x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "3x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "3x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "3x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "3x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x1,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x1,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x10ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x10ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x120мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x120мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x150мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x150мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x16мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x16мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x185мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x185мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x2,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x2,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x240мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x240мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x25мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x25мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x35мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x35мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x4ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x4ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x50мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x50мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x6ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x6ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x70мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x70мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x95мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "4x95мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x120мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x150мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x185мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x240мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x70мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВБШвнг(А)-LS",
+      "wires": "5x95мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "1x1,5ок",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "2x1,5ок(N)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "3x1,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "3x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "3x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "3x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "3x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "3x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "3x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "3x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "3x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x1,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x1,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x10ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x10ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x120мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x120мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x150мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x150мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x16мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x16мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x185мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x185мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x2,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x2,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x240мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x240мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x25мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x25мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x35мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x35мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x4ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x4ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x50мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x50мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x6ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x6ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x70мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x70мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x95мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "4x95мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x120мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x150мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x185мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x240мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x70мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLS",
+      "wires": "5x95мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "1x1,5ок",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "2x1,5ок(N)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "3x1,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "3x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "3x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "3x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "3x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "3x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "3x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "3x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "3x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x1,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x1,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x10ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x10ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x120мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x120мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x150мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x150мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x16мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x16мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x185мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x185мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x2,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x2,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x240мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x240мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x25мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x25мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x35мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x35мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x4ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x4ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x50мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x50мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x6ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x6ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x70мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x70мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x95мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "4x95мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x120мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x150мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x185мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x240мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x70мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-FRLSLTx",
+      "wires": "5x95мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "1x1,5ок",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "2x1,5ок(N)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "3x1,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "3x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "3x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "3x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "3x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "3x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "3x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "3x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "3x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x1,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x1,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x10ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x10ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x120мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x120мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x150мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x150мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x16мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x16мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x185мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x185мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x2,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x2,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x240мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x240мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x25мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x25мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x35мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x35мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x4ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x4ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x50мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x50мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x6ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x6ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x70мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x70мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x95мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "4x95мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x120мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x150мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x185мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x240мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x70мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LS",
+      "wires": "5x95мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "1x1,5ок",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "2x1,5ок(N)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "3x1,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "3x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "3x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "3x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "3x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "3x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "3x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "3x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "3x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x1,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x1,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x10ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x10ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x120мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x120мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x150мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x150мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x16мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x16мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x185мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x185мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x2,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x2,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x240мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x240мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x25мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x25мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x35мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x35мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x4ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x4ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x50мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x50мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x6ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x6ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x70мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x70мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x95мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "4x95мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x120мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x150мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x185мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x240мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x70мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ВВГнг(А)-LSLTx",
+      "wires": "5x95мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ИнСил-ПРО-ВЭКВнг(А)-LS",
+      "wires": "3х10/10",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ИнСил-ПРО-ВЭКВнг(А)-LS",
+      "wires": "3х16/16",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ИнСил-ПРО-ВЭКВнг(А)-LS",
+      "wires": "3х2,5/2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ИнСил-ПРО-ВЭКВнг(А)-LS",
+      "wires": "3х25/25",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ИнСил-ПРО-ВЭКВнг(А)-LS",
+      "wires": "3х4/4",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ИнСил-ПРО-ВЭКВнг(А)-LS",
+      "wires": "3х6/6",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "3х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "3х10",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "3х16",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "3х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "3х25",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "3х4",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "3х6",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "4х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "4х10",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "4х16",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "4х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "4х25",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "4х4",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ",
+      "wires": "4х6",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "3х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "3х10",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "3х16",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "3х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "3х25",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "3х4",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "3х6",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "4х1,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "4х10",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "4х16",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "4х2,5",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "4х25",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "4х4",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "КГ-ХЛ",
+      "wires": "4х6",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "1x1,5ок",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "2x1,5ок(N)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "3x1,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "3x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "3x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "3x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "3x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "3x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "3x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "3x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "3x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x1,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x1,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x10ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x10ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x120мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x120мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x150мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x150мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x16мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x16мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x185мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x185мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x2,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x2,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x240мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x240мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x25мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x25мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x35мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x35мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x4ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x4ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x50мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x50мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x6ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x6ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x70мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x70мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x95мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "4x95мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x120мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x150мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x185мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x240мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x70мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHF",
+      "wires": "5x95мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "1x1,5ок",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "2x1,5ок(N)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "3x1,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "3x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "3x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "3x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "3x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "3x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "3x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "3x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "3x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x1,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x1,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x10ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x10ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x120мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x120мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x150мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x150мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x16мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x16мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x185мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x185мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x2,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x2,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x240мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x240мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x25мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x25мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x35мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x35мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x4ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x4ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x50мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x50мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x6ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x6ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x70мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x70мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x95мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "4x95мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x120мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x150мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x185мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x240мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x70мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-FRHFLTx",
+      "wires": "5x95мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "1x1,5ок",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "2x1,5ок(N)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "3x1,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "3x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "3x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "3x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "3x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "3x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "3x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "3x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "3x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x1,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x1,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x10ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x10ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x120мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x120мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x150мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x150мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x16мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x16мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x185мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x185мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x2,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x2,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x240мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x240мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x25мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x25мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x35мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x35мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x4ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x4ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x50мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x50мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x6ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x6ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x70мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x70мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x95мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "4x95мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x120мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x150мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x185мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x240мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x70мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HF",
+      "wires": "5x95мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "1x1,5ок",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "2x1,5ок(N)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "3x1,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "3x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "3x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "3x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "3x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "3x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "3x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "3x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "3x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x1,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x1,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x10ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x10ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x120мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x120мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x150мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x150мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x16мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x16мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x185мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x185мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x2,5ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x2,5ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x240мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x240мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x25мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x25мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x35мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x35мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x4ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x4ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x50мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x50мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x6ок(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x6ок(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x70мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x70мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x95мк(N, PE)",
+      "conductor_mark": "N, PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "4x95мк(PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x10ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x120мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x150мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x16мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x185мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x2,5ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x240мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x25мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x35мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x4ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x50мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x6ок(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x70мк(N, PE)",
+      "conductor_mark": "PE"
+    },
+    {
+      "line": "сил.",
+      "type": "ППГнг(А)-HFLTx",
+      "wires": "5x95мк(N, PE)",
+      "conductor_mark": "PE"
+    }
+  ],
+  "line_roles": [
+    {
+      "id": "1",
+      "name": "Силовой кабель в линии"
+    },
+    {
+      "id": "3",
+      "name": "Цепи возбуждения электрических машин"
+    },
+    {
+      "id": "4",
+      "name": "Цепи возбуждения электрических машин"
+    },
+    {
+      "id": "5",
+      "name": "Контр. кабель термисторной защиты"
+    },
+    {
+      "id": "6",
+      "name": "Контр. кабель кнопочного поста местного управления"
+    },
+    {
+      "id": "7",
+      "name": "Контр. и сигнально-блокировочные кабели от силового щита к АСУТП"
+    },
+    {
+      "id": "8",
+      "name": "Контр. и сигнально-блокировочные кабели от силового щита к АСУТП"
+    },
+    {
+      "id": "9",
+      "name": "Контр. и сигнально-блокировочные кабели от силового щита к АСУТП"
+    },
+    {
+      "id": "10",
+      "name": "Контр. и сигнально-блокировочные кабели от силового щита к АСУТП"
+    },
+    {
+      "id": "11",
+      "name": "Кабели прокладываемые между панелями одного щита"
+    },
+    {
+      "id": "12",
+      "name": "Контрольный кабель к конечным выключателям"
+    },
+    {
+      "id": "15",
+      "name": "Совмещенный кабель (силовые цепи и цепи управления)"
+    }
+  ],
+  "notes": [
+    "Список кабелей однолинейной схемы: силовые и контрольные жилы.",
+    "Это опорный перечень марок и сечений, не кабельный журнал текущего комплекта.",
+    "Если в задании задана другая марка, брать марку задания."
+  ]
+}

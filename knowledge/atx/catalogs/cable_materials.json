@@ -1,0 +1,144 @@
+{
+  "catalog_id": "cable-materials",
+  "role": "reference",
+  "count": 12,
+  "items": [
+    {
+      "cable_section": "2х2х1,0",
+      "wires": "4",
+      "outer_mm": "14",
+      "hose": "РЗ-Ц-ПВХ-Ду20",
+      "pipe": "ГОСТ 3262-75 20x2,5",
+      "fitting": "ТР-4",
+      "fitting_qty": "2 шт.",
+      "gland": "2A2P",
+      "gland_qty": "1"
+    },
+    {
+      "cable_section": "2х2х1,0 Бронированный",
+      "wires": "4",
+      "outer_mm": "16",
+      "hose": "РЗ-Ц-ПВХ-Ду20",
+      "pipe": "ГОСТ 3262-75 20x2,5",
+      "fitting": "ТР-4",
+      "fitting_qty": "2 шт.",
+      "gland": "2A2P",
+      "gland_qty": "1"
+    },
+    {
+      "cable_section": "4х2х1,0",
+      "wires": "8",
+      "outer_mm": "16",
+      "hose": "РЗ-Ц-ПВХ-Ду20",
+      "pipe": "ГОСТ 3262-75 20x2,5",
+      "fitting": "ТР-4",
+      "fitting_qty": "2 шт.",
+      "gland": "2A2P",
+      "gland_qty": "1"
+    },
+    {
+      "cable_section": "4х2х1,0 Бронированный",
+      "wires": "8",
+      "outer_mm": "18",
+      "hose": "РЗ-Ц-ПВХ-Ду25",
+      "pipe": "ГОСТ 3262-75 25x2,5",
+      "fitting": "ТР-5",
+      "fitting_qty": "2 шт.",
+      "gland": "2A2P",
+      "gland_qty": "1"
+    },
+    {
+      "cable_section": "8х2х1,0",
+      "wires": "8",
+      "outer_mm": "20",
+      "hose": "РЗ-Ц-ПВХ-Ду25",
+      "pipe": "ГОСТ 3262-75 25x2,5",
+      "fitting": "ТР-5",
+      "fitting_qty": "2 шт.",
+      "gland": "2B3P",
+      "gland_qty": "1"
+    },
+    {
+      "cable_section": "8х2х1,0 Бронированный",
+      "wires": "8",
+      "outer_mm": "22",
+      "hose": "РЗ-Ц-ПВХ-Ду25",
+      "pipe": "ГОСТ 3262-75 25x2,5",
+      "fitting": "ТР-5",
+      "fitting_qty": "2 шт.",
+      "gland": "2B3P",
+      "gland_qty": "1"
+    },
+    {
+      "cable_section": "4х1,0",
+      "wires": "4",
+      "outer_mm": "12",
+      "hose": "РЗ-Ц-ПВХ-Ду20",
+      "pipe": "ГОСТ 3262-75 20x2,5",
+      "fitting": "ТР-4",
+      "fitting_qty": "2 шт.",
+      "gland": "2A2P",
+      "gland_qty": "1"
+    },
+    {
+      "cable_section": "4х1,0 Бронированный",
+      "wires": "4",
+      "outer_mm": "14",
+      "hose": "РЗ-Ц-ПВХ-Ду20",
+      "pipe": "ГОСТ 3262-75 20x2,5",
+      "fitting": "ТР-4",
+      "fitting_qty": "2 шт.",
+      "gland": "2A2P",
+      "gland_qty": "1"
+    },
+    {
+      "cable_section": "27х1,0",
+      "wires": "27",
+      "outer_mm": "22",
+      "hose": "РЗ-Ц-ПВХ-Ду25",
+      "pipe": "ГОСТ 3262-75 25x2,5",
+      "fitting": "ТР-5",
+      "fitting_qty": "2 шт.",
+      "gland": "2A2P",
+      "gland_qty": "1"
+    },
+    {
+      "cable_section": "27х1,0 Бронированный",
+      "wires": "27",
+      "outer_mm": "23,5",
+      "hose": "РЗ-Ц-ПВХ-Ду32",
+      "pipe": "ГОСТ 3262-75 32x3,2",
+      "fitting": "ТР-7",
+      "fitting_qty": "2 шт.",
+      "gland": "2A2P",
+      "gland_qty": "1"
+    },
+    {
+      "cable_section": "4х2,5",
+      "wires": "4",
+      "outer_mm": "14",
+      "hose": "РЗ-Ц-ПВХ-Ду20",
+      "pipe": "ГОСТ 3262-75 20x2,5",
+      "fitting": "ТР-4",
+      "fitting_qty": "2 шт.",
+      "gland": "2A2P",
+      "gland_qty": "1"
+    },
+    {
+      "cable_section": "4х2,5 Бронированный",
+      "wires": "4",
+      "outer_mm": "16",
+      "hose": "РЗ-Ц-ПВХ-Ду20",
+      "pipe": "ГОСТ 3262-75 20x2,5",
+      "fitting": "ТР-4",
+      "fitting_qty": "2 шт.",
+      "gland": "2A2P",
+      "gland_qty": "1"
+    }
+  ],
+  "notes": [
+    "Типовая связка сечения кабеля с рукавом, трубой, фитингом и вводом.",
+    "Наружный диаметр сверять с паспортом выбранного кабеля.",
+    "Количество брать из состава комплекта, не из справочника."
+  ]
+}

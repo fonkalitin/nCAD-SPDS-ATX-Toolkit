@@ -1,0 +1,12 @@
+{
+  "dataset_id": "atx-agent-textbook",
+  "version": "1.1.0",
+  "file": "atx_agent_textbook.json",
+  "bytes": 693079,
+  "questionnaire_labels": 278,
+  "questionnaire_mapped_labels": 278,
+  "knowledge_cards": 294,
+  "review_cases": 18,
+  "checklist_checks": 96,
+  "status": "generalized_saturated"
+}

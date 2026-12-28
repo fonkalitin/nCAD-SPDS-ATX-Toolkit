@@ -9,5 +9,6 @@
 | [svp_3pt_2ls](svp_3pt_2ls/README.md) | PT101, PT102, PT103 через JBAI101; LS201, LS202 напрямую |
 | [svp_2tt_pt_ls](svp_2tt_pt_ls/README.md) | TE101→TT101, TE102→TT102, TT через JBAI101; PT201 и LS301 напрямую |
 | [svp_2ft_lt_tt](svp_2ft_lt_tt/README.md) | FT101, FT102 через JBAI101; TE101→TT101; LT201 напрямую |
+| [svp_book](svp_book/README.md) | 22 учебных листа книги схем внешних |
 
 Рабочее задание агенту: [сгенерировать схемы внешних по P&ID или таблице данных](../prompts/01-generate-svp.md).

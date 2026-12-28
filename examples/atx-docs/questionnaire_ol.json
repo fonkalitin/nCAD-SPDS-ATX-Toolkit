@@ -1,0 +1,26 @@
+{
+  "template_id": "questionnaire-ol",
+  "format": "A4",
+  "stamp_first": true,
+  "fields": [
+    {"id": "identity", "label": "Позиционное обозначение", "required": true},
+    {"id": "quantity", "label": "Количество", "required": true},
+    {"id": "measurand", "label": "Измеряемый параметр", "required": true},
+    {"id": "medium", "label": "Среда", "required": true},
+    {"id": "phase", "label": "Агрегатное состояние", "required": false},
+    {"id": "process_temperature", "label": "Температура раб./расч.", "required": false},
+    {"id": "process_pressure", "label": "Давление раб./расч.", "required": false},
+    {"id": "range", "label": "Шкала / уставка", "required": false},
+    {"id": "signal", "label": "Выходной сигнал", "required": true},
+    {"id": "supply", "label": "Питание", "required": false},
+    {"id": "ex_marking", "label": "Маркировка взрывозащиты", "required": false},
+    {"id": "installation_location", "label": "Место установки", "required": true},
+    {"id": "control_system", "label": "Система управления", "required": false},
+    {"id": "product", "label": "Изготовитель / модель", "required": false}
+  ],
+  "unknown_policy": "not_evaluated",
+  "notes": [
+    "Паспортные значения, Ex и модель не подставлять из общего шаблона.",
+    "Заполненные значения текущего комплекта в шаблон не входят."
+  ]
+}

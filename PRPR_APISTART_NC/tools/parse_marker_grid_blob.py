@@ -2,7 +2,7 @@
 import pathlib
 import re
 
-blob = pathlib.Path(r"C:\Users\fonka\AppData\Local\Temp\marker_grid_blob.bin")
+blob = pathlib.Path(__file__).resolve().parents[2] / "runtime" / "marker_grid_blob.bin"
 b = blob.read_bytes()
 
 
@@ -88,13 +88,13 @@ while i < len(strings):
     rows.append((name, desc, value, extra))
     i = j
 
-out = pathlib.Path(r"c:\Users\fonka\source\repos\nCAD_Base\PRPR_APISTART_NC\dist\marker_grid_rows.tsv")
+out = pathlib.Path(r"<локальный путь>\source\repos\nCAD_Base\PRPR_APISTART_NC\dist\marker_grid_rows.tsv")
 lines = ["name\tdescription\tvalue\textra"]
 for row in rows:
     lines.append("\t".join(row))
 out.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-log = pathlib.Path(r"c:\Users\fonka\source\repos\nCAD_Base\PRPR_APISTART_NC\dist\marker_grid_strings.txt")
+log = pathlib.Path(r"<локальный путь>\source\repos\nCAD_Base\PRPR_APISTART_NC\dist\marker_grid_strings.txt")
 log.write_text(
     "\n".join(f"{n:03d} {p:06X} {k} {s.replace(chr(10), ' ')[:400]}" for n, (p, k, s) in enumerate(strings))
     + "\n",

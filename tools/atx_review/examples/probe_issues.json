@@ -1,0 +1,17 @@
+{
+  "document_name": "SVP_PROBE.dwg",
+  "source": "учебный снимок маркеров",
+  "issues": [
+    {"id": "Q07-1", "rule_id": "Q07", "status": "open", "title": "Позиция 4.10 отображена как 4.1O", "object_ids": [1]},
+    {"id": "Q07-2", "rule_id": "Q07", "status": "open", "title": "Позиция 4.10 отображена как 4.1O", "object_ids": [2]},
+    {"id": "Q07-3", "rule_id": "Q07", "status": "open", "title": "Две позиции не совпадают с выноской", "object_ids": [3]},
+    {"id": "Q07-4", "rule_id": "Q07", "status": "open", "title": "Позиция 3.10 отображена как 3.1O", "object_ids": [4]},
+    {"id": "Q07-5", "rule_id": "Q07", "status": "open", "title": "Позиция 4.10 отображена как 4.1O", "object_ids": [5]},
+    {"id": "Q07-6", "rule_id": "Q07", "status": "open", "title": "Позиция 1.10 отображена как 1.1O", "object_ids": [6]},
+    {"id": "C02-V-B-1", "rule_id": "C02", "status": "needs_review", "title": "C-V-B-1: 100 и 135 м", "object_ids": [7, 8]},
+    {"id": "C02-V-B-2", "rule_id": "C02", "status": "needs_review", "title": "C-V-B-2: 155 и 135 м", "object_ids": [9, 10]},
+    {"id": "C02-V-A-1", "rule_id": "C02", "status": "needs_review", "title": "C-V-A-1: 100 и 135 м", "object_ids": [11, 12]},
+    {"id": "C02-V-A-2", "rule_id": "C02", "status": "needs_review", "title": "C-V-A-2: 155 и 135 м", "object_ids": [13, 14]},
+    {"id": "C02-TE-C", "rule_id": "C02", "status": "needs_review", "title": "C-TE-C: 15 и 156 м", "object_ids": [15, 16, 17]}
+  ]
+}

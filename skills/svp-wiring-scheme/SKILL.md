@@ -12,7 +12,7 @@ description: >-
 Канон графики — `knowledge/atx/docs/205_SVP_USER_CORRECTIONS_ETALON.md` (утверждён пользователем).
 Материалы оконцевания, маркировки и заземления в перечне элементов обязательны:
 `skills/svp-cable-materials/SKILL.md`.
-Вертикальная раскладка коробки и кабельные вводы — там же, раздел раскладки.
+Раскладка листа 21 комплекта КИП и кабельные вводы коробки — там же, раздел 2026-12-28.
 Нативные объекты и связи СПДС — `knowledge/atx/docs/206_SVP_NATIVE_SPDS_LINKS.md`.
 Комплект из задания КИП — навык `svp-from-source-data` и правила
 `knowledge/atx/docs/210_SVP_FROM_MINIMAL_SOURCE.md`.

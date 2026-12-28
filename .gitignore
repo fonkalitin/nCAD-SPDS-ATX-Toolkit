@@ -11,6 +11,7 @@ __pycache__/
 *.dxf
 *.pdf
 *.docm
+*.docx
 *.xlsx
 bin/
 obj/
@@ -20,4 +21,5 @@ PRPR_APISTART_NC/dist/
 !examples/**/*.dxf
 !examples/**/*.html
 !examples/**/*.xlsx
+!examples/**/*.docx
 !examples/**/*.csv

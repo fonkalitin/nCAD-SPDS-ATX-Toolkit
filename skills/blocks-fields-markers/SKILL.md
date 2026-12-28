@@ -26,7 +26,7 @@ description: >-
 
 Метод 1 (примитивы + `McFormat`/`McTable` текстом) описан в навыке `svp-wiring-scheme`;
 этот навык — про методы 2 (блоки с атрибутами и полями ACAD) и 3 (маркеры СПДС и своя
-мини-БД шаблонов). Схема JSON блоков — `references/01-blocks-fields.md`.
+мини-БД шаблонов). Разбор примеров — `references/03-examples-analysis.md`.
 
 ## Инструменты MCP `spds__blocks.*` и `spds__markers.*`
 
@@ -120,7 +120,7 @@ description: >-
 ## Порядок работы
 
 ```
-- [ ] 1. Прочитать нужный раздел references/ (блоки/маркеры/СВП)
+- [ ] 1. Прочитать references/03-examples-analysis.md и нужный раздел (блоки/маркеры/СВП)
 - [ ] 2. Проверить активный документ и согласовать запись: runtime/COORDINATION.md
 - [ ] 3. Для блока: создать (blocks.create) -> inspect -> insert -> inspect -> set_attributes
 - [ ] 4. Для маркера: markers.templates -> markers.create -> markers.inspect -> (update/link)
@@ -129,7 +129,8 @@ description: >-
 
 ## Правила и ловушки
 
-- **Не перезаписывать эталонные DWG**; анализ только на копиях в `runtime/` или через экспорт DXF.
+- **Не перезаписывать эталоны** `<внешний корпус примеров>/*.dwg`; анализ только на копиях в
+  `runtime/ref_blocks/` или через экспорт DXF. Оригиналы не открывать на запись.
 - **`constant: true`** не использовать для скрытых атрибутов подсчёта: константный ATTDEF не
   создаёт ATTRIB у вставки, значение не попадёт в извлечение данных.
 - **Поля ссылаются только на атрибуты того же блока** (шаблон `{TAG}`). Для ссылки на чужой
@@ -173,6 +174,8 @@ description: >-
 
 - `references/01-blocks-fields.md` — схема JSON блоков, ATTDEF-флаги, внутренности полей ACAD.
 - `references/02-markers-links.md` — шаблоны БД СПДС, MCSUID, нативные типы связей и отчёты.
+- `references/03-examples-analysis.md` — разбор `учебный чертёж блоков`, `учебный чертёж СПДС`,
+  `учебный чертёж СПДС`: блоки, атрибуты, поля, таблицы, слои.
 - `references/04-svp-application.md` — применение к СВП АТХ (методы 2 и 3, состав блоков,
   скрытые атрибуты, жёлтые кабельные вводы коробки, подсчёт материалов).
 - `references/05-mcdi-autocalc-forms.md` — `.mcdi`/MCS_SCRIPT, AutoCalc `{ iff… }`,
