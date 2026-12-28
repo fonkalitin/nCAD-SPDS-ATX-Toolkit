@@ -1,0 +1,3 @@
+# Optional. Read PDF_DEPENDENCY.md before installation.
+# PyMuPDF: AGPLv3 or Artifex commercial license; NOT MIT.
+PyMuPDF==2.3

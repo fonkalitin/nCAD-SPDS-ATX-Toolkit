@@ -1,0 +1,11 @@
+/runtime/
+/private/
+__pycache__/
+*.pyc
+.venv/
+.env
+*.dwg
+*.dxf
+*.pdf
+*.docm
+*.xlsx

@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_initial_public_slice",
+  "history": "new repository history only",
+  "scope": "documentation, synthetic example, stdlib DC calculation, optional PDF dependency declaration",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "2f1899cf01fdc58b2c6898977fc24e4706ce9dcd72992f40508cfcddeaec618b",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "4ce45b0f8b1d83d6ea8c2e4e10d072c400bd05483636cd7e1c3957566029c10e",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "PDF_DEPENDENCY.md",
+      "sha256": "cd36e2fae945ee7ff701772da22d3a234f008b4ef0453403892a5bd610d80de7",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "NANOCAD_PREREQUISITES.md",
+      "sha256": "4e4c77cf06b796dd63b4f4b81156076a69b29fc12c7775a86286b4fd2691f942",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "requirements-pdf.txt",
+      "sha256": "20a4a787afdf149c7739621541742ed521d64ae18c9076bb1c92d45b8e24021b",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "5dc8e611d51adef072fe296340d0155d6581fc2bcc5c57d276745642acd6d05e",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "examples/request.json",
+      "sha256": "ec0f264af6f466a35be5ca0425dc8cb3f6023039c611aa44c248cf20a684c68c",
+      "origin": "synthetic"
+    },
+    {
+      "path": "tools/electrical/electrical_budget.py",
+      "sha256": "45376628dc0db6a9f0b5e105723173641a4e7845243e167546c7904ee6fc5f98",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/electrical/test_electrical_budget.py",
+      "sha256": "54da95281db1c5ffa69552e6e1abfe1ee857697769b43e1290dc06ddd7256339",
+      "origin": "synthetic"
+    }
+  ]
+}
