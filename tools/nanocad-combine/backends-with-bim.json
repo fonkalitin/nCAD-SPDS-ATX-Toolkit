@@ -1,0 +1,23 @@
+{
+  "cad": {
+    "command": [
+      "{root}/runtime/cad/server/NanoCAD.McpServer.exe"
+    ]
+  },
+  "spds": {
+    "command": [
+      "{python}",
+      "-u",
+      "{root}/spds_server.py"
+    ]
+  },
+  "bim": {
+    "command": [
+      "{root}/../../runtime/nc2-venv/Scripts/pythonw.exe",
+      "-u",
+      "-m",
+      "src.presentation.server"
+    ],
+    "cwd": "{root}/vendor/bim/server"
+  }
+}

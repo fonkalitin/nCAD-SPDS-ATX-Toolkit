@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Проверка учебных листов схем соединений внешних проводок</title>
+<style>
+:root { --ink:#1b1f24; --muted:#5c6770; --line:#d5dbe1; --bg:#f6f7f9; }
+body { font-family: "Segoe UI", Arial, sans-serif; color: var(--ink); margin: 0; background: var(--bg); }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 32px 64px; background: #fff; }
+h1 { font-size: 26px; margin: 0 0 8px; } h2 { font-size: 20px; margin: 32px 0 10px; border-bottom: 2px solid #243447; padding-bottom: 4px; }
+h3 { font-size: 16px; margin: 22px 0 8px; } p, li { line-height: 1.45; }
+.meta { color: var(--muted); margin-bottom: 18px; }
+.banner { padding: 12px 14px; border-radius: 6px; margin: 14px 0 18px; }
+.banner.fail { background: #fde8e8; border-left: 6px solid #c62828; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0 18px; font-size: 13.5px; table-layout: fixed; }
+th, td { border: 1px solid var(--line); padding: 7px 8px; vertical-align: top; text-align: left; white-space: normal; overflow-wrap: anywhere; word-wrap: break-word; hyphens: auto; }
+th { background: #243447; color: #fff; font-weight: 600; }
+table.suz { font-size: 13px; }
+table.suz col.c-id { width: 8%; } table.suz col.c-st { width: 11%; } table.suz col.c-wh { width: 20%; }
+table.suz col.c-tx { width: 36%; } table.suz col.c-ac { width: 18%; } table.suz col.c-tr { width: 7%; }
+.fail { background: #f8d0d0; } .needs_review { background: #ffe2b8; } .pass { background: #d7efd4; }
+.not_evaluated { background: #e6e8eb; } .not_applicable { background: #d6e6f7; }
+.legend span { display: inline-block; padding: 3px 8px; margin: 0 6px 6px 0; border: 1px solid var(--line); border-radius: 4px; font-size: 12.5px; }
+code { font-family: Consolas, monospace; font-size: 12.5px; } .small { font-size: 12.5px; color: var(--muted); }
+
+.doc-legend { margin: 8px 0 16px; }
+.doc-legend .doc { margin: 0 6px 6px 0; }
+.doc {
+  display: inline;
+  padding: 0 4px;
+  border-radius: 3px;
+  font-weight: 650;
+  white-space: normal;
+}
+.doc-atx1 { color: #0b3a6e; background: #d9e8f8; font-family: "Segoe UI", Arial, sans-serif; }
+.doc-atx2 { color: #3b1d6e; background: #e6dcf6; font-family: "Segoe UI", Arial, sans-serif; }
+.doc-scheme { color: #0b4f4a; background: #d4f0ec; font-family: Consolas, "Cascadia Mono", monospace; }
+.doc-bom { color: #5a4300; background: #f3e6b8; font-family: Cambria, Georgia, serif; }
+.doc-soi { color: #5b1d5e; background: #f3d9f4; font-family: Cambria, Georgia, serif; }
+.doc-ol { color: #7a3b00; background: #f8e0c8; font-family: "Segoe UI", Arial, sans-serif; font-style: italic; }
+.doc-tbl { color: #0d3d73; background: #d6e6fb; font-family: Cambria, Georgia, serif; }
+.doc-itl { color: #6b1d2a; background: #f6d6dc; font-family: Cambria, Georgia, serif; }
+.doc-boq { color: #5c4a00; background: #f7efc2; font-family: "Segoe UI", Arial, sans-serif; }
+.doc-plan { color: #0a4d68; background: #d3eef7; font-family: Consolas, "Cascadia Mono", monospace; }
+.doc-tx { color: #1d5a2a; background: #d9efd8; font-family: Georgia, serif; }
+.doc-addr { color: #6a1b4d; background: #f6d7ea; font-family: Consolas, "Cascadia Mono", monospace; }
+.doc-dwg { color: #243447; background: #e2e7ec; font-family: Consolas, "Cascadia Mono", monospace; }
+.doc-sheet { color: #1f2933; background: #ece7d8; font-family: Consolas, "Cascadia Mono", monospace; }
+.doc-file { color: #1b1f24; background: #eef1f4; font-family: Consolas, "Cascadia Mono", monospace; font-size: 12px; }
+
+@media print { body { background: #fff; } main { padding: 0; } .doc { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+</style></head><body><main>
+<h1>Проверка учебных листов схем соединений внешних проводок</h1>
+<p class="meta">Учебные листы SVP_3PT_2LS, SVP_2TT_PT_LS и SVP_2FT_LT_TT · дата проверки 28.12.2026 · сверка состава, <span class="doc doc-scheme">схемы</span>, <span class="doc doc-bom">перечня элементов</span> и сумм кабеля · штамп XXXX-XX-<span class="doc doc-atx2">АТХ2</span></p>
+<div class="banner fail"><strong>Вердикт.</strong> Состав приборов, маршруты через коробку и напрямую, марки и длины кабелей на схемах сходятся с исходным составом и с перечнями листов. Открыты два замечания: в перечнях нет оконцевания, маркировки и заземления, а коробка в <span class="doc doc-bom">перечне</span> ссылается на <span class="doc doc-ol">опросный лист</span>, которого в учебном комплекте нет. Ex i, SIL и падение напряжения не проверялись.</div>
+<div class="doc-legend"><strong>Документы и листы.</strong> <span class="doc doc-atx1">том АТХ1</span><span class="doc doc-atx2">том АТХ2</span><span class="doc doc-scheme">схема / чертёж</span><span class="doc doc-bom">перечень листа</span><span class="doc doc-soi">спецификация СО</span><span class="doc doc-ol">опросный лист</span><span class="doc doc-tbl">таблица подключений</span><span class="doc doc-itl">ведомость закладных</span><span class="doc doc-boq">смета / ПНР</span><span class="doc doc-plan">план</span><span class="doc doc-tx">исходные ТХ</span><span class="doc doc-addr">адресация АСУТП</span><span class="doc doc-dwg">DWG</span><span class="doc doc-sheet">номер листа / страницы</span><span class="doc doc-file">имя файла</span></div>
+<div class="legend">
+<span class="fail">fail — подтверждённое противоречие</span>
+<span class="needs_review">needs_review — нужен эксперт</span>
+<span class="pass">pass — сверка сошлась</span>
+<span class="not_evaluated">not_evaluated — данных недостаточно</span>
+<span class="not_applicable">not_applicable — правило не применимо</span>
+</div>
+<p>Открытые статусы замечаний: needs_review 2, not_evaluated 1.</p>
+<h2>1. Задание и охват</h2>
+<p>Проверены три листа реальной генерации схем соединений внешних проводок: SVP_3PT_2LS, SVP_2TT_PT_LS и SVP_2FT_LT_TT. У каждого листа прочитаны исходный состав, тексты DXF и PNG-превью.</p>
+<p>Сверялись позиции, места, клеммы, маршруты local/jb/direct, марки кабелей, длины на полках и суммы в <span class="doc doc-bom">перечне элементов</span>. <span class="doc doc-soi">Сводной спецификации</span> комплекта и <span class="doc doc-ol">опросных листов</span> в этом учебном наборе нет.</p>
+<p>Каждое замечание ниже называет листы, оба наблюдённых значения, причину, последствие и действие.</p>
+<h2>2. Состав листов</h2>
+<table><tr><th>Лист</th><th>Наблюдение</th><th>Статус</th></tr>
+<tr class="pass"><td>SVP_3PT_2LS</td><td>PT101, PT102, PT103 через JBAI101; LS201 и LS202 напрямую. Места и длины совпадают с исходным составом.</td><td>pass</td></tr>
+<tr class="pass"><td>SVP_2TT_PT_LS</td><td>TE101→TT101 и TE102→TT102 местным кабелем 3 м; TT через JBAI101; PT201 и LS301 напрямую.</td><td>pass</td></tr>
+<tr class="pass"><td>SVP_2FT_LT_TT</td><td>FT101 и FT102 через JBAI101; TE101→TT101 местным кабелем; TT101 и LT201 напрямую, магистрали 158 м.</td><td>pass</td></tr>
+</table>
+<h2>3. Подтверждённые и открытые замечания</h2>
+<h3>СУЗ-01. В перечнях учебных листов схем внешних нет оконцевания, маркировки и заземления</h3>
+<p>Где смотреть: лист SVP_3PT_2LS, <span class="doc doc-bom">перечень элементов</span>; лист SVP_2TT_PT_LS, <span class="doc doc-bom">перечень элементов</span>; лист SVP_2FT_LT_TT, <span class="doc doc-bom">перечень элементов</span>; <span class="doc doc-scheme">схемы</span> тех же листов, шина FE.</p>
+<table><tr><th>Источник</th><th>Что записано</th></tr>
+<tr class="needs_review"><td><span class="doc doc-bom">перечни элементов</span> трёх учебных листов</td><td>есть кабель, металлорукав, крепёж РКн и коробка JBAI101; нет наконечников, маркировки жил и кабеля, хомутов, заземлителей и полосы</td></tr>
+<tr class="needs_review"><td><span class="doc doc-scheme">схемы</span> тех же листов и правило состава <span class="doc doc-bom">перечня</span> СВП</td><td>на схемах показаны экраны и шина FE; <span class="doc doc-bom">перечень</span> <span class="doc doc-scheme">схемы</span> внешних должен включать оконцевание подключённых жил, маркировку обоих концов кабеля и заземление приборов и коробки</td></tr>
+</table>
+<p>На листах SVP_3PT_2LS, SVP_2TT_PT_LS и SVP_2FT_LT_TT <span class="doc doc-bom">перечень элементов</span> закрывает кабель, рукав, вводы и коробку. Секций оконцевания, маркировки и заземления нет, хотя <span class="doc doc-scheme">схемы</span> показывают подключённые жилы и шину FE. Из-за этого лист нельзя считать полным для закупки монтажных материалов.</p>
+<p><strong>Почему это важно.</strong> Без оконцевания, маркировки и заземления монтажник не получит наконечники, бирки и заземлители, а <span class="doc doc-scheme">схема</span> внешних останется неполной относительно принятого состава листа.</p>
+<p><strong>Рекомендация.</strong> Дописать в <span class="doc doc-bom">перечень</span> каждого листа оконцевание подключённых жил, маркировку и заземление по правилу состава <span class="doc doc-scheme">схемы</span> внешних либо явно зафиксировать, что учебный лист показывает только кабель, рукав, вводы и коробку.</p>
+<p class="small">Правила: SVP-BOM-01. Статус: <strong>needs_review</strong>.</p>
+<h3>СУЗ-02. Коробка в <span class="doc doc-bom">перечне</span> ссылается на <span class="doc doc-ol">опросный лист</span>, которого нет в учебном комплекте</h3>
+<p>Где смотреть: лист SVP_3PT_2LS, <span class="doc doc-bom">перечень элементов</span>, строка JBAI101; лист SVP_2TT_PT_LS, <span class="doc doc-bom">перечень элементов</span>, строка JBAI101; лист SVP_2FT_LT_TT, <span class="doc doc-bom">перечень элементов</span>, строка JBAI101.</p>
+<table><tr><th>Источник</th><th>Что записано</th></tr>
+<tr class="needs_review"><td><span class="doc doc-bom">перечень элементов</span>, строка коробки JBAI101</td><td>примечание «По <span class="doc doc-ol">опросному листу</span>»</td></tr>
+<tr class="needs_review"><td>состав учебного комплекта</td><td><span class="doc doc-ol">опросного листа</span> коробки нет; известны только обозначение JBAI101, число клемм и контур РСУ</td></tr>
+</table>
+<p>На всех трёх учебных листах схем внешних строка коробки JBAI101 в <span class="doc doc-bom">перечне элементов</span> отсылает к <span class="doc doc-ol">опросному листу</span>. В самом учебном комплекте <span class="doc doc-ol">опросного листа</span> нет, поэтому нельзя проверить тип коробки, число вводов, климатику и комплектацию клеммника.</p>
+<p><strong>Почему это важно.</strong> Ссылка на отсутствующий <span class="doc doc-ol">опросный лист</span> создаёт видимость закрытого выбора оборудования, хотя исходных данных для закупки коробки нет.</p>
+<p><strong>Рекомендация.</strong> Либо приложить <span class="doc doc-ol">опросный лист</span> JBAI101, либо заменить примечание на <span class="doc doc-bom">перечень</span> известных параметров и открытый вопрос по недостающим полям.</p>
+<p class="small">Правила: SVP-OL-01. Статус: <strong>needs_review</strong>.</p>
+<h3>СУЗ-03. Ex i, SIL и падение напряжения по учебным листам не проверялись</h3>
+<p>Где смотреть: листы SVP_3PT_2LS, SVP_2TT_PT_LS и SVP_2FT_LT_TT, <span class="doc doc-scheme">схемы</span> и примечания; исходный состав examples/svp/*/source.json.</p>
+<table><tr><th>Источник</th><th>Что записано</th></tr>
+<tr class="not_evaluated"><td><span class="doc doc-scheme">схемы</span> и исходный состав учебных листов</td><td>указаны тип сигнала, клеммы, марка и длина кабеля; паспортных Umin, Rжил, параметров барьеров и SIL нет</td></tr>
+<tr class="not_evaluated"><td>правило проверки АТХ</td><td>без паспортов и SRS разделы Ex i, SIL и падение напряжения получают статус not_evaluated, а не pass</td></tr>
+</table>
+<p>Учебные листы схем внешних показывают подключение и кабель, но не содержат паспортных данных для искробезопасности, SIL и падения напряжения. Эти разделы нельзя закрыть по одному листу <span class="doc doc-scheme">схемы</span>, поэтому они оставлены непроверенными.</p>
+<p><strong>Почему это важно.</strong> Если поставить pass без паспортов, проверка создаст ложное закрытие безопасности и электрического режима цепи.</p>
+<p><strong>Рекомендация.</strong> Для рабочей проверки запросить паспорта приборов и кабеля, параметры барьеров и SRS; до этого держать статус not_evaluated.</p>
+<p class="small">Правила: SVP-PASS-01. Статус: <strong>not_evaluated</strong>.</p>
+<h2>4. Что сошлось</h2>
+<table><tr><th>Проверка</th><th>Результат</th><th>Статус</th></tr>
+<tr class="pass"><td>Суммы кабеля SVP_3PT_2LS</td><td><span class="doc doc-scheme">Схема</span> и <span class="doc doc-bom">перечень</span>: FRLS 2x2x1,0 синий 45 м, FRLS 3x2x1,0 чёрный 120 м, FRLS 4x2x1,0 синий 50 м.</td><td>pass</td></tr>
+<tr class="pass"><td>Суммы кабеля SVP_2TT_PT_LS</td><td><span class="doc doc-scheme">Схема</span> и <span class="doc doc-bom">перечень</span>: FRLS 2x2x1,0 синий 76 м, FRLS 3x2x1,0 чёрный 60 м, FRLS 3x2x1,0 синий 50 м.</td><td>pass</td></tr>
+<tr class="pass"><td>Суммы кабеля SVP_2FT_LT_TT</td><td><span class="doc doc-scheme">Схема</span> и <span class="doc doc-bom">перечень</span>: FRLS 2x2x1,0 синий 349 м, FRLS 3x2x1,0 синий 158 м.</td><td>pass</td></tr>
+<tr class="pass"><td>Примечание о длинах</td><td>На всех трёх листах длины помечены как уточняемые по месту при монтаже.</td><td>pass</td></tr>
+</table>
+<h2>6. Не проверено</h2>
+<table><tr><th>Раздел</th><th>Почему</th><th>Статус</th></tr>
+<tr class="not_evaluated"><td>Ex i, SIL, падение напряжения</td><td>Нет паспортов приборов, барьеров и погонных параметров кабеля.</td><td>not_evaluated</td></tr>
+<tr class="not_evaluated"><td>Нативный <span class="doc doc-dwg">DWG</span> с McFormat</td><td>В учебный публичный набор входят DXF и PNG; <span class="doc doc-dwg">DWG</span> в этот срез не публиковался.</td><td>not_evaluated</td></tr>
+</table>
+<h2>7. Тройная сверка длин кабеля</h2>
+<p>Длины сложены отдельно по схемам и по перечням листов, затем оба ряда сравнены со <span class="doc doc-soi">сводной спецификацией</span>. Совпадение <span class="doc doc-soi">спецификации</span> со схемами не закрывает ошибку <span class="doc doc-bom">перечня листа</span>.</p>
+<table><tr><th>Марка</th><th>Схемы, м</th><th>Перечни листов, м</th><th>СО, м</th><th>Статус</th></tr>
+<tr class="pass"><td>ИнСил-ОЭз-нг(А)-FRLS 2х2х1,0 (Синий)</td><td>470.0</td><td>470.0</td><td>470.0</td><td>pass</td></tr>
+<tr class="pass"><td>ИнСил-ОЭз-нг(А)-FRLS 3х2х1,0 (Синий)</td><td>208.0</td><td>208.0</td><td>208.0</td><td>pass</td></tr>
+<tr class="pass"><td>ИнСил-ОЭз-нг(А)-FRLS 3х2х1,0 (Черный)</td><td>180.0</td><td>180.0</td><td>180.0</td><td>pass</td></tr>
+<tr class="pass"><td>ИнСил-ОЭз-нг(А)-FRLS 4х2х1,0 (Синий)</td><td>50.0</td><td>50.0</td><td>50.0</td><td>pass</td></tr>
+</table>
+<h2>9. Справка учёта замечаний (СУЗ)</h2>
+<p>Таблица сжата для чтения: место, суть и действие. Подробные пары значений остаются в разделе 3. Красные пометки на копиях <span class="doc doc-file">PDF</span> повторяют те же номера СУЗ.</p>
+<table class="suz"><colgroup><col class="c-id"><col class="c-st"><col class="c-wh"><col class="c-tx"><col class="c-ac"><col class="c-tr"></colgroup>
+<tr><th>№</th><th>Статус</th><th>Где смотреть</th><th>Суть замечания</th><th>Что сделать</th><th>Учёт</th></tr>
+<tr class="needs_review"><td>СУЗ-01</td><td>needs_review</td><td><span class="doc doc-bom">перечни элементов листов</span> SVP_3PT_2LS, SVP_2TT_PT_LS и SVP_2FT_LT_TT; <span class="doc doc-scheme">схемы</span> тех же листов</td><td>В перечнях трёх учебных листов есть кабель, рукав, РКн и коробка JBAI101, но нет оконцевания жил, маркировки кабеля и заземления. На схемах при этом показаны экраны и шина FE, поэтому <span class="doc doc-bom">перечень</span> не закрывает монтажный состав листа.</td><td>Дописать материалы оконцевания, маркировки и заземления либо явно ограничить учебный состав <span class="doc doc-bom">перечня</span>.</td><td>открыто</td></tr>
+<tr class="needs_review"><td>СУЗ-02</td><td>needs_review</td><td><span class="doc doc-bom">перечни элементов листов</span> SVP_3PT_2LS, SVP_2TT_PT_LS и SVP_2FT_LT_TT, строка JBAI101</td><td>Строка коробки JBAI101 в <span class="doc doc-bom">перечне</span> ссылается на <span class="doc doc-ol">опросный лист</span>, но <span class="doc doc-ol">опросного листа</span> в учебном комплекте нет. По этой ссылке нельзя проверить тип коробки, вводы и комплектацию клеммника.</td><td>Приложить <span class="doc doc-ol">опросный лист</span> коробки или заменить ссылку на известные параметры и открытый вопрос.</td><td>открыто</td></tr>
+<tr class="not_evaluated"><td>СУЗ-03</td><td>not_evaluated</td><td><span class="doc doc-scheme">схемы</span> и исходный состав листов SVP_3PT_2LS, SVP_2TT_PT_LS и SVP_2FT_LT_TT</td><td>На учебных листах нет паспортных данных для Ex i, SIL и падения напряжения. Эти разделы не закрыты и оставлены со статусом not_evaluated, а не pass.</td><td>Запросить паспорта, параметры барьеров и SRS; до этого не объявлять разделы проверенными.</td><td>открыто</td></tr>
+</table>
+<h2>10. Рекомендуемый порядок устранения</h2><ol>
+<li>Дописать или явно ограничить состав <span class="doc doc-bom">перечня элементов</span> по оконцеванию, маркировке и заземлению.</li>
+<li>Закрыть ссылку коробки на <span class="doc doc-ol">опросный лист</span> либо приложить сам <span class="doc doc-ol">опросный лист</span>.</li>
+<li>Не объявлять Ex i, SIL и падение напряжения проверенными без паспортов.</li>
+</ol>
+<p class="small">Отчёт не является разрешением на монтаж и не заменяет решение ГИПа. Цвет строк — разметка заключения, в исходные PDF и DWG не записывался. Каждое замечание сформулировано полным текстом: место, оба значения, причина и действие.</p>
+</main></body></html>

@@ -1,0 +1,80 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- nanoCAD 26 loads managed plugins on .NET 6; its SDK HelloHost and
+       HelloMultiCAD samples target this framework. Retarget only with host support. -->
+  <PropertyGroup>
+    <TargetFramework>net6.0-windows</TargetFramework><PlatformTarget>x64</PlatformTarget>
+    <EnableDynamicLoading>true</EnableDynamicLoading><CheckEolTargetFramework>false</CheckEolTargetFramework>
+  </PropertyGroup>
+  <Import Project="NanoCADBridge.Acceptance.targets" />
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App" />
+    <Reference Include="hostmgd" HintPath="$(NanoCadManagedDir)\hostmgd.dll" Private="false" />
+    <Reference Include="hostdbmgd" HintPath="$(NanoCadManagedDir)\hostdbmgd.dll" Private="false" />
+    <Reference Include="hostPointCloudsMgd" HintPath="$(NanoCadManagedDir)\hostPointCloudsMgd.dll" Private="false" />
+    <Reference Include="mapimgd" HintPath="$(NanoCadManagedDir)\..\bin_nPlat\mapimgd.dll" Private="false" />
+    <Reference Include="MapiBaseTypes" HintPath="$(NanoCadManagedDir)\..\bin_nPlat\MapiBaseTypes.dll" Private="false" />
+    <Reference Include="MapiBaseTypes2" HintPath="$(NanoCadManagedDir)\..\bin_nPlat\MapiBaseTypes2.dll" Private="false" />
+    <Reference Include="mapinet" HintPath="$(NanoCadManagedDir)\..\bin_nPlat\mapinet.dll" Private="false" />
+    <ProjectReference Include="../NanoCAD.Ipc/NanoCAD.Ipc.csproj" />
+  </ItemGroup>
+  <PropertyGroup>
+    <NativeParameters412Output>$(MSBuildProjectDirectory)\..\..\artifacts\native-parameters412\$(Configuration)\NanoCAD.NativeParameters412.dll</NativeParameters412Output>
+    <NativeSdkLib>$(MSBuildProjectDirectory)\..\..\NCadSDK_260_EN_7355.4942.259\lib-x64</NativeSdkLib>
+  </PropertyGroup>
+  <!-- The SDK headers add these linker inputs via DEFAULTLIB directives. -->
+  <ItemGroup>
+    <NativeParameters412BuildInput Include="$(NativeSdkLib)\McGeL.lib;$(NativeSdkLib)\MT.lib" />
+    <NativeModelHistory421BuildInput Include="$(NativeSdkLib)\McGeL.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <NativeParameters412BuildInput Include="$(MSBuildProjectDirectory)\..\NanoCAD.NativeParameters\NativeParameters.cpp;$(MSBuildProjectDirectory)\..\NanoCAD.NativeParameters\generate-sdk-slice412.ps1;$(MSBuildProjectDirectory)\..\NanoCAD.NativeParameters\sdk-compat\**\*.h;$(MSBuildProjectDirectory)\..\..\scripts\build-native-parameters412.ps1;$(MSBuildProjectDirectory)\..\..\NCadSDK_260_EN_7355.4942.259\include\MAPI\**\*.h;$(MSBuildProjectDirectory)\..\..\NCadSDK_260_EN_7355.4942.259\lib-x64\mctyp.lib" />
+  </ItemGroup>
+  <Target Name="BuildNativeParameters412" BeforeTargets="PrepareForBuild"
+          Condition="'$(DesignTimeBuild)' != 'true'"
+          Inputs="@(NativeParameters412BuildInput)"
+          Outputs="$(NativeParameters412Output)">
+    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)\..\..\scripts\build-native-parameters412.ps1&quot; -Configuration $(Configuration)" />
+  </Target>
+  <ItemGroup>
+    <None Include="$(NativeParameters412Output)" Link="NanoCAD.NativeParameters412.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <PropertyGroup>
+    <NativeModelHistory421Output>$(MSBuildProjectDirectory)\..\..\artifacts\native-model-history421\$(Configuration)\NanoCAD.NativeModelHistory421.dll</NativeModelHistory421Output>
+  </PropertyGroup>
+  <ItemGroup>
+    <NativeModelHistory421BuildInput Include="$(MSBuildProjectDirectory)\..\NanoCAD.NativeModelHistory\NativeModelHistory421.cpp;$(MSBuildProjectDirectory)\..\NanoCAD.NativeModelHistory\NativeBodyTransparency445.cpp;$(MSBuildProjectDirectory)\..\NanoCAD.NativeModelHistory\NativeSolidReplacement409.cpp;$(MSBuildProjectDirectory)\..\NanoCAD.NativeModelHistory\*.h;$(MSBuildProjectDirectory)\..\NanoCAD.NativeParameters\generate-sdk-slice412.ps1;$(MSBuildProjectDirectory)\..\NanoCAD.NativeParameters\sdk-compat\**\*.h;$(MSBuildProjectDirectory)\..\..\scripts\build-native-model-history421.ps1;$(MSBuildProjectDirectory)\..\..\NCadSDK_260_EN_7355.4942.259\include\MAPI\**\*.h;$(MSBuildProjectDirectory)\..\..\NCadSDK_260_EN_7355.4942.259\lib-x64\mctyp.lib;$(MSBuildProjectDirectory)\..\..\NCadSDK_260_EN_7355.4942.259\lib-x64\mt.lib;$(MSBuildProjectDirectory)\..\..\NCadSDK_260_EN_7355.4942.259\include\nrxdbgate\**\*.h;$(MSBuildProjectDirectory)\..\..\NCadSDK_260_EN_7355.4942.259\lib-x64\nrxdbgate.lib" />
+  </ItemGroup>
+  <Target Name="BuildNativeModelHistory421" BeforeTargets="PrepareForBuild" DependsOnTargets="BuildNativeParameters412"
+          Condition="'$(DesignTimeBuild)' != 'true'"
+          Inputs="@(NativeModelHistory421BuildInput)"
+          Outputs="$(NativeModelHistory421Output)">
+    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)\..\..\scripts\build-native-model-history421.ps1&quot; -Configuration $(Configuration)" />
+  </Target>
+  <ItemGroup>
+    <None Include="$(NativeModelHistory421Output)" Link="NanoCAD.NativeModelHistory421.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <PropertyGroup>
+    <NativeAccessibilityOutput>$(MSBuildProjectDirectory)\..\..\artifacts\native-accessibility\$(Configuration)\NanoCAD.NativeAccessibility.dll</NativeAccessibilityOutput>
+    <NativeAccessibilityMfcArgument Condition="'$(MfcDirectory)' != ''">-MfcDirectory &quot;$(MfcDirectory)&quot;</NativeAccessibilityMfcArgument>
+  </PropertyGroup>
+  <ItemGroup>
+    <NativeAccessibilityBuildInput Include="$(MSBuildProjectDirectory)\..\NanoCAD.NativeAccessibility\*.cpp;$(MSBuildProjectDirectory)\..\NanoCAD.NativeAccessibility\*.h;$(MSBuildProjectDirectory)\..\..\scripts\build-native-accessibility.ps1" />
+    <None Condition="'$(NativeAccessibilityPrebuilt)' == ''" Include="$(NativeAccessibilityOutput)" Link="NanoCAD.NativeAccessibility.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Condition="'$(NativeAccessibilityPrebuilt)' != ''" Include="$(NativeAccessibilityPrebuilt)" Link="NanoCAD.NativeAccessibility.dll" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+  </ItemGroup>
+  <Target Name="VerifyPrebuiltNativeAccessibility" BeforeTargets="PrepareForBuild"
+          Condition="'$(DesignTimeBuild)' != 'true' and '$(NativeAccessibilityPrebuilt)' != ''">
+    <GetFileHash Files="$(NativeAccessibilityPrebuilt)" Algorithm="SHA256">
+      <Output TaskParameter="Items" ItemName="_VerifiedAccessibilityBinary" />
+    </GetFileHash>
+    <!-- Released ABI 1 binary, from the checked nanoCAD MCP 460 local package. -->
+    <Error Condition="'%(_VerifiedAccessibilityBinary.FileHash)' != '52B91E72970B6BFCFB95CF17AC28FFF8B6DD780224903625E92EE9D106A53056'"
+           Text="NativeAccessibilityPrebuilt must match the released nanoCAD MCP 460 accessibility DLL. Omit this property to build from source." />
+  </Target>
+  <Target Name="BuildNativeAccessibility" BeforeTargets="PrepareForBuild"
+          Condition="'$(DesignTimeBuild)' != 'true' and '$(NativeAccessibilityPrebuilt)' == ''"
+          Inputs="@(NativeAccessibilityBuildInput)"
+          Outputs="$(NativeAccessibilityOutput)">
+    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)\..\..\scripts\build-native-accessibility.ps1&quot; -Configuration $(Configuration) $(NativeAccessibilityMfcArgument)" />
+  </Target>
+</Project>

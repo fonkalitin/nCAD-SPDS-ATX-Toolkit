@@ -1,0 +1,6 @@
+<Project>
+  <!-- Imported after the project body: the native C++ SDK (NCadSDK_260_EN) is not in this repository,
+       so the native parts are taken from the deployed bridge instead of being rebuilt. -->
+  <Target Name="BuildNativeParameters412" />
+  <Target Name="BuildNativeModelHistory421" />
+</Project>

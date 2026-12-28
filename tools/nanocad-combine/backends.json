@@ -1,0 +1,61 @@
+{
+  "cad": {
+    "command": [
+      "{root}/runtime/cad/server/NanoCAD.McpServer.exe"
+    ]
+  },
+  "spds": {
+    "command": [
+      "{python}",
+      "-u",
+      "{root}/spds_server.py"
+    ]
+  },
+  "cad2": {
+    "command": [
+      "{root}/../../runtime/nc2-venv/Scripts/pythonw.exe",
+      "-u",
+      "-m",
+      "src.presentation.server"
+    ],
+    "cwd": "{root}/vendor/bim/server",
+    "exclude_name_fragments": [
+      "_bim_"
+    ],
+    "exclude_names": [
+      "start_nanocad",
+      "get_construction_status",
+      "create_wall_solid",
+      "create_monolithic_slab",
+      "insert_construction_plan",
+      "set_construction_material",
+      "complete_window_opening",
+      "create_pitched_roof_panel",
+      "create_native_roof",
+      "export_ifc",
+      "import_ifc",
+      "get_ifc_entities"
+    ]
+  },
+  "host": {
+    "command": [
+      "{python}",
+      "-u",
+      "{root}/host_api_server.py"
+    ]
+  },
+  "atx": {
+    "command": [
+      "{python}",
+      "-u",
+      "{root}/atx_server.py"
+    ]
+  },
+  "svp": {
+    "command": [
+      "{python}",
+      "-u",
+      "{root}/svp_server.py"
+    ]
+  }
+}

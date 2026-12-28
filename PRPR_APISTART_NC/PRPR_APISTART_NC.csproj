@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    PRPR_APISTART_NC — автономный плагин nanoCAD (Multicad .NET): HTTP-API чтения СПДС и типизированной вставки ATX-схем через загруженный PRPR_ATX. НЕ зависит от ПромПроектора.
+    Видит и объекты PROM (McParametricObject/CustomEntity), и штатные объекты
+    СПДС (McUMarker, McTable, McGroup, McFormat), и обычные примитивы (McEntity).
+
+    Сборка (Visual Studio MSBuild, НЕ dotnet build — COM/SDK nanoCAD):
+      путь к SDK задаётся свойством NanocadSdk (по умолчанию — SDK 26.0 из репо PROM).
+      Переопределить: /p:NanocadSdk="C:\...\include-x64"
+  -->
+
+  <PropertyGroup>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <NanoCadHostBin Condition="'$(NanoCadHostBin)'==''">C:\Program Files\Nanosoft\nanoCAD x64 26.0\bin</NanoCadHostBin>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>disable</Nullable>
+    <UseWPF>true</UseWPF>                <!-- System.Windows.Threading.Dispatcher для маршалинга -->
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- Одна актуальная DLL. После правки кода — перезапуск nanoCAD (NETLOAD
+         того же AssemblyName в уже загруженный процесс молча игнорируется). -->
+    <AssemblyName>PRPR_APISTART_NC</AssemblyName>
+    <RootNamespace>SpdsApiNc</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <!-- Путь к управляемым DLL SDK nanoCAD (reference-only, в выход не копируются). -->
+    <NanocadSdk Condition="'$(NanocadSdk)'==''">$(MSBuildThisFileDirectory)..\..\_MAIN_FullStack_\PROM_PROEKTOR\SDK 26.0\include-x64</NanocadSdk>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Управляемый Multicad API nanoCAD. Private=false: предоставляются хостом в рантайме. -->
+    <Reference Include="mapimgd">        <HintPath>$(NanocadSdk)\mapimgd.dll</HintPath>        <Private>false</Private></Reference>
+    <Reference Include="imapimgd">       <HintPath>$(NanocadSdk)\imapimgd.dll</HintPath>       <Private>false</Private></Reference>
+    <Reference Include="mapibasetypes">  <HintPath>$(NanocadSdk)\mapibasetypes.dll</HintPath>  <Private>false</Private></Reference>
+    <!-- Нет в SDK 25.0 (линия nanoCAD 24/25), как в KipExternalSchematic -->
+    <Reference Include="mapibasetypes2" Condition="'$(NanoCadVersion)'!='25'"> <HintPath>$(NanocadSdk)\mapibasetypes2.dll</HintPath> <Private>false</Private></Reference>
+    <Reference Include="McUnits">        <HintPath>$(NanocadSdk)\McUnits.dll</HintPath>        <Private>false</Private></Reference>
+    <Reference Include="hostmgd">        <HintPath>$(NanoCadHostBin)\hostmgd.dll</HintPath>        <Private>false</Private></Reference>
+    <Reference Include="hostdbmgd">      <HintPath>$(NanoCadHostBin)\hostdbmgd.dll</HintPath>      <Private>false</Private></Reference>
+  </ItemGroup>
+
+  <!-- System.Text.Json не используем (конфликт версий с рантаймом nanoCAD, см. PROM CLAUDE.md).
+       JSON сериализуем вручную минимальным писателем (Json.cs). -->
+
+  <!-- dist/ — актуальная DLL для NETLOAD. Не зависит от bin/ (часто залочен nanoCAD). -->
+  <Target Name="CopyToDist" AfterTargets="CoreCompile" Condition="'$(SkipCopyToDist)' != 'true'">
+    <MakeDir Directories="$(MSBuildProjectDirectory)\dist" />
+    <Copy
+      SourceFiles="$(IntermediateOutputPath)$(AssemblyName).dll"
+      DestinationFiles="$(MSBuildProjectDirectory)\dist\PRPR_APISTART_NC.dll"
+      SkipUnchangedFiles="false"
+      Condition="Exists('$(IntermediateOutputPath)$(AssemblyName).dll')" />
+  </Target>
+
+</Project>
