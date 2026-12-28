@@ -316,7 +316,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "09a601153f9faeecb03c42eb616b2876b3f70e518b043a0b6a366ca700d12fbd",
+      "sha256": "557f1a9c483954b30bbbcc1d0c6262dba3687741485a9515331a7d03c33cce3c",
       "origin": "authored_product_content"
     },
     {
@@ -381,7 +381,7 @@
     },
     {
       "path": "docs/PUBLIC_STATUS.md",
-      "sha256": "03360a43747466cdf2f540084ffabe57832a85907d1c6a6d7d266e540c0cf1bd",
+      "sha256": "72a4fc6127405dfc0b48270299a7d780751dfd7373a389573e0f79b27e47a119",
       "origin": "authored_product_content"
     },
     {
@@ -401,7 +401,7 @@
     },
     {
       "path": "docs/SESSION_HANDOFF.md",
-      "sha256": "6b8782f0ccb8f2dfe94d3f21c34dbe51268e9c309d7a7af89f5496c0cbaba63b",
+      "sha256": "f66ae069d5a1861965b7cce00075489df398734cd5da74657050b9ef4f6930ef",
       "origin": "authored_product_content"
     },
     {
@@ -1026,18 +1026,23 @@
     },
     {
       "path": "examples/svp/README.md",
-      "sha256": "1f5b160397e31e2d64106acd7f68fbf9384b63133e4d6c40d802ea1b74a2a1e6",
+      "sha256": "25a2e2f4e79c5ed3b38aa7bf360df3f71748d46aeebb907ba72d20f74489c63b",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/svp/generated_book/README.md",
-      "sha256": "03da67e273dc6a965c605901ef44b83135b3529387ea4d5f3882250a65805fc8",
+      "sha256": "2cba18f6f584ee463f2647664e13162016cfcd48bec49bc9e6f999ca6c80a75a",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/svp/generated_book/SVP_KIP_BAZA_r12.dwg",
       "sha256": "0b91d3a686c6f91d374ca937f94de9d75948a6c9d831568d8dee5eb737281f4e",
       "origin": "authored_product_content"
+    },
+    {
+      "path": "examples/svp/generated_book/SVP_KIP_BAZA_r12_NS_PT.png",
+      "sha256": "f47aa423937f0491d574df6a74366149d4de551e968e55ce417b4bfa8580cdee",
+      "origin": "generated_svp_sheet"
     },
     {
       "path": "examples/svp/svp_2ft_lt_tt/README.md",
