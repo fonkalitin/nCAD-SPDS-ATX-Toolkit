@@ -10,32 +10,32 @@
   "files": [
     {
       "path": ".gitignore",
-      "sha256": "8a17044d11ca16e007a03da2ee4ab7bd16f545e99f48caa5b338faf617f26098",
+      "sha256": "326135f53327ce822e1285ae52f8a3b9d674e1a29089ff9ebfc96934aadd979d",
       "origin": "authored_product_content"
     },
     {
       "path": "AGENTS.md",
-      "sha256": "ef1de212321d8517b3bef8f3184b371333e4d2b8ac483d14ad477d390710568b",
+      "sha256": "3804e18e3e863fd6190f6b90af90871b6b2e9092190bc7406811c5a2c791880f",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/svp/README.md",
-      "sha256": "20864f0f4f3127e150e723dfe97ecd85594c713429769320e6cd6cde4c14a6de",
+      "sha256": "526788006999ce7440a42a48dd398eed2c9bd2d7f9348129093bc0cc00ca1421",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/svp/svp_2ft_lt_tt/README.md",
-      "sha256": "baa42f0fca88ee2e29828ebaa980981ada94bd77a5df4d2d19b2dff8067a6cbf",
+      "sha256": "8b509360a0522557c2a871ffa817e992101d5a3463062432967f736dc0f94f9f",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/svp/svp_2ft_lt_tt/source.json",
-      "sha256": "11f2c5424fdb248f7cb3d9c3b53dd1f274e44064d1b2e038158a2f5f139b792e",
+      "sha256": "3bc814806318e9dd2329a15195edf4382e5935f80775e10adf0c47334c173f2f",
       "origin": "generated_svp_sheet"
     },
     {
       "path": "examples/svp/svp_2ft_lt_tt/SVP_2FT_LT_TT.dxf",
-      "sha256": "79b1188f7cf4e7f24fc4cdbfde0c72765d505d1a8d8262954597772dce197c50",
+      "sha256": "3d6ba30d4efdabc9df0eb18821a43a5cb7c72ea769b08bc7d8e3803b85420b56",
       "origin": "generated_svp_sheet"
     },
     {
@@ -50,17 +50,17 @@
     },
     {
       "path": "examples/svp/svp_2tt_pt_ls/README.md",
-      "sha256": "2379f980580a8e9384de314ec590b8278dba5f89e25db14f50d1da7923d3cdea",
+      "sha256": "c28e697f95c09477366cd81c590781ea6b19d4245975c18d4ef32cddd318ccd2",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/svp/svp_2tt_pt_ls/source.json",
-      "sha256": "f42fa4f48fd37cb03ad2bd238cca9a5b1a658358e1567c9530c2e7f9a5cd82c2",
+      "sha256": "92b60aab1b9cf5990ebc2be97069af0764089c5f86fab69fc178181e7d18922b",
       "origin": "generated_svp_sheet"
     },
     {
       "path": "examples/svp/svp_2tt_pt_ls/SVP_2TT_PT_LS.dxf",
-      "sha256": "bcc9b6fe5cbb760d3d4a7fe350264f735844b1e68966a3a5cbf01fa199c0194f",
+      "sha256": "09242cd1d06da0702f1881188b1f103085b3df2c7d3e7bd2ff11e915ccc82bc3",
       "origin": "generated_svp_sheet"
     },
     {
@@ -75,17 +75,17 @@
     },
     {
       "path": "examples/svp/svp_3pt_2ls/README.md",
-      "sha256": "3d1e543a62593421bb0eddcbb77ba1ea78ae9dbd271fdef90d1495513f004808",
+      "sha256": "1c7fa8e95bd2a39b926f855da554f4943fe9c6280181f4ef2e7d6e36d7f129a2",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/svp/svp_3pt_2ls/source.json",
-      "sha256": "1adcc72bcbec7efe7894faed91578d3f0e411e36ff190c9288ea9580401569c9",
+      "sha256": "133f0e5bb0f4042d48c8323a81f4eb1759342d41a70600af89a7584e98712414",
       "origin": "generated_svp_sheet"
     },
     {
       "path": "examples/svp/svp_3pt_2ls/SVP_3PT_2LS.dxf",
-      "sha256": "47d1c5c16b10dbd521b2935d51ac922cb4c81245110a77be3a9d74ac5e33fbf4",
+      "sha256": "9afb51ce9a1cb3e61429654d406ae5adf43159df6d227192cddc995224f41120",
       "origin": "generated_svp_sheet"
     },
     {
@@ -100,47 +100,47 @@
     },
     {
       "path": "knowledge/svp-sheet-rules.md",
-      "sha256": "a5890687de48756400613268ae76b27a3a7286269ab936367c696176e9be1bd4",
+      "sha256": "e6fce4f014a7e05e5f51ef734523cc49c258095f37b300eedf136c9b6557e48e",
       "origin": "authored_product_content"
     },
     {
       "path": "LICENSE",
-      "sha256": "00952301700a65cd0268b921be381985d834c2cd062d79ce6dc5da836db48bcd",
+      "sha256": "fce98923a28b26ef8943a0adcdf1c8861562eedb3ef3317376f3e3b58eb57729",
       "origin": "authored_product_content"
     },
     {
       "path": "NANOCAD_PREREQUISITES.md",
-      "sha256": "a3aad2dd1d7c40fa1b8ccbba16425afb60f3fc9844d9c9961f5d515f68ac7616",
+      "sha256": "aef4f66bd5edb04c8b81ed5130fbfdd79f6305d65103afdbedb0c849a08258fe",
       "origin": "authored_product_content"
     },
     {
       "path": "PDF_DEPENDENCY.md",
-      "sha256": "c97a37379157ed167ac2b60afd5807e61b902508fe16e4e6846a1e94a54d25d5",
+      "sha256": "5df87e8178bf286af1f2326150e74ef7cc3c8e3f5818d6ed2d98d670ec34a573",
       "origin": "authored_product_content"
     },
     {
       "path": "README.md",
-      "sha256": "e18395c56fecb557d95f098f19d4fe5c788bdae5be24e2efefb2a308f506e4d4",
+      "sha256": "77c2528fa2e7345c1d5bc26cc02f81a1b269a466cf3b6ecda774e603b96a9f9e",
       "origin": "authored_product_content"
     },
     {
       "path": "requirements-pdf.txt",
-      "sha256": "2dc2c83ec76c2d0d8fd066b7c7870a321883849ba5c0d79a6575bbbc826b7e4d",
+      "sha256": "20a4a787afdf149c7739621541742ed521d64ae18c9076bb1c92d45b8e24021b",
       "origin": "authored_product_content"
     },
     {
       "path": "skills/svp-wiring-scheme/SKILL.md",
-      "sha256": "f434332eb5258528e3bf9d55c7e818fe0a98eac05e310a99dbfdb9935d948114",
+      "sha256": "0688092411bb7689aa1881e0c15a7006df23d183728cfe8550f5e55e21b32a6b",
       "origin": "authored_product_content"
     },
     {
       "path": "tools/electrical/electrical_budget.py",
-      "sha256": "e0a7ac3c560f3403aa30dd4cf8dbfcc558d511b427781dad921e1589608c23b6",
+      "sha256": "45376628dc0db6a9f0b5e105723173641a4e7845243e167546c7904ee6fc5f98",
       "origin": "authored_product_content"
     },
     {
       "path": "tools/electrical/test_electrical_budget.py",
-      "sha256": "0ec00d2db6880db14a94ceeab6cff8256cc3603c82336e7ecc0112a8ec9dd03e",
+      "sha256": "54da95281db1c5ffa69552e6e1abfe1ee857697769b43e1290dc06ddd7256339",
       "origin": "synthetic"
     }
   ]
