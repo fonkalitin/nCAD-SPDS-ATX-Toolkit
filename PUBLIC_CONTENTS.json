@@ -3,7 +3,7 @@
   "history": "new repository history only",
   "scope": "ATX knowledge base, ontology 7.3, skills, MCP/CAD stack, catalogs, textbook, SVP examples, review report",
   "held_back": [
-    "native DWG until full cleanup",
+    "other native DWG until full cleanup",
     "named facility kits",
     "customer source documents",
     "nanoCAD SDK"
@@ -86,7 +86,7 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "b693142490ea0bfaf6596f81b638325455dddc58897b8bc6f49840a06a4af9bc",
+      "sha256": "516dc09301ff19cd22e0453f24152ccd749921ff1ba5757c36c6385351d89f82",
       "origin": "authored_product_content"
     },
     {
@@ -316,7 +316,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "572ec29b94101f56a54d57488b1825d1edb933363939666b40c19d93ce6dcd77",
+      "sha256": "09a601153f9faeecb03c42eb616b2876b3f70e518b043a0b6a366ca700d12fbd",
       "origin": "authored_product_content"
     },
     {
@@ -381,7 +381,7 @@
     },
     {
       "path": "docs/PUBLIC_STATUS.md",
-      "sha256": "28cdce072ce209266d954dc252a8bebfe52f2886e930006b0f57f93f39cf1dbc",
+      "sha256": "03360a43747466cdf2f540084ffabe57832a85907d1c6a6d7d266e540c0cf1bd",
       "origin": "authored_product_content"
     },
     {
@@ -401,7 +401,7 @@
     },
     {
       "path": "docs/SESSION_HANDOFF.md",
-      "sha256": "532195d65a982561fdde531bed294fb676f5038e2e172817cc74ae9615c3029f",
+      "sha256": "6b8782f0ccb8f2dfe94d3f21c34dbe51268e9c309d7a7af89f5496c0cbaba63b",
       "origin": "authored_product_content"
     },
     {
@@ -1026,7 +1026,17 @@
     },
     {
       "path": "examples/svp/README.md",
-      "sha256": "d20c36bcc9785e0ab17a8fc2632345d32b1706dfb4ab5acc537cb534d239f02b",
+      "sha256": "1f5b160397e31e2d64106acd7f68fbf9384b63133e4d6c40d802ea1b74a2a1e6",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "examples/svp/generated_book/README.md",
+      "sha256": "03da67e273dc6a965c605901ef44b83135b3529387ea4d5f3882250a65805fc8",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "examples/svp/generated_book/SVP_KIP_BAZA_r12.dwg",
+      "sha256": "0b91d3a686c6f91d374ca937f94de9d75948a6c9d831568d8dee5eb737281f4e",
       "origin": "authored_product_content"
     },
     {
@@ -2171,7 +2181,7 @@
     },
     {
       "path": "tests/test_public_hygiene.py",
-      "sha256": "33f2bfd76e29d55c74dca26cfe98cb3a50b881c8eaaa1c391faaf31424a8c401",
+      "sha256": "f5360cb3ee48ce22e3df97c873f48bc289b424478f5cffdb40bd23643a3c985a",
       "origin": "authored_product_content"
     },
     {
