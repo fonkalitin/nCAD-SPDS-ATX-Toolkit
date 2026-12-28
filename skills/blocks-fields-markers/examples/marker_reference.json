@@ -1,0 +1,13 @@
+{
+  "tool": "spds__markers.reference",
+  "arguments": {
+    "documentPath": "C:/path/to/SVP_r3.dwg",
+    "confirm": true,
+    "id": 1430,
+    "tag": "CabName",
+    "target": 1428,
+    "sourceProp": "KIPparam",
+    "propertyType": "Object"
+  },
+  "comment": "Односторонняя RTF-ссылка ReferenceInfo: CabName приёмника обновляется из KIPparam источника. Для native feedback используется markers.link (SetFeedBackAtribute, feedType 1=двусторонняя, 2=односторонняя)."
+}

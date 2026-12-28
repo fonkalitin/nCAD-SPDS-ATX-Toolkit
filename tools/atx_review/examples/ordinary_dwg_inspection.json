@@ -1,0 +1,11 @@
+{
+  "document_name": "example_plain_atx.dwg",
+  "query_complete": false,
+  "total_query_count": 5,
+  "inspected_entities": [
+    {"ref": {"handle": "A1", "document_id": "example"}, "type": "Text", "layer": {"name": "KIP_TAG"}, "geometry": {"text": "TE101"}},
+    {"ref": {"handle": "A2", "document_id": "example"}, "type": "MText", "layer": {"name": "CABLE_LABEL"}, "geometry": {"plain_text": "C-TE101"}},
+    {"ref": {"handle": "A3", "document_id": "example"}, "type": "BlockReference", "layer": {"name": "KIP"}, "geometry": {"inspection_scope": "reference_only"}, "inspected_attributes": {"POS": "JBAI101"}},
+    {"ref": {"handle": "A4", "document_id": "example"}, "type": "Polyline", "layer": {"name": "ROUTE"}, "geometry": {"vertices": []}}
+  ]
+}

@@ -1,0 +1,739 @@
+{
+  "title": "АТХ — Примеры и образцы",
+  "version": "7.3.0",
+  "compatibility": {
+    "core_file": "ATX_FullObjectModel_7.3.0.json",
+    "attributes_file": "ATX_FullObjectModel_Atrib_7.3.0.json",
+    "min_compatible_version": "7.0.0"
+  },
+
+  "kip_position_examples": [
+    {
+      "id": "ex_pt3044",
+      "tag": "PT3044",
+      "tag_parsed": {"measured_variable": "P", "function": "T", "loop_number": 3044},
+      "device_code": "PT",
+      "device_type_name": "Датчик давления",
+      "kip_group": "Дистанционный",
+      "kip_param": "Давление",
+      "kip_asutype": "РСУ",
+      "kip_signal_type": "AI",
+      "kip_interface": "4-20 мА +HART",
+      "description": "Преобразователь давления на трубопроводе",
+      "location": {"elevation": "+1,500", "axis_reference": "А/4", "zone": "Зона КИП"},
+      "kip_location_type": "На открытой площадке",
+      "proc_place_name": "На трубопроводе",
+      "kip_control_point": "После насоса",
+      "pos_role": "Линия P-101",
+      "valid_range": "0-1,2 МПа",
+      "critical_range": ">1,6 МПа",
+      "process_medium": {
+        "name": "Нефть",
+        "phase": "жидкость",
+        "phase_amount": 1,
+        "danger_class": "3",
+        "flammability": "горючая",
+        "temperature_working": {"value": 40, "unit": "°C"},
+        "temperature_calculated": {"value": 60, "unit": "°C"},
+        "pressure_working": {"value": 1.2, "unit": "МПа"},
+        "pressure_calculated": {"value": 1.6, "unit": "МПа"},
+        "density_working": {"value": 850, "unit": "кг/м³"},
+        "dynamic_viscosity_working": {"value": 12, "unit": "мПа·с"},
+        "special_conditions": ["коррозионная"]
+      },
+      "pipeline_characteristics": {
+        "dn": 150,
+        "diameter": 159,
+        "wall_thickness": 6,
+        "material": "09Г2С",
+        "insulation_type": "минеральная вата",
+        "size_full": "159x6 (09Г2С)"
+      },
+      "process_connection": {
+        "type": "flange",
+        "size": "DN50 PN40",
+        "standard": "ГОСТ 33259-2015",
+        "facing": "тип C (выступ)",
+        "instrument_side_description": "Фланец DN50 PN40, тип C (выступ)",
+        "process_side_description": "Фланец ответный DN50 PN40, тип F (впадина)",
+        "zakladnaya_ref": "ЗК-3044"
+      },
+      "measured_parameter": {"name": "Давление", "unit": "МПа", "min_scale": 0, "max_scale": 1.6, "normal_value": 0.8},
+      "specifications": [
+        {
+          "group_name": "Требования к прибору",
+          "attributes": [
+            {"attribute_ref": "Производитель и модель", "value": "Определяет поставщик"},
+            {"attribute_ref": "Степень защиты оболочки (IP)", "value": "IP65"},
+            {"attribute_ref": "Маркировка взрывозащиты", "value": "1Ex ia IIC T4 Gb"},
+            {"attribute_ref": "Выходной сигнал", "value": "4-20 мА +HART"},
+            {"attribute_ref": "Шкала", "value": "0...1,6", "unit": "МПа"},
+            {"attribute_ref": "Погрешность измерения", "value": "± 0,2 %"},
+            {"attribute_ref": "Местный индикатор", "value": true}
+          ]
+        }
+      ],
+      "connected_to_junction_box": "JBD6046",
+      "connected_via_cable": "CABLE_PT3044",
+      "inquiry_sheet_ref": "OL4-PT",
+      "specification_position_ref": "POS-12"
+    },
+    {
+      "id": "ex_tt1098",
+      "tag": "TT1098",
+      "tag_parsed": {"measured_variable": "T", "function": "T", "loop_number": 1098},
+      "device_code": "TT",
+      "device_type_name": "Преобразователь температуры",
+      "kip_group": "Дистанционный",
+      "kip_param": "Температура",
+      "kip_asutype": "РСУ",
+      "kip_signal_type": "AI",
+      "kip_interface": "4-20 мА +HART",
+      "description": "Преобразователь температуры с гильзой",
+      "location": {"elevation": "+2,300", "zone": "Зона КИП"},
+      "proc_place_name": "На трубопроводе",
+      "process_medium": {
+        "name": "Нефть",
+        "temperature_working": {"value": 80, "unit": "°C"},
+        "temperature_calculated": {"value": 100, "unit": "°C"}
+      },
+      "process_connection": {
+        "type": "threaded",
+        "size": "G1/2",
+        "standard": "ГОСТ 6111-52",
+        "instrument_side_description": "Штуцер G1/2 с гильзой",
+        "process_side_description": "Штуцер ответный G1/2 (приварной)",
+        "zakladnaya_ref": "ЗК-1098"
+      },
+      "measured_parameter": {"name": "Температура", "unit": "°C", "min_scale": -50, "max_scale": 150, "normal_value": 80},
+      "specifications": [
+        {
+          "group_name": "Требования к прибору",
+          "attributes": [
+            {"attribute_ref": "Производитель и модель", "value": "Определяет поставщик"},
+            {"attribute_ref": "Степень защиты оболочки (IP)", "value": "IP65"},
+            {"attribute_ref": "Шкала", "value": "-50...+150", "unit": "°C"},
+            {"attribute_ref": "Погрешность измерения", "value": "± 0,5 °С"},
+            {"attribute_ref": "Выходной сигнал", "value": "4-20 мА +HART"}
+          ]
+        },
+        {
+          "group_name": "Требования к защитной гильзе",
+          "attributes": [
+            {"attribute_ref": "Защитная гильза (карман)", "value": "Гильза цельноточеная толстостенная"},
+            {"attribute_ref": "Материал гильзы", "value": "Сталь нержавеющая"},
+            {"attribute_ref": "Длина погружаемой части, мм", "value": 200}
+          ]
+        }
+      ],
+      "inquiry_sheet_ref": "OL3-TT"
+    },
+    {
+      "id": "ex_uv6046",
+      "tag": "UV6046",
+      "tag_parsed": {"measured_variable": "U", "function": "V", "loop_number": 6046},
+      "device_code": "UV",
+      "device_type_name": "Клапан-отсекатель (пневмо)",
+      "kip_group": "Арматура",
+      "kip_param": "Положение",
+      "kip_asutype": "ПАЗ",
+      "kip_signal_type": "DO/DI",
+      "kip_interface": "СК",
+      "description": "Клапан-отсекатель на линии азота",
+      "location": {"elevation": "+0,000", "zone": "Зона КИП"},
+      "proc_place_name": "На трубопроводе",
+      "process_medium": {
+        "name": "Азот",
+        "phase": "газ",
+        "temperature_working": {"value": 20, "unit": "°C"},
+        "pressure_working": {"value": 2.5, "unit": "МПа"}
+      },
+      "pipeline_characteristics": {"dn": 80, "diameter": 89, "wall_thickness": 5, "material": "12Х18Н10Т"},
+      "process_connection": {
+        "type": "flange",
+        "size": "DN80 PN25",
+        "standard": "ГОСТ 33259-2015",
+        "facing": "тип B (плоский)",
+        "instrument_side_description": "Фланец DN80 PN25, тип B (плоский)",
+        "process_side_description": "Фланец ответный DN80 PN25, тип B (плоский)",
+        "zakladnaya_ref": "ЗК-6046"
+      },
+      "specifications": [
+        {
+          "group_name": "Требования к клапану",
+          "attributes": [
+            {"attribute_ref": "Производитель и модель", "value": "Определяет поставщик"},
+            {"attribute_ref": "Безопасное положение клапана", "value": "НЗ"},
+            {"attribute_ref": "Класс герметичности", "value": "A"},
+            {"attribute_ref": "Время срабатывания", "value": "12 секунд"},
+            {"attribute_ref": "Ручной дублер", "value": true},
+            {"attribute_ref": "Тип привода", "value": "пневматический"},
+            {"attribute_ref": "Электропневматический клапан", "value": true},
+            {"attribute_ref": "Напряжение питания соленоида", "value": "24 VDC"},
+            {"attribute_ref": "Концевые выключатели", "value": true},
+            {"attribute_ref": "Диаметр трубки воздуха КИП", "value": 12},
+            {"attribute_ref": "Ответные фланцы в комплекте", "value": true}
+          ]
+        }
+      ],
+      "connected_to_junction_box": "JBD6046",
+      "connected_via_cable": "CABLE_UV6046",
+      "inquiry_sheet_ref": "OL-UV",
+      "specification_position_ref": "POS-45"
+    },
+    {
+      "id": "ex_fe3044",
+      "tag": "FE3044",
+      "tag_parsed": {"measured_variable": "F", "function": "E", "loop_number": 3044},
+      "device_code": "FE",
+      "device_type_name": "Диафрагма",
+      "kip_group": "Дистанционный",
+      "kip_param": "Расход",
+      "kip_asutype": "РСУ",
+      "kip_signal_type": "AI",
+      "kip_interface": "4-20 мА +HART",
+      "description": "Диафрагма камерная",
+      "location": {"elevation": "+2,500"},
+      "proc_place_name": "На трубопроводе",
+      "process_medium": {
+        "name": "Нефть",
+        "flow_min": {"value": 10, "unit": "м³/ч"},
+        "flow_working": {"value": 50, "unit": "м³/ч"},
+        "flow_max": {"value": 100, "unit": "м³/ч"}
+      },
+      "pipeline_characteristics": {"dn": 150, "diameter": 159, "wall_thickness": 6, "material": "09Г2С"},
+      "process_connection": {"type": "flange", "size": "DN150 PN40", "standard": "ГОСТ 33259-2015"},
+      "specifications": [
+        {
+          "group_name": "Требования к диафрагме",
+          "attributes": [
+            {"attribute_ref": "Производитель и модель", "value": "Определяет поставщик"},
+            {"attribute_ref": "Материал диафрагмы", "value": "12Х18Н10Т"},
+            {"attribute_ref": "Прямой участок до, Ду", "value": 10},
+            {"attribute_ref": "Прямой участок после, Ду", "value": 5}
+          ]
+        }
+      ],
+      "primary_device_ref": "ex_fe3044",
+      "secondary_device_refs": ["ex_pdt3044"]
+    },
+    {
+      "id": "ex_pdt3044",
+      "tag": "PDT3044",
+      "tag_parsed": {"measured_variable": "P", "function": "DT", "loop_number": 3044},
+      "device_code": "PDT",
+      "device_type_name": "Датчик перепада давления",
+      "kip_group": "Дистанционный",
+      "kip_param": "Давление",
+      "kip_asutype": "РСУ",
+      "kip_signal_type": "AI",
+      "kip_interface": "4-20 мА +HART",
+      "description": "Датчик перепада давления для расходомера",
+      "location": {"elevation": "+1,500"},
+      "process_connection": {"type": "impulse_line", "size": "14x2", "instrument_side_description": "Штуцер 1/2 NPT"},
+      "specifications": [
+        {
+          "group_name": "Требования к прибору",
+          "attributes": [
+            {"attribute_ref": "Производитель и модель", "value": "Определяет поставщик"},
+            {"attribute_ref": "Шкала", "value": "0...25", "unit": "кПа"},
+            {"attribute_ref": "Погрешность измерения", "value": "± 0,075 %"},
+            {"attribute_ref": "Выходной сигнал", "value": "4-20 мА +HART"}
+          ]
+        }
+      ],
+      "primary_device_ref": "ex_fe3044",
+      "connected_to_junction_box": "JBD6048",
+      "connected_via_cable": "CABLE_PDT3044"
+    }
+  ],
+
+  "junction_box_examples": [
+    {
+      "id": "ex_jbd6046",
+      "tag": "JBD6046",
+      "box_type": "JBD",
+      "explosion_protection": "Exd",
+      "color": "серый",
+      "description": "Клеммная коробка для неискробезопасных цепей",
+      "material": "полиэстер",
+      "ip_rating": "IP65",
+      "terminal_count": 20,
+      "cable_entries": [
+        {"diameter_range": "9-13 мм", "conduit_type": "МГ-16", "count": 4},
+        {"diameter_range": "11-18 мм", "conduit_type": "МГ-22", "count": 4},
+        {"diameter_range": "24-32 мм", "conduit_type": "МГ-35", "count": 1}
+      ],
+      "has_drain_valve": true,
+      "connected_devices": ["ex_pt3044", "ex_uv6046"],
+      "main_cables": ["C-JBD6046-1", "C-JBD6046-2"]
+    },
+    {
+      "id": "ex_jbai3044",
+      "tag": "2JBAI3044",
+      "box_type": "JBAI",
+      "explosion_protection": "Exi",
+      "color": "синий",
+      "description": "Клеммная коробка для искробезопасных цепей",
+      "terminal_count": 16,
+      "cable_entries": [
+        {"diameter_range": "9-13 мм", "conduit_type": "МГ-16", "count": 3},
+        {"diameter_range": "11-18 мм", "conduit_type": "МГ-22", "count": 3}
+      ],
+      "connected_devices": ["ex_tt1098"],
+      "main_cables": ["C-JBAI3044-1"]
+    }
+  ],
+
+  "cable_examples": [
+    {
+      "id": "ex_cable_pt3044",
+      "mark": "КуПТекс ВЭЗНэ(А)-FRLS 1x2x1,0",
+      "color": "синий",
+      "is_armored": false,
+      "is_main_cable": false,
+      "core_count": 2,
+      "core_section": 1.0,
+      "length": 114,
+      "length_note": "+10% надбавки на изгибы",
+      "from_device_id": "ex_pt3044",
+      "to_junction_box_id": "ex_jbd6046",
+      "is_analog": true
+    },
+    {
+      "id": "ex_cable_uv6046",
+      "mark": "КуПТекс ВЭЗНэ(А)-FRLS 1x2x1,0",
+      "color": "синий",
+      "core_count": 2,
+      "core_section": 1.0,
+      "length": 85,
+      "from_device_id": "ex_uv6046",
+      "to_junction_box_id": "ex_jbd6046"
+    },
+    {
+      "id": "ex_cable_pdt3044",
+      "mark": "КуПТекс ВЭЗНэ(А)-FRLS 10x2x1,0",
+      "color": "черный",
+      "is_armored": true,
+      "core_count": 20,
+      "core_section": 1.0,
+      "length": 236,
+      "from_device_id": "ex_pdt3044",
+      "to_junction_box_id": "ex_jbd6048"
+    },
+    {
+      "id": "ex_main_cable_1",
+      "mark": "КуПТекс ВЭЗНэ(А)-FRLS 5x2x1,0",
+      "color": "черный",
+      "is_armored": true,
+      "is_main_cable": true,
+      "cable_suffix": "1",
+      "core_count": 10,
+      "core_section": 1.0,
+      "length": 450,
+      "to_junction_box_id": "ex_jbd6046"
+    }
+  ],
+
+  "conduit_examples": [
+    {
+      "id": "ex_conduit_mg16",
+      "mark": "Герда-МГ-16-нг-LS",
+      "diameter": 16,
+      "length": 12,
+      "connector_type": "ГЕРДА-СГ-16-Н-М20х1,5",
+      "connector_quantity": 12,
+      "contains_cables": ["ex_cable_pt3044", "ex_cable_uv6046"],
+      "is_analog": true
+    },
+    {
+      "id": "ex_conduit_mg35",
+      "mark": "Герда-МГ-35-нг-LS",
+      "diameter": 35,
+      "length": 4,
+      "connector_type": "ГЕРДА-СГ-35-Н-М40х1,5",
+      "connector_quantity": 4,
+      "contains_cables": ["ex_cable_pdt3044"]
+    }
+  ],
+
+  "cable_tray_examples": [
+    {
+      "id": "ex_tray_lk1",
+      "position": "1",
+      "model": "GL-100-100",
+      "width": 100,
+      "height": 100,
+      "material": "сталь",
+      "quantity": 48,
+      "coating": "горячее цинкование",
+      "thickness": 1.5,
+      "marking_required": true,
+      "marking_text": "КИП Exi",
+      "fill_percentage": 45,
+      "has_grounding": true,
+      "is_analog": true
+    },
+    {
+      "id": "ex_tray_lk2",
+      "position": "2.1",
+      "model": "GL-200-100",
+      "width": 200,
+      "height": 100,
+      "quantity": 6,
+      "marking_text": "КИП 24VDC"
+    },
+    {
+      "id": "ex_tray_lk3",
+      "position": "16",
+      "model": "GL-50-50",
+      "width": 50,
+      "height": 50,
+      "quantity": 13,
+      "marking_text": "КИП FF"
+    }
+  ],
+
+  "cable_tray_fitting_examples": [
+    {"id": "ex_fitting_3", "position": "3", "fitting_type": "horizontal_elbow_90", "model": "RGFq90", "size": "100x100", "with_cover": true, "quantity": 4},
+    {"id": "ex_fitting_4", "position": "4", "fitting_type": "downward_elbow_90", "model": "DGFq90", "with_cover": true, "quantity": 10},
+    {"id": "ex_fitting_5", "position": "5", "fitting_type": "upward_elbow_90", "model": "UGFq90", "with_cover": true, "quantity": 4},
+    {"id": "ex_fitting_6", "position": "6", "fitting_type": "tee_90", "model": "QBL-Gq90", "size": "100x100", "with_cover": true, "quantity": 1},
+    {"id": "ex_fitting_6_1", "position": "6.1", "fitting_type": "downward_elbow_90", "model": "DGFq90", "quantity": 2, "parent_position_ref": "6"},
+    {"id": "ex_fitting_6_2", "position": "6.2", "fitting_type": "upward_elbow_90", "model": "UGFq90", "quantity": 2, "parent_position_ref": "6"}
+  ],
+
+  "cable_rack_examples": [
+    {"id": "ex_rack_8", "position": "8", "rack_type": "suspension_stand", "model": "СП-400", "quantity": 10},
+    {"id": "ex_rack_9", "position": "9", "rack_type": "horizontal_bracket", "model": "КП-250", "length_or_height": 250, "quantity": 200},
+    {"id": "ex_rack_9_1", "position": "9.1", "rack_type": "horizontal_bracket", "model": "КП-450", "length_or_height": 450, "quantity": 20},
+    {"id": "ex_rack_19", "position": "19", "rack_type": "c_shaped_hanger", "model": "ПЛ-200", "quantity": 28},
+    {"id": "ex_rack_20", "position": "20", "rack_type": "vertical_bracket", "model": "КВ7-1200", "length_or_height": 1200, "quantity": 8},
+    {"id": "ex_rack_21", "position": "21", "rack_type": "vertical_bracket", "model": "КВ7-2000", "length_or_height": 2000, "quantity": 12}
+  ],
+
+  "fastener_examples": [
+    {"id": "ex_fast_11", "position": "11", "type": "гайка", "standard": "DIN 985", "size": "M8", "material": "оцинкованная сталь", "quantity": 800},
+    {"id": "ex_fast_12", "position": "12", "type": "гайка", "standard": "DIN 934", "size": "M8", "material": "оцинкованная сталь", "quantity": 160},
+    {"id": "ex_fast_13", "position": "13", "type": "шайба", "standard": "DIN 9021", "size": "M8", "material": "оцинкованная сталь", "quantity": 960},
+    {"id": "ex_fast_14", "position": "14", "type": "болт", "standard": "DIN 933", "size": "M8x20", "material": "оцинкованная сталь", "quantity": 80},
+    {"id": "ex_fast_15", "position": "15", "type": "болт", "standard": "DIN 933", "size": "M8x60", "material": "оцинкованная сталь", "quantity": 400},
+    {"id": "ex_fast_18", "position": "18", "type": "анкер", "standard": "DIN", "size": "M12x100", "material": "оцинкованная сталь", "quantity": 64}
+  ],
+
+  "impulse_line_examples": [
+    {
+      "id": "ex_impulse_tube",
+      "type": "tube",
+      "mark": "Труба бесшовная 12x1,0",
+      "diameter": "12x1",
+      "length": 88,
+      "quantity": 88,
+      "from_primary_id": "ex_fe3044",
+      "to_secondary_id": "ex_pdt3044"
+    },
+    {
+      "id": "ex_impulse_fitting",
+      "type": "fitting",
+      "mark": "Штуцер с наружной резьбой R 1/2",
+      "quantity": 44
+    },
+    {
+      "id": "ex_impulse_block",
+      "type": "block",
+      "mark": "Пятиступенчатый блок",
+      "quantity": 1,
+      "to_secondary_id": "ex_pdt3044"
+    }
+  ],
+
+  "kip_cabinet_examples": [
+    {
+      "id": "ex_cabinet_001",
+      "tag": "KIP-001",
+      "material": "цельнопластиковый",
+      "wall_thickness": 35,
+      "color": "RAL 5017",
+      "ip_rating": "IP65",
+      "has_heating": true,
+      "has_impulse_line_heating": true,
+      "has_drain_valve": true,
+      "has_fire_suppression": true,
+      "fire_suppression_type": "Сфера",
+      "stand_height": 1200,
+      "location": {"zone": "Аппаратная", "elevation": "+0,000"}
+    }
+  ],
+
+  "air_header_examples": [
+    {
+      "id": "ex_air_header",
+      "type": "основной",
+      "pressure": 0.35,
+      "injection_point": "до ресивера, после расходомера учета",
+      "has_flow_meter": true,
+      "valves": ["V1", "V2", "V3"],
+      "connected_devices": ["ex_uv6046"]
+    }
+  ],
+
+  "gas_alarm_post_examples": [
+    {
+      "id": "ex_gap_1001",
+      "tag": "GAP-1001",
+      "associated_sensor_ref": "ex_at1001",
+      "color": "RAL 3020",
+      "has_light_alarm": true,
+      "has_sound_alarm": true,
+      "has_test_button": true,
+      "has_grounding_frame": true,
+      "has_connection_box": true,
+      "has_plaque": true,
+      "location": {"zone": "Открытая площадка", "elevation": "+2,500"}
+    }
+  ],
+
+  "pzk_examples": [
+    {
+      "id": "ex_pzk_001",
+      "document_number": "ПЗК-АТХ-01",
+      "sheet_number": "1",
+      "rows": [
+        {
+          "kip_position_ref": "ex_pt3044",
+          "kip_position_name": "Датчик давления",
+          "instrument_side_description": "Фланец DN50 PN40, тип C (выступ)",
+          "zakladnaya_side_description": "Фланец ответный DN50 PN40, тип F (впадина), с отсечным клапаном",
+          "zakladnaya_ref": "ЗК-3044",
+          "drawing_refs": ["СМО-FE", "лист 5"],
+          "notes": "Сварной фланец со стороны процесса"
+        },
+        {
+          "kip_position_ref": "ex_tt1098",
+          "kip_position_name": "Термопреобразователь",
+          "instrument_side_description": "Штуцер G1/2, гильза защитная",
+          "zakladnaya_side_description": "Штуцер ответный G1/2 (приварной), с заглушкой",
+          "zakladnaya_ref": "ЗК-1098",
+          "drawing_refs": ["СМО-ТТ", "лист 3"],
+          "notes": "Гильза поставляется комплектно с датчиком"
+        }
+      ]
+    }
+  ],
+
+  "zakladnaya_examples": [
+    {
+      "id": "ex_zk_3044",
+      "code": "ЗК-3044",
+      "type": "flange",
+      "standard": "ГОСТ 33259-2015",
+      "connection_type": "flange",
+      "size": "DN50 PN40",
+      "material": "12Х18Н10Т",
+      "facing_type": "тип F (впадина)",
+      "isolation_available": true,
+      "isolation_type": "gate_valve",
+      "associated_kip_refs": ["ex_pt3044"],
+      "external_drawing_refs": ["ТХ-123", "лист 5"],
+      "notes": "Ответный фланец с отсечным клапаном"
+    },
+    {
+      "id": "ex_zk_1098",
+      "code": "ЗК-1098",
+      "type": "threaded_bushing",
+      "standard": "ГОСТ 6111-52",
+      "connection_type": "threaded",
+      "size": "G1/2",
+      "material": "12Х18Н10Т",
+      "isolation_available": true,
+      "isolation_type": "plug",
+      "associated_kip_refs": ["ex_tt1098"]
+    },
+    {
+      "id": "ex_zk_6046",
+      "code": "ЗК-6046",
+      "type": "flange",
+      "size": "DN80 PN25",
+      "material": "09Г2С",
+      "facing_type": "тип B (плоский)",
+      "isolation_available": true,
+      "isolation_type": "ball_valve",
+      "associated_kip_refs": ["ex_uv6046"]
+    }
+  ],
+
+  "inquiry_sheet_examples": [
+    {
+      "id": "ex_ol3_tt",
+      "sheet_number": "OL3-TT",
+      "full_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL3-TT",
+      "equipment_type": "temperature_transmitter",
+      "kip_position_refs": ["ex_tt1098"],
+      "specifications": {
+        "measuring_range": "-50...+150 °C",
+        "accuracy": "±0.5 °C",
+        "output": "4-20 mA + HART",
+        "thermowell": "DN50, длина 200 мм"
+      }
+    },
+    {
+      "id": "ex_ol4_pt",
+      "sheet_number": "OL4-PT",
+      "full_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL4-PT",
+      "equipment_type": "pressure_transmitter",
+      "kip_position_refs": ["ex_pt3044"],
+      "specifications": {
+        "measuring_range": "0-1.6 МПа",
+        "accuracy": "±0.2%",
+        "output": "4-20 mA + HART",
+        "process_connection": "DN50 PN40"
+      }
+    },
+    {
+      "id": "ex_ol_uv",
+      "sheet_number": "OL-UV",
+      "full_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL-UV",
+      "equipment_type": "shut_off_valve",
+      "kip_position_refs": ["ex_uv6046"],
+      "specifications": {
+        "size": "DN80 PN25",
+        "leakage_class": "A",
+        "actuator": "pneumatic",
+        "solenoid_voltage": "24 VDC",
+        "limit_switches": true
+      }
+    }
+  ],
+
+  "installation_view_examples": [
+    {
+      "id": "ex_view_a",
+      "view_id": "А",
+      "view_type": "cross_section",
+      "description": "Сечение кабельных лотков",
+      "scale": "1:20",
+      "callouts": ["1", "2", "2.1", "2.2", "6.1", "6.2", "8", "9", "9.1", "16", "Пл-П2"],
+      "contains_entities": ["ex_tray_lk1", "ex_tray_lk2", "ex_tray_lk3", "ex_fitting_6_1", "ex_fitting_6_2", "ex_rack_8", "ex_rack_9"]
+    },
+    {
+      "id": "ex_view_g",
+      "view_id": "Г",
+      "view_type": "installation_view",
+      "description": "Эскиз установки коробки соединительной и пульта управления горелками на существующей стойке",
+      "scale": "1:10",
+      "callouts": ["ПР-2.1", "ПР-2.2", "ПР-2.3", "ПР-2.4"],
+      "contains_entities": ["ex_jbd6046"]
+    }
+  ],
+
+  "specification_examples": [
+    {
+      "id": "ex_spec_corner_a",
+      "spec_type": "corner",
+      "spec_number": "УС-01",
+      "associated_view": "ex_view_a",
+      "items": [
+        {"position": "1", "name": "Лоток перфорированный GYROUX GL-100-100", "quantity": 48, "unit": "шт", "is_analog": true},
+        {"position": "2", "name": "Крышка лотка прямого GYROUX F, 100 мм", "quantity": 48, "parent_position_ref": "1", "is_analog": true},
+        {"position": "2.1", "name": "Лоток перфорированный GYROUX GL-200-100", "quantity": 6, "is_analog": true},
+        {"position": "6", "name": "Тройниковый отвод 90° с крышкой QBL-Gq90", "quantity": 1, "is_analog": true},
+        {"position": "6.1", "name": "Спуск угловой 90° с крышкой DGFq90", "quantity": 2, "parent_position_ref": "6", "is_analog": true},
+        {"position": "8", "name": "Стойка подвеса СП-400", "quantity": 10, "is_analog": true},
+        {"position": "9", "name": "Консоль горизонтальная КП-250", "quantity": 200, "is_analog": true},
+        {"position": "16", "name": "Лоток перфорированный GYROUX GL-50-50", "quantity": 13, "is_analog": true},
+        {"position": "19", "name": "Подвес полотна чугунный C-образный ПЛ-200", "quantity": 28, "is_analog": true}
+      ]
+    },
+    {
+      "id": "ex_spec_summary",
+      "spec_type": "summary",
+      "spec_number": "СО-01",
+      "items": [
+        {"position": "PT3044", "name": "Преобразователь давления", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL4-PT", "quantity": 1, "inquiry_sheet_ref": "ex_ol4_pt"},
+        {"position": "TT1098", "name": "Термопреобразователь", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL3-TT", "quantity": 1, "inquiry_sheet_ref": "ex_ol3_tt"},
+        {"position": "UV6046", "name": "Клапан-отсекатель", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL-UV", "quantity": 1, "inquiry_sheet_ref": "ex_ol_uv"},
+        {"position": "JBD6046", "name": "Коробка клеммная", "quantity": 1, "specifications": {"terminal_count": 20}},
+        {"position": "TT1013...TT1024", "name": "Термопреобразователь", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL3-TT", "quantity": 12, "position_range": {"prefix": "TT", "start": 1013, "end": 1024, "count": 12}},
+        {"position": "PT2001...PT2048, PT2052, PT2054, PT2057...PT2061, PT2103", "name": "Преобразователь давления", "type_mark": "CODE-OBJECT-RD-NUMBER-ATX-OL4-PT", "quantity": 58}
+      ]
+    }
+  ],
+
+  "document_examples": [
+    {
+      "id": "ex_doc_atx032",
+      "mark": "АТХ",
+      "sheet_number": "02-АТХ-032",
+      "sheet_name": "Схема соединений внешних проводок",
+      "format": "A3",
+      "is_vector": true,
+      "entities_refs": ["ex_uv6046", "ex_jbd6046"],
+      "references": [{"document_id": "ex_doc_smo", "reference_type": "see_also", "description": "См. схему монтажной обвязки"}]
+    }
+  ],
+
+  "entity_views_examples": {
+    "PT3044": {
+      "global_attributes": {"tag": "PT3044", "device_type": "pressure_transmitter", "measurement_range": "0-16 bar", "output_signal": "4-20 mA + HART", "accuracy": "0.2%"},
+      "views": [
+        {"document": "Схема автоматизации (АТХ.С2)", "presentation_type": "symbol", "attributes": ["tag", "measurement_range", "functional_connections"]},
+        {"document": "Схема соединений (АТХ.С4)", "presentation_type": "connection_point", "attributes": ["tag", "cable", "terminal", "junction_box"]},
+        {"document": "План расположения (АТХ.С7)", "presentation_type": "geometric_symbol", "attributes": ["tag", "coordinates", "elevation"]},
+        {"document": "Спецификация (АТХ.СО)", "presentation_type": "table_row", "attributes": ["tag", "manufacturer", "model", "quantity"]},
+        {"document": "ПЗК", "presentation_type": "table_row", "attributes": ["tag", "connection_method", "zakladnaya_ref"]}
+      ]
+    }
+  },
+
+  "cross_references_examples": [
+    {"source": "ex_fe3044", "target": "ex_pdt3044", "type": "primary_to_secondary", "metadata": {"loop_number": 3044}},
+    {"source": "ex_pdt3044", "target": "ex_jbd6048", "type": "connected_to", "metadata": {"via_cable": "ex_cable_pdt3044"}},
+    {"source": "ex_uv6046", "target": "ex_jbd6046", "type": "connected_to", "metadata": {"via_cable": "ex_cable_uv6046"}},
+    {"source": "ex_jbd6046", "target": "KIP-001", "type": "connected_to", "metadata": {"boundary": "АТХ→АК"}},
+    {"source": "ex_cable_pt3044", "target": "ex_conduit_mg16", "type": "protected_by"},
+    {"source": "ex_tt1098", "target": "ex_ol3_tt", "type": "referenced_in"}
+  ],
+
+  "validation_checklist_examples": [
+    {
+      "section": "Общие данные",
+      "checks": [
+        {"id": "GD-01", "text": "Названия и количество листов в ведомости соответствует фактическому комплекту", "status": "passed"},
+        {"id": "GD-02", "text": "Общие указания содержат все стандартные требования по монтажу, заземлению, маркировке", "status": "passed"},
+        {"id": "GD-03", "text": "Наличие ПЗК (Перечня закладных конструкций)", "status": "passed"}
+      ]
+    },
+    {
+      "section": "Схемы соединений внешних проводок",
+      "checks": [
+        {"id": "WD-01", "text": "Жилы искробезопасных цепей маркированы синим цветом", "status": "passed"},
+        {"id": "WD-02", "text": "Металлорукава закреплены резьбовым элементом РКн", "status": "passed"},
+        {"id": "WD-03", "text": "При монтаже кабеля предусмотрено резервное кольцо 1.5 м", "status": "pending"}
+      ]
+    }
+  ],
+
+  "reference_index": {
+    "description": "Индекс всех примеров для быстрого поиска",
+    "by_type": {
+      "kip_position": ["ex_pt3044", "ex_tt1098", "ex_uv6046", "ex_fe3044", "ex_pdt3044"],
+      "junction_box": ["ex_jbd6046", "ex_jbai3044"],
+      "cable": ["ex_cable_pt3044", "ex_cable_uv6046", "ex_cable_pdt3044", "ex_main_cable_1"],
+      "conduit": ["ex_conduit_mg16", "ex_conduit_mg35"],
+      "cable_tray": ["ex_tray_lk1", "ex_tray_lk2", "ex_tray_lk3"],
+      "cable_tray_fitting": ["ex_fitting_3", "ex_fitting_4", "ex_fitting_5", "ex_fitting_6", "ex_fitting_6_1", "ex_fitting_6_2"],
+      "cable_rack": ["ex_rack_8", "ex_rack_9", "ex_rack_9_1", "ex_rack_19", "ex_rack_20", "ex_rack_21"],
+      "fastener": ["ex_fast_11", "ex_fast_12", "ex_fast_13", "ex_fast_14", "ex_fast_15", "ex_fast_18"],
+      "impulse_line": ["ex_impulse_tube", "ex_impulse_fitting", "ex_impulse_block"],
+      "kip_cabinet": ["ex_cabinet_001"],
+      "air_header": ["ex_air_header"],
+      "gas_alarm_post": ["ex_gap_1001"],
+      "pzk": ["ex_pzk_001"],
+      "zakladnaya": ["ex_zk_3044", "ex_zk_1098", "ex_zk_6046"],
+      "inquiry_sheet": ["ex_ol3_tt", "ex_ol4_pt", "ex_ol_uv"],
+      "installation_view": ["ex_view_a", "ex_view_g"],
+      "specification": ["ex_spec_corner_a", "ex_spec_summary"],
+      "document": ["ex_doc_atx032"]
+    }
+  }
+}

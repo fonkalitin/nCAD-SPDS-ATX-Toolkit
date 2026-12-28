@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "value": {
+  "step": "McConnection.McConnectorObj2",
+  "mcsuid": 4974481704552484601,
+  "log": [
+   "ctor()",
+   "TemplateUId=ok",
+   "InsertPoint=ok",
+   "AddToCurrentDocument=True"
+  ],
+  "id": 1419,
+  "inspect": {
+   "id": 1419,
+   "className": "McConnection.McConnectorObj2",
+   "net": {
+    "CustomName": "Коннектор",
+    "CustomId": 1,
+    "TemplateName": "",
+    "TemplateUId": 4974481704552484601,
+    "TraceTemplateName": "",
+    "TraceTemplateUId": 0,
+    "ObjNetId": 0,
+    "NetNetId": 0,
+    "ObjNetState": 104,
+    "InsertPoint": [
+     160,
+     30,
+     0
+    ]
+   },
+   "interact": [],
+   "references": []
+  }
+ }
+}

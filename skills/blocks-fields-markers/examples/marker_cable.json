@@ -1,0 +1,24 @@
+{
+  "tool": "spds__markers.create",
+  "arguments": {
+    "documentPath": "C:/path/to/SVP_r3.dwg",
+    "confirm": true,
+    "template": "Кабельный маркер",
+    "x": 250,
+    "y": 40,
+    "params": {
+      "cableFullName": "C-FT101",
+      "PosKIP": "FT101",
+      "CabName": "КУИНнг(А)-LS 2x2x1,0",
+      "cabL": "15",
+      "wire1": "FT101+",
+      "wire2": "FT101-"
+    },
+    "links": [
+      {"tag": "PosKIP", "target": 1428, "sourceProp": "KIPpos", "propertyType": "Object", "feedType": 1},
+      {"tag": "cableFullName", "target": 1428, "sourceProp": "cableFullName", "propertyType": "Object", "feedType": 2},
+      {"tag": "wire1", "target": 1428, "sourceProp": "wire1", "propertyType": "Object", "feedType": 2},
+      {"tag": "wire2", "target": 1428, "sourceProp": "wire2", "propertyType": "Object", "feedType": 2}
+    ]
+  }
+}

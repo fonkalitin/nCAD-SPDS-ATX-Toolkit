@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "value": {
+  "step": "group",
+  "mcsuid": 6129448862968939297,
+  "loaded": true,
+  "origin": true,
+  "id": 1406,
+  "members": [],
+  "created": [
+   {
+    "id": 1406,
+    "className": "Multicad.Symbols.McGroup",
+    "name": "Маркер группы"
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "tool": "spds__markers.create",
+  "arguments": {
+    "documentPath": "C:/path/to/SVP_r3.dwg",
+    "confirm": true,
+    "template": "Длина кабеля",
+    "x": 290,
+    "y": 40,
+    "params": {
+      "cabL": "15",
+      "CableType": "КУИНнг(А)-LS 2x2x1,0"
+    }
+  },
+  "comment": "Имена свойств matType*/unit* у шаблона «Длина кабеля» (5867240038996249724) прочитать через spds__markers.inspect / spds__drawing.object.params перед заполнением; здесь показаны ключевые cabL/CableType."
+}

@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "value": {
+  "type": "Multicad.DatabaseServices.McGeomParam",
+  "base": "System.Object",
+  "signatures": [
+   ".ctor()",
+   "IsNull : System.Boolean",
+   "Data : System.Int64",
+   "Param : System.Double",
+   "GSMarker : System.Int32",
+   "ID : Multicad.McObjectId",
+   "hresult OnMcSerialization(Multicad.McSerializationInfo info)",
+   "Void Purge()",
+   "Boolean Equals(System.Object obj)",
+   "Object Clone()",
+   "hresult OnMcDeserialization(Multicad.McSerializationInfo info)",
+   "hresult write(Multicad.McStream stream)",
+   "hresult read(Multicad.McStream stream)",
+   "Boolean SupportMcStreamSerialization()",
+   "Boolean Init(Multicad.McObjectComplexId cid, Multicad.Geometry.Point3d pt, Multicad.McObjectId idViewport, Multicad.DatabaseServices.GeomParamCoordSys CoordSpace)",
+   "Boolean Init(Multicad.McObjectComplexId cid, Multicad.Geometry.Point3d pt)",
+   "Boolean Init(Multicad.McObjectId id, Multicad.Geometry.Point3d pt, Multicad.McObjectId idViewport, Multicad.DatabaseServices.GeomParamCoordSys CoordSpace)",
+   "Boolean Init(Multicad.McObjectId id, Multicad.Geometry.Point3d pt)",
+   "Boolean SetPoint(Multicad.Geometry.Point3d pt, Multicad.DatabaseServices.GeomParamCoordSys CoordSpace)",
+   "Boolean SetPoint(Multicad.Geometry.Point3d pt)",
+   "Boolean CalculatePoint(Multicad.Geometry.Point3d& pnt)",
+   "EntityGeometry GetGeometry()"
+  ]
+ }
+}

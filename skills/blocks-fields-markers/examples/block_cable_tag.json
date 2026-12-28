@@ -1,0 +1,62 @@
+{
+  "tool": "spds__blocks.create",
+  "arguments": {
+    "documentPath": "C:/path/to/SVP_r3.dwg",
+    "confirm": true,
+    "name": "SVP_CAB_TAG",
+    "baseX": 0,
+    "baseY": 0,
+    "primitives": [
+      {
+        "type": "polyline",
+        "layer": "SVP_CAB_TAG",
+        "closed": true,
+        "points": [[0, 0, 0.5], [12, 0, 0.5], [12, 6, 0.5], [0, 6, 0.5]]
+      },
+      {"type": "line", "layer": "SVP_CAB_SHELF", "x1": 8, "y1": 3, "x2": 30, "y2": 3},
+      {"type": "line", "layer": "SVP_CAB_SHELF", "x1": 8, "y1": 3, "x2": 8, "y2": -6}
+    ],
+    "attributes": [
+      {
+        "tag": "POSITION", "default": "FT101", "prompt": "Позиция кабеля",
+        "x": 2, "y": 2, "height": 2.5, "layer": "SVP_CAB_TAG",
+        "invisible": true, "preset": true
+      },
+      {
+        "tag": "CAB_TAG", "default": "C-FT101", "prompt": "Маркировка кабеля",
+        "x": 14, "y": 4, "height": 2.5, "layer": "SVP_CAB_SHELF",
+        "field": "C-{POSITION}"
+      },
+      {
+        "tag": "MATERIAL", "default": "КУИНнг(А)-LS 2x2x1,0",
+        "x": 14, "y": 0.5, "height": 2.5, "layer": "SVP_CAB_SHELF",
+        "invisible": true, "preset": true
+      },
+      {
+        "tag": "LENGTH_M", "default": "15",
+        "x": 14, "y": -1, "height": 2.5, "layer": "SVP_CAB_SHELF",
+        "invisible": true, "preset": true
+      },
+      {
+        "tag": "HOSE_TYPE", "default": "Труба ПВХ 20",
+        "x": 14, "y": -2.5, "height": 2.5, "layer": "SVP_CAB_SHELF",
+        "invisible": true, "preset": true
+      },
+      {
+        "tag": "FIT_TYPE", "default": "РКн20",
+        "x": 14, "y": -4, "height": 2.5, "layer": "SVP_CAB_SHELF",
+        "invisible": true, "preset": true
+      },
+      {
+        "tag": "NOTE_TYPE", "default": "Труба ПВХ 20",
+        "x": 14, "y": -2.5, "height": 2.5, "layer": "SVP_CAB_SHELF",
+        "field": "{HOSE_TYPE}"
+      },
+      {
+        "tag": "NOTE_LEN", "default": "15 м",
+        "x": 14, "y": -4, "height": 2.5, "layer": "SVP_CAB_SHELF",
+        "field": "{LENGTH_M} м"
+      }
+    ]
+  }
+}

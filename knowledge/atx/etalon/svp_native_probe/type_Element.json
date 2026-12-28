@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "value": {
+  "type": "Multicad.DataServices.Element",
+  "base": "System.Object",
+  "signatures": [
+   "UserID : System.Int32",
+   "ModifiedTime : System.DateTime",
+   "ElementFromShortcut : Multicad.DataServices.Element",
+   "IsShortcut : System.Boolean",
+   "IsObjectContainer : System.Boolean",
+   "ID : System.Int64",
+   "FolderID : System.Int32",
+   "PartString : System.String",
+   "Comment : System.String",
+   "Name : System.String",
+   "DataType : System.Int32",
+   "CustomType : Multicad.DataServices.ElementCustomType",
+   "Bitmap GetThumbnailImage(System.Int32 Width, System.Int32 Height)",
+   "McCxImage GetPreview()",
+   "Void SetPreview(Multicad.Graphics.McCxImage image)",
+   "Boolean IsValid()",
+   "Boolean Delete()",
+   "Boolean Update()",
+   "String ToString()",
+   "Document GetDocumentByLocalName(System.String name)",
+   "Document GetDocumentBySysName(System.String name)",
+   "ICollection`1 GetDocuments(Multicad.DataServices.Document+DocType documentType, System.Int32 modelID)",
+   "ICollection`1 GetDocuments()",
+   "Document CreateDocument(System.String documentName, Multicad.DataServices.Document+DocType documentType)",
+   "Boolean CheckIn()",
+   "Boolean CheckOut()",
+   "DBTable GetDataTable(System.Int32 idTable)",
+   "ICollection`1 GetDataTables()",
+   "Boolean IsEditable()",
+   "Boolean Export(System.String stMCDI)",
+   "Void Dispose()"
+  ]
+ }
+}

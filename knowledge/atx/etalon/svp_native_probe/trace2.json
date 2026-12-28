@@ -1,0 +1,56 @@
+{
+ "ok": true,
+ "value": {
+  "step": "McConnection.McTraceObj2",
+  "mcsuid": 5338861761166525758,
+  "log": [
+   "ctor()",
+   "GetElement=Кабель КИПиА",
+   "LoadFromXmlTemplate(Element)=True",
+   "Trace=ok",
+   "ParamStart=без привязки",
+   "ParamEnd=Init=True",
+   "AddToCurrentDocument=True",
+   "FinalizePlaceObject=s_Ok"
+  ],
+  "id": 1442,
+  "inspect": {
+   "id": 1442,
+   "className": "McConnection.McTraceObj2",
+   "net": {
+    "CustomName": "Кабель КИПиА",
+    "CustomId": 1,
+    "TemplateName": "Кабель КИПиА",
+    "TemplateUId": 5338861761166525758,
+    "ObjNetId": 0,
+    "NetNetId": 0,
+    "ObjNetState": 104,
+    "ParamStart": {
+     "isNull": true,
+     "param": 0,
+     "data": 0,
+     "gsMarker": -1,
+     "target": null
+    },
+    "ParamEnd": {
+     "isNull": true,
+     "param": 0,
+     "data": 0,
+     "gsMarker": -1,
+     "target": null
+    },
+    "AttachDistanceStart": -1,
+    "AttachDistanceEnd": -1,
+    "AttachAngleStart": -1,
+    "AttachAngleEnd": -1,
+    "Trace": {
+     "type": "Multicad.Geometry.Polyline3d",
+     "text": "Multicad.Geometry.Polyline3d",
+     "count": 90
+    }
+   },
+   "interact": [],
+   "references": []
+  }
+ }
+}

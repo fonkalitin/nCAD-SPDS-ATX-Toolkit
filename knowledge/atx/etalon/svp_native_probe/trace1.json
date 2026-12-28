@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "value": {
+  "step": "McConnection.McTraceObj2",
+  "mcsuid": 5338861761166525758,
+  "log": [
+   "ctor()",
+   "TemplateUId=ok",
+   "Trace=ok",
+   "AddToCurrentDocument=True"
+  ],
+  "id": 1418,
+  "inspect": {
+   "id": 1418,
+   "className": "McConnection.McTraceObj2",
+   "net": {
+    "CustomName": "Трасса",
+    "CustomId": 1,
+    "TemplateName": "",
+    "TemplateUId": 5338861761166525758,
+    "ObjNetId": 0,
+    "NetNetId": 0,
+    "ObjNetState": 104,
+    "ParamStart": {
+     "type": "Multicad.DatabaseServices.McGeomParam",
+     "text": "Multicad.DatabaseServices.McGeomParam",
+     "count": null
+    },
+    "ParamEnd": {
+     "type": "Multicad.DatabaseServices.McGeomParam",
+     "text": "Multicad.DatabaseServices.McGeomParam",
+     "count": null
+    },
+    "AttachDistanceStart": -1,
+    "AttachDistanceEnd": -1,
+    "AttachAngleStart": -1,
+    "AttachAngleEnd": -1,
+    "Trace": {
+     "type": "Multicad.Geometry.Polyline3d",
+     "text": "Multicad.Geometry.Polyline3d",
+     "count": 87
+    }
+   },
+   "interact": [],
+   "references": []
+  }
+ }
+}

@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "reference_id": "external-wiring-v1",
+  "status": "anonymized_teaching_reference",
+  "geometry_file": "geometry.json",
+  "units": "mm",
+  "coordinate_system": "sheet_xy",
+  "format": {
+    "size": "A2",
+    "width": 594,
+    "height": 420,
+    "geometry_policy": "preserve_approved_template"
+  },
+  "regions": [
+    {
+      "id": "sheet_format",
+      "meaning": "Рамка, поле согласований и штамп"
+    },
+    {
+      "id": "instrument_header",
+      "meaning": "Параметр, место, подсистема и позиция"
+    },
+    {
+      "id": "field_instruments",
+      "meaning": "Приборы, выводы и марки кабелей"
+    },
+    {
+      "id": "cable_routing",
+      "meaning": "Ортогональные участки и засечки материалов"
+    },
+    {
+      "id": "junction_box",
+      "meaning": "Вводы, клеммы, экраны и корпус"
+    },
+    {
+      "id": "cabinet_reference",
+      "meaning": "Переход к шкафу"
+    },
+    {
+      "id": "element_list",
+      "meaning": "Перечень элементов с группами"
+    },
+    {
+      "id": "installation_notes",
+      "meaning": "Указания по монтажу"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "PT01",
+      "role": "field_instrument",
+      "signal": "4-20 mA",
+      "conductors": [
+        "+",
+        "-"
+      ]
+    },
+    {
+      "id": "PT02",
+      "role": "field_instrument",
+      "signal": "4-20 mA",
+      "conductors": [
+        "+",
+        "-"
+      ]
+    },
+    {
+      "id": "PT03",
+      "role": "field_instrument",
+      "signal": "4-20 mA",
+      "conductors": [
+        "+",
+        "-"
+      ]
+    },
+    {
+      "id": "PT04",
+      "role": "field_instrument",
+      "signal": "4-20 mA",
+      "conductors": [
+        "+",
+        "-"
+      ]
+    },
+    {
+      "id": "PT05",
+      "role": "field_instrument",
+      "signal": "4-20 mA",
+      "conductors": [
+        "+",
+        "-"
+      ]
+    },
+    {
+      "id": "JB1",
+      "role": "junction_box",
+      "terminal_strip": "X1"
+    },
+    {
+      "id": "CAB1",
+      "role": "cabinet",
+      "terminal_strip": "X2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "C-PT01",
+      "from": "PT01",
+      "to": "JB1",
+      "medium": "electrical",
+      "mapping": [
+        {
+          "from": "PT01:+",
+          "to": "X1:1"
+        },
+        {
+          "from": "PT01:-",
+          "to": "X1:2"
+        }
+      ],
+      "length_m": null,
+      "evidence_status": "illustrative"
+    },
+    {
+      "id": "C-PT02",
+      "from": "PT02",
+      "to": "JB1",
+      "medium": "electrical",
+      "mapping": [
+        {
+          "from": "PT02:+",
+          "to": "X1:3"
+        },
+        {
+          "from": "PT02:-",
+          "to": "X1:4"
+        }
+      ],
+      "length_m": null,
+      "evidence_status": "illustrative"
+    },
+    {
+      "id": "C-PT03",
+      "from": "PT03",
+      "to": "JB1",
+      "medium": "electrical",
+      "mapping": [
+        {
+          "from": "PT03:+",
+          "to": "X1:5"
+        },
+        {
+          "from": "PT03:-",
+          "to": "X1:6"
+        }
+      ],
+      "length_m": null,
+      "evidence_status": "illustrative"
+    },
+    {
+      "id": "C-PT04",
+      "from": "PT04",
+      "to": "JB1",
+      "medium": "electrical",
+      "mapping": [
+        {
+          "from": "PT04:+",
+          "to": "X1:7"
+        },
+        {
+          "from": "PT04:-",
+          "to": "X1:8"
+        }
+      ],
+      "length_m": null,
+      "evidence_status": "illustrative"
+    },
+    {
+      "id": "C-PT05",
+      "from": "PT05",
+      "to": "JB1",
+      "medium": "electrical",
+      "mapping": [
+        {
+          "from": "PT05:+",
+          "to": "X1:9"
+        },
+        {
+          "from": "PT05:-",
+          "to": "X1:10"
+        }
+      ],
+      "length_m": null,
+      "evidence_status": "illustrative"
+    },
+    {
+      "id": "C-JB1",
+      "from": "JB1",
+      "to": "CAB1",
+      "medium": "electrical",
+      "mapping": [
+        {
+          "from": "X1:1",
+          "to": "X2:1"
+        },
+        {
+          "from": "X1:2",
+          "to": "X2:2"
+        },
+        {
+          "from": "X1:3",
+          "to": "X2:3"
+        },
+        {
+          "from": "X1:4",
+          "to": "X2:4"
+        },
+        {
+          "from": "X1:5",
+          "to": "X2:5"
+        },
+        {
+          "from": "X1:6",
+          "to": "X2:6"
+        },
+        {
+          "from": "X1:7",
+          "to": "X2:7"
+        },
+        {
+          "from": "X1:8",
+          "to": "X2:8"
+        },
+        {
+          "from": "X1:9",
+          "to": "X2:9"
+        },
+        {
+          "from": "X1:10",
+          "to": "X2:10"
+        }
+      ],
+      "length_m": null,
+      "evidence_status": "illustrative"
+    }
+  ],
+  "shield_pe_fe": {
+    "status": "unknown",
+    "details": null
+  },
+  "materials": {
+    "status": "unknown",
+    "items": []
+  },
+  "evidence": {
+    "geometry": "user_corrected_example_anonymized",
+    "connections": "illustrative_mapping_not_verified_against_print",
+    "region_assignment": "approximate_spatial_annotation",
+    "source_documents": "excluded",
+    "rules": [
+      "docs/39_ATX_EXTERNAL_WIRING_CANON.md",
+      "docs/40_MCP_ATX_PRINTED_SEMANTICS.md"
+    ]
+  },
+  "limits": [
+    "Geometry is a teaching snapshot, not an editable DWG.",
+    "Text is anonymized and may have different extents.",
+    "No project lengths, product marks or verified electrical connections are supplied.",
+    "Geometric intersection does not establish a connection."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "ok": true,
+ "value": {
+  "step": "connect",
+  "log": [
+   "IsEnableConnectionTo=True",
+   "TryModify=True",
+   "UpdateAttachTracePosition=False",
+   "UpdateInteractObjects=0",
+   "UpdateNetIDs=True",
+   "UpdateInteractObjects=0",
+   "UpdateNetIDs=True"
+  ],
+  "trace": {
+   "id": 1418,
+   "className": "McConnection.McTraceObj2",
+   "net": {
+    "CustomName": "Трасса",
+    "CustomId": 1,
+    "TemplateName": "",
+    "TemplateUId": 5338861761166525758,
+    "ObjNetId": 1,
+    "NetNetId": 1,
+    "ObjNetState": 104,
+    "ParamStart": {
+     "type": "Multicad.DatabaseServices.McGeomParam",
+     "text": "Multicad.DatabaseServices.McGeomParam",
+     "count": null
+    },
+    "ParamEnd": {
+     "type": "Multicad.DatabaseServices.McGeomParam",
+     "text": "Multicad.DatabaseServices.McGeomParam",
+     "count": null
+    },
+    "AttachDistanceStart": -1,
+    "AttachDistanceEnd": -1,
+    "AttachAngleStart": -1,
+    "AttachAngleEnd": -1,
+    "Trace": {
+     "type": "Multicad.Geometry.Polyline3d",
+     "text": "Multicad.Geometry.Polyline3d",
+     "count": 87
+    }
+   },
+   "interact": [],
+   "references": []
+  },
+  "connector": {
+   "id": 1419,
+   "className": "McConnection.McConnectorObj2",
+   "net": {
+    "CustomName": "Коннектор",
+    "CustomId": 1,
+    "TemplateName": "",
+    "TemplateUId": 4974481704552484601,
+    "TraceTemplateName": "",
+    "TraceTemplateUId": 0,
+    "ObjNetId": 1,
+    "NetNetId": 1,
+    "ObjNetState": 104,
+    "InsertPoint": [
+     160,
+     30,
+     0
+    ]
+   },
+   "interact": [],
+   "references": []
+  }
+ }
+}

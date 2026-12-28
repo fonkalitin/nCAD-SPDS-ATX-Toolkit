@@ -1,0 +1,3492 @@
+{
+  "schema_version": "2.0",
+  "title": "Расширенный формализованный чеклист экспертизы РД АТХ",
+  "created_at": "2026-12-27",
+  "scope": "Полевой уровень АТХ до кроссового клеммника; соседние марки используются как источники сверки",
+  "sources": [
+    "Чеклист проверки РД.xlsx",
+    "Шаблон проверки (пример чеклиста с правилами проверки).json",
+    "Объектная модель марки АТХ.json",
+    "Иерархия проекта.json",
+    "Схемы/Структура системы.mermaid",
+    "Схемы/Укрупненная структура объектной модели АТХ.mermaid"
+  ],
+  "result_contract": {
+    "statuses": [
+      "pass",
+      "fail",
+      "not_evaluated",
+      "not_applicable",
+      "needs_expert_review"
+    ],
+    "missing_input": "not_evaluated",
+    "require_evidence_for_fail": true,
+    "require_explanation_for_not_applicable": true,
+    "no_inferred_regulatory_thresholds": true
+  },
+  "rule_contract": {
+    "legacy_adapter_or_expert": "Старое правило сохранено дословно; исполнять только после адаптации или экспертной проверки",
+    "automatic": "Вычисление при наличии всех входов",
+    "expert_assisted": "Автосопоставление плюс подтверждение специалиста"
+  },
+  "execution_notes": [
+    "Это спецификация правил, а не утверждение, что операторы уже реализованы в валидаторе.",
+    "Сравнение длин различает фактическую трассу, запас на разделку и закупочную длину; без принятого правила запаса выдаётся needs_expert_review.",
+    "Критерии Ex, сечений, расстояний и резервов берутся только из утверждённого профиля проекта и действующих исходных документов.",
+    "Любое замечание хранит обе сравниваемые величины, единицы, идентификаторы сущностей и ссылки на листы."
+  ],
+  "sections": [
+    {
+      "section_id": "general_data",
+      "title": "Общие данные",
+      "checks": [
+        {
+          "check_id": "G1",
+          "title": "Названия и количество листов в ведомости соответствует фактическому комплекту?",
+          "severity": "high",
+          "entities": [
+            "Document",
+            "Specification"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "consistency",
+              "rule": "list(Document.sheet_number) == list(Specification.items[where type='sheet_list'].sheet_numbers)",
+              "error_message": "Количество листов в ведомости ({listed}) не соответствует фактическому ({actual})"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 2,
+            "template_id": "G1"
+          }
+        },
+        {
+          "check_id": "G2",
+          "title": "Общие указания содержат все стандартные требования?",
+          "severity": "medium",
+          "entities": [
+            "Document"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "text_presence",
+              "required_phrases": [
+                "монтаж",
+                "заземление",
+                "маркировка",
+                "кабель",
+                "испытание"
+              ],
+              "min_matches": 3,
+              "error_message": "Общие указания не содержат обязательных разделов"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 3,
+            "template_id": "G2"
+          }
+        },
+        {
+          "check_id": "G3",
+          "title": "Общие указания содержат корректные ссылки?",
+          "severity": "medium",
+          "entities": [
+            "Document"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "reference_validation",
+              "rule": "all(document_references.target_document.exists)",
+              "error_message": "Обнаружена битая ссылка: {broken_ref}"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 4,
+            "template_id": "G3"
+          }
+        },
+        {
+          "check_id": "G4",
+          "title": "Общие указания содержат уникальные для данного проекта пояснения и ссылки?",
+          "severity": "low",
+          "entities": [
+            "Document"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "text_uniqueness",
+              "rule": "contains_project_specific_terms",
+              "error_message": "Отсутствуют уникальные для проекта указания"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 5,
+            "template_id": "G4"
+          }
+        },
+        {
+          "check_id": "G5",
+          "title": "Штамп основной надписи содержит количество листов = ведомости?",
+          "severity": "high",
+          "entities": [
+            "Document"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "stamp_consistency",
+              "rule": "stamp.total_sheets == specification.sheet_count",
+              "error_message": "Штамп: {stamp_sheets} листов, ведомость: {spec_sheets} листов"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 6,
+            "template_id": "G5"
+          }
+        },
+        {
+          "check_id": "G6",
+          "title": "Название и шифр проекта соответствуют ТХ.ТЗ?",
+          "severity": "critical",
+          "entities": [
+            "Project"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "user_confirmation",
+              "requires_manual": true,
+              "error_message": "Проверьте соответствие шифра проекта заданию"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 7,
+            "template_id": "G6"
+          }
+        },
+        {
+          "check_id": "G7",
+          "title": "Марка проекта должна иметь цифровой индекс (1, 2...)?",
+          "severity": "medium",
+          "entities": [
+            "Project"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "pattern_match",
+              "pattern": ".*-\\d+$",
+              "error_message": "Марка проекта {project_mark} не содержит цифрового индекса"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 8,
+            "template_id": "G7"
+          }
+        },
+        {
+          "check_id": "G8",
+          "title": "Набор документов в ведомости прилагаемых = фактическому набору?",
+          "severity": "high",
+          "entities": [
+            "Document",
+            "Specification"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "consistency",
+              "rule": "set(attached_docs) == set(actual_docs)",
+              "error_message": "Ведомость прилагаемых документов не соответствует фактическому набору"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 9,
+            "template_id": "G8"
+          }
+        },
+        {
+          "check_id": "G9",
+          "title": "Штамп согласования содержит фамилию и подпись ведущего отдела?",
+          "severity": "medium",
+          "entities": [
+            "Document"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "stamp_field_presence",
+              "fields": [
+                "signature",
+                "name",
+                "department"
+              ],
+              "error_message": "Отсутствует подпись ведущего отдела"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 10,
+            "template_id": "G9"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "wiring_diagrams",
+      "title": "Схемы соединений внешних проводок",
+      "checks": [
+        {
+          "check_id": "W1",
+          "title": "Листы схем имеют уникальные информативные названия?",
+          "severity": "low",
+          "entities": [
+            "Document"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "uniqueness",
+              "field": "sheet_name",
+              "error_message": "Дублирующееся название листа: {sheet_name}"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 13,
+            "template_id": "W1"
+          }
+        },
+        {
+          "check_id": "W2",
+          "title": "Все кабели искробезопасных цепей синего цвета?",
+          "severity": "high",
+          "entities": [
+            "Cable"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "attribute_condition",
+              "condition": "explosion_protection == 'Exi' → cable_color == 'blue'",
+              "error_message": "Кабель {cable_mark} искробезопасной цепи должен быть синего цвета"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 14,
+            "template_id": "W2"
+          }
+        },
+        {
+          "check_id": "W3",
+          "title": "Все кабели неискробезопасных цепей черные?",
+          "severity": "high",
+          "entities": [
+            "Cable"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "attribute_condition",
+              "condition": "explosion_protection != 'Exi' → cable_color == 'black'",
+              "error_message": "Кабель {cable_mark} неискробезопасной цепи должен быть черного цвета"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 15,
+            "template_id": "W3"
+          }
+        },
+        {
+          "check_id": "W4",
+          "title": "Все кабели неискробезопасных цепей бронированные?",
+          "severity": "high",
+          "entities": [
+            "Cable"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "attribute_condition",
+              "condition": "explosion_protection != 'Exi' → is_armored == true",
+              "error_message": "Кабель {cable_mark} неискробезопасной цепи должен быть бронированным"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 16,
+            "template_id": "W4"
+          }
+        },
+        {
+          "check_id": "W5",
+          "title": "Все сечения жил проводов КИПиА достаточны с учетом длин их кабелей?",
+          "severity": "high",
+          "entities": [
+            "Cable"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "calculation",
+              "rule": "voltage_drop( core_section, length ) <= 5%",
+              "error_message": "Сечение {core_section} мм² при длине {length} м недостаточно"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 17,
+            "template_id": "W5"
+          }
+        },
+        {
+          "check_id": "W6",
+          "title": "Наконечники для проводов и держатели маркировок соответствуют сечению проводов?",
+          "severity": "medium",
+          "entities": [
+            "Cable",
+            "Fastener"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "cross_reference",
+              "rule": "cable.core_section == fastener.size_range",
+              "error_message": "Сечение {core_section} не соответствует наконечникам"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 18,
+            "template_id": "W6"
+          }
+        },
+        {
+          "check_id": "W7",
+          "title": "КИПиА систем РСУ и ПАЗ подключены отдельно?",
+          "severity": "critical",
+          "entities": [
+            "KipPosition",
+            "JunctionBox"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "separation",
+              "rule": "system_type != junction_box.system_type",
+              "error_message": "Приборы РСУ и ПАЗ подключены к одной коробке {jbd_tag}"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 19,
+            "template_id": "W7"
+          }
+        },
+        {
+          "check_id": "W8",
+          "title": "Схемы подключения расходомеров требуют отдельного электропитания?",
+          "severity": "medium",
+          "entities": [
+            "KipPosition"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "attribute_check",
+              "condition": "device_type == 'flow_meter' → requires_external_power == true",
+              "error_message": "Для расходомера {tag} не предусмотрено отдельное питание"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 20,
+            "template_id": "W8"
+          }
+        },
+        {
+          "check_id": "W9",
+          "title": "Схемы подключения расходомеров соответствуют требованиям ОЛ?",
+          "severity": "high",
+          "entities": [
+            "KipPosition",
+            "InquirySheet"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "cross_reference",
+              "rule": "kip.inquiry_sheet_ref.wiring_requirements == actual_wiring",
+              "error_message": "Схема подключения расходомера {tag} не соответствует ОЛ"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 21,
+            "template_id": "W9"
+          }
+        },
+        {
+          "check_id": "W10",
+          "title": "Схемы подключения датчиков загазованности соответствуют требованиям ОЛ?",
+          "severity": "high",
+          "entities": [
+            "KipPosition",
+            "InquirySheet"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "cross_reference",
+              "rule": "kip.inquiry_sheet_ref.wiring_requirements == actual_wiring",
+              "error_message": "Схема подключения датчика загазованности {tag} не соответствует ОЛ"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 22,
+            "template_id": "W10"
+          }
+        },
+        {
+          "check_id": "W11",
+          "title": "Схемы подключения сигнализаторов уровня соответствуют требованиям ОЛ?",
+          "severity": "high",
+          "entities": [
+            "KipPosition",
+            "InquirySheet"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "cross_reference",
+              "rule": "kip.inquiry_sheet_ref.wiring_requirements == actual_wiring",
+              "error_message": "Схема подключения сигнализатора {tag} не соответствует ОЛ"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 23,
+            "template_id": "W11"
+          }
+        },
+        {
+          "check_id": "W12",
+          "title": "Схемы подключения электрозадвижек соответствуют требованиям ОЛ и ЭМ?",
+          "severity": "high",
+          "entities": [
+            "KipPosition",
+            "InquirySheet"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "cross_reference",
+              "rule": "kip.inquiry_sheet_ref.wiring_requirements == actual_wiring",
+              "error_message": "Схема подключения электрозадвижки {tag} не соответствует ОЛ/ЭМ"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 24,
+            "template_id": "W12"
+          }
+        },
+        {
+          "check_id": "W13",
+          "title": "Наружные диаметры кабелей КИПиА соответствуют значениям указанным в ОЛ?",
+          "severity": "medium",
+          "entities": [
+            "Cable",
+            "InquirySheet"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "consistency",
+              "rule": "cable.outer_diameter <= inquiry_sheet.cable_entry_diameter",
+              "error_message": "Диаметр кабеля {cable_mark} превышает допустимый в ОЛ"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 25,
+            "template_id": "W13"
+          }
+        },
+        {
+          "check_id": "W14",
+          "title": "Соединительные коробки имеют правильное назначение РСУ/ПАЗ?",
+          "severity": "critical",
+          "entities": [
+            "JunctionBox"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "attribute_check",
+              "field": "system_type",
+              "allowed_values": [
+                "РСУ",
+                "ПАЗ",
+                "РСУ+ПАЗ"
+              ],
+              "error_message": "Коробка {tag} имеет неверное назначение: {system_type}"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 26,
+            "template_id": "W14"
+          }
+        },
+        {
+          "check_id": "W15",
+          "title": "Соединительные коробки имеют достаточно рабочих и резервных клемм и\nкабельных вводов в соответствии с ОЛ?",
+          "severity": "high",
+          "entities": [
+            "JunctionBox",
+            "InquirySheet"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "capacity_check",
+              "rule": "terminal_count >= required_terminals + spare_terminals",
+              "error_message": "Коробка {tag}: клемм {terminal_count}, требуется {required}+{spare}"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 27,
+            "template_id": "W15"
+          }
+        },
+        {
+          "check_id": "W16",
+          "title": "Соединительные коробки имеют уникальные информативные поз. обозначения?",
+          "severity": "medium",
+          "entities": [
+            "JunctionBox"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "uniqueness",
+              "field": "tag",
+              "pattern": "JBD\\d{4}",
+              "error_message": "Позиция {tag} не уникальна или неинформативна"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 28,
+            "template_id": "W16"
+          }
+        },
+        {
+          "check_id": "W17",
+          "title": "Соединительные коробки имеют достаточный диаметр \nкабельных вводов со стороны КИПиА в соответствии с их кабелями?",
+          "severity": "high",
+          "entities": [
+            "JunctionBox",
+            "Cable"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "consistency",
+              "rule": "for each cable: cable.conduit_diameter <= junction_box.cable_entry[side='field'].diameter",
+              "error_message": "Для кабеля {cable_mark} диаметр ввода в коробке {jbd} недостаточен"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 29,
+            "template_id": "W17"
+          }
+        },
+        {
+          "check_id": "W18",
+          "title": "Соединительные коробки имеют достаточный диаметр \nкабельных вводов для магистральных кабелей?",
+          "severity": "high",
+          "entities": [
+            "JunctionBox",
+            "Cable"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "consistency",
+              "rule": "for each main_cable: main_cable.conduit_diameter <= junction_box.cable_entry[side='main'].diameter",
+              "error_message": "Для магистрального кабеля {cable_mark} диаметр ввода в коробке {jbd} недостаточен"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 30,
+            "template_id": "W18"
+          }
+        },
+        {
+          "check_id": "W19",
+          "title": "Наименование аппаратной/операторной соответствует точке подключения кабелей?",
+          "severity": "medium",
+          "entities": [
+            "Document",
+            "CrossReference"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "consistency",
+              "rule": "cable.to_room == building_plan.room_name",
+              "error_message": "Точка подключения кабеля {cable_mark} не соответствует аппаратной"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 31,
+            "template_id": "W19"
+          }
+        },
+        {
+          "check_id": "W20",
+          "title": "Функциональное и защитное заземление обозначено со стороны аппаратной?",
+          "severity": "critical",
+          "entities": [
+            "Document",
+            "CrossReference"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "presence_check",
+              "required_symbols": [
+                "PE",
+                "FE",
+                "grounding"
+              ],
+              "error_message": "Отсутствует обозначение заземления со стороны аппаратной"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 32,
+            "template_id": "W20"
+          }
+        },
+        {
+          "check_id": "W21",
+          "title": "Примечение содержит все стандартные требования по монтажу, заземлеию и маркировке?",
+          "severity": "medium",
+          "entities": [
+            "Document"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "text_presence",
+              "required_phrases": [
+                "монтаж",
+                "заземление",
+                "маркировка",
+                "кабель"
+              ],
+              "min_matches": 3,
+              "error_message": "Примечание не содержит стандартных требований"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 33,
+            "template_id": "W21"
+          }
+        },
+        {
+          "check_id": "W22",
+          "title": "Примечение содержит достаточно необходимой дополнительной информации (ссылки/обозначения)?",
+          "severity": "low",
+          "entities": [
+            "Document"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "text_presence",
+              "has_references": true,
+              "error_message": "Примечание не содержит ссылок на другие документы"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 34,
+            "template_id": "W22"
+          }
+        },
+        {
+          "check_id": "W23",
+          "title": "Комплектно поставляемые кабели КИПиА обозначены на схеме?",
+          "severity": "medium",
+          "entities": [
+            "Cable"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "attribute_check",
+              "field": "supplied_with",
+              "not_empty": true,
+              "error_message": "Кабель {cable_mark} должен быть обозначен как комплектно поставляемый"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 35,
+            "template_id": "W23"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "cable_tray_plans",
+      "title": "План кабельных трасс",
+      "checks": [
+        {
+          "check_id": "T1",
+          "title": "На листах планов обозначена категория взрывоопасной зоны на видном месте?",
+          "severity": "critical",
+          "entities": [
+            "Document",
+            "InstallationView"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "presence_check",
+              "required_text": [
+                "Взрывоопасная зона",
+                "Ex zone",
+                "категория"
+              ],
+              "error_message": "Отсутствует обозначение категории взрывоопасной зоны"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 38,
+            "template_id": "T1"
+          }
+        },
+        {
+          "check_id": "T2",
+          "title": "Взрывоопасная зона соответствует указанной в ТХ.ТЗ?",
+          "severity": "critical",
+          "entities": [
+            "Document"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "user_confirmation",
+              "requires_manual": true,
+              "error_message": "Проверьте соответствие взрывоопасной зоны заданию"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 39,
+            "template_id": "T2"
+          }
+        },
+        {
+          "check_id": "T3",
+          "title": "На планах достаточно информации по отметкам прохождения кабельной трассы на разных участках?",
+          "severity": "high",
+          "entities": [
+            "InstallationView",
+            "CableTray"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "presence_check",
+              "required_fields": [
+                "elevation_start",
+                "elevation_end"
+              ],
+              "error_message": "Отсутствуют отметки прохождения трассы"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 40,
+            "template_id": "T3"
+          }
+        },
+        {
+          "check_id": "T4",
+          "title": "У кабельных трасс при переходе на другие листы/марки обозначенна ссылка?",
+          "severity": "high",
+          "entities": [
+            "CableTray",
+            "DocumentReference"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "reference_check",
+              "rule": "has_continuation_reference",
+              "error_message": "Трасса {tray_id} переходит на другой лист без ссылки"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 41,
+            "template_id": "T4"
+          }
+        },
+        {
+          "check_id": "T5",
+          "title": "Все кабели разложены в лотки в соответствии с номиналом электрических цепей? (Exi/24/230)",
+          "severity": "critical",
+          "entities": [
+            "Cable",
+            "CableTray"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "segregation",
+              "rule": "cables with different voltage_level are in separate trays or compartments",
+              "error_message": "Кабели разных номиналов ({cables}) проложены в одном лотке"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 42,
+            "template_id": "T5"
+          }
+        },
+        {
+          "check_id": "T6",
+          "title": "На планах присутствуют обозначения основных размеров и осей площадок/эстакад/зданий?",
+          "severity": "medium",
+          "entities": [
+            "InstallationView"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "presence_check",
+              "required_fields": [
+                "axis_reference",
+                "dimensions"
+              ],
+              "error_message": "Отсутствуют привязки к осям или размеры"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 43,
+            "template_id": "T6"
+          }
+        },
+        {
+          "check_id": "T7",
+          "title": "На планах установок / генпланах и других плотных чертежах \nчетко видна основная кабельная трасса и явно обозначена аппаратная?",
+          "severity": "high",
+          "entities": [
+            "InstallationView"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "presence_check",
+              "required_text": [
+                "аппаратная",
+                "control room"
+              ],
+              "error_message": "Аппаратная не обозначена или трасса не прослеживается"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 44,
+            "template_id": "T7"
+          }
+        },
+        {
+          "check_id": "T8",
+          "title": "На всём оборудовании обвязанном КИПиА явно обозначена его позиция?",
+          "severity": "high",
+          "entities": [
+            "KipPosition",
+            "InstallationView"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "consistency",
+              "rule": "every kip_position in view has tag visible",
+              "error_message": "Позиция {tag} не обозначена на виде"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 45,
+            "template_id": "T8"
+          }
+        },
+        {
+          "check_id": "T9",
+          "title": "На сечениях и видах явно указаны существующие материалы/оборудование/изделия?",
+          "severity": "medium",
+          "entities": [
+            "InstallationView",
+            "CrossReference"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "attribute_check",
+              "field": "existing",
+              "value": true,
+              "marked_by": "сущ.",
+              "error_message": "Существующие элементы не отмечены маркером 'сущ.'"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 46,
+            "template_id": "T9"
+          }
+        },
+        {
+          "check_id": "T10",
+          "title": "На планах присутствует демонтируемое/переносимое оборудование в соответствии с ВР?",
+          "severity": "medium",
+          "entities": [
+            "KipPosition",
+            "CrossReference"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "attribute_check",
+              "field": "to_be_demolished",
+              "value": true,
+              "error_message": "Отсутствует обозначение демонтируемого оборудования"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 47,
+            "template_id": "T10"
+          }
+        },
+        {
+          "check_id": "T11",
+          "title": "Всеусловные обозначения используемые на листах присутствуют в таблице УГО?",
+          "severity": "medium",
+          "entities": [
+            "Document"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "consistency",
+              "rule": "all_symbols_in_legend",
+              "error_message": "Символ {symbol} отсутствует в таблице УГО"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 48,
+            "template_id": "T11"
+          }
+        },
+        {
+          "check_id": "T12",
+          "title": "Вновь проектируемые кабельные трассы и одиночные кабели не мешают проходу персонала?",
+          "severity": "high",
+          "entities": [
+            "CableTray",
+            "InstallationView"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "geometry_check",
+              "rule": "elevation >= 2200 or pathway_width >= 800",
+              "error_message": "Трасса на отметке {elevation} мешает проходу персонала"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 49,
+            "template_id": "T12"
+          }
+        },
+        {
+          "check_id": "T13",
+          "title": "Вновь проектируемые кабельные трассы и одиночные кабели не пересекаются с трубопроводами?",
+          "severity": "high",
+          "entities": [
+            "CableTray",
+            "CrossReference"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "geometry_check",
+              "rule": "no_intersection_with('pipeline')",
+              "error_message": "Трасса {tray_id} пересекается с трубопроводом"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 50,
+            "template_id": "T13"
+          }
+        },
+        {
+          "check_id": "T14",
+          "title": "Все вновь проектируемые кабельные трассы имеют нормативный отступ от трубопроводов с ЛВЖ?",
+          "severity": "critical",
+          "entities": [
+            "CableTray",
+            "CrossReference"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "geometry_check",
+              "rule": "distance_to('flammable_pipeline') >= 1000",
+              "error_message": "Трасса {tray_id} находится на расстоянии {distance} мм от трубопровода с ЛВЖ (норма 1000 мм)"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 51,
+            "template_id": "T14"
+          }
+        },
+        {
+          "check_id": "T15",
+          "title": "Предусмотрены ли гильзовые трубные проходки через стены или новые устройства ввода кабелей в здание?",
+          "severity": "high",
+          "entities": [
+            "Cable",
+            "Conduit"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "attribute_check",
+              "field": "wall_penetration",
+              "value": true,
+              "error_message": "Для кабеля {cable_mark} не предусмотрена проходка через стену"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 52,
+            "template_id": "T15"
+          }
+        },
+        {
+          "check_id": "T16",
+          "title": "Для всего нового черного металла предусмотрена окраска?",
+          "severity": "medium",
+          "entities": [
+            "CableRack",
+            "CableTray"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "attribute_check",
+              "field": "coating",
+              "not_empty": true,
+              "error_message": "Для {entity_type} {tag} не предусмотрена окраска"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 53,
+            "template_id": "T16"
+          }
+        },
+        {
+          "check_id": "T17",
+          "title": "Общее количество кабельных лотков принято с запасом с учетом возможных изменений при монтаже?",
+          "severity": "medium",
+          "entities": [
+            "CableTray",
+            "Specification"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "calculation",
+              "rule": "total_tray_capacity >= total_cable_volume * 1.2",
+              "error_message": "Заполнение лотков {fill}% превышает допустимое 80%"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 54,
+            "template_id": "T17"
+          }
+        },
+        {
+          "check_id": "T18",
+          "title": "Кабеленесущие конструкции предусмотрены с учотом потребностей смежных марок (ЭМ/СС/ПС...)?",
+          "severity": "medium",
+          "entities": [
+            "CableRack"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "cross_reference",
+              "rule": "has_reference_to('ЭМ') or has_reference_to('СС')",
+              "error_message": "Конструкция {tag} не согласована со смежными марками"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 55,
+            "template_id": "T18"
+          }
+        },
+        {
+          "check_id": "T19",
+          "title": "План прокладки кабелей согласован с группой электриков?",
+          "severity": "medium",
+          "entities": [
+            "Document"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "stamp_check",
+              "field": "approved_by",
+              "value": "электрики",
+              "error_message": "Отсутствует согласование с группой электриков"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 56,
+            "template_id": "T19"
+          }
+        },
+        {
+          "check_id": "T20",
+          "title": "Предусмотренно новое заземление для подключения полевых КИПиА?",
+          "severity": "high",
+          "entities": [
+            "KipPosition",
+            "CrossReference"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "presence_check",
+              "required_relation": "has_grounding",
+              "error_message": "Для прибора {tag} не предусмотрено заземление"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 57,
+            "template_id": "T20"
+          }
+        },
+        {
+          "check_id": "T21",
+          "title": "Расположение обогреваемх шкафов согласованно с монтажным отделом?",
+          "severity": "medium",
+          "entities": [
+            "KipCabinet"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "stamp_check",
+              "field": "approved_by",
+              "value": "монтажный отдел",
+              "error_message": "Расположение шкафа {tag} не согласовано"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 58,
+            "template_id": "T21"
+          }
+        },
+        {
+          "check_id": "T22",
+          "title": "Крепление опор и стоек учитывает возможное наличие труб обогрева под бетонным покрытием?",
+          "severity": "medium",
+          "entities": [
+            "CableRack",
+            "InstallationView"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "geometry_check",
+              "rule": "no_conflict_with('heating_pipes')",
+              "error_message": "Стойка {tag} может пересекаться с трубами обогрева"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 59,
+            "template_id": "T22"
+          }
+        },
+        {
+          "check_id": "T23",
+          "title": "На плане содержится достаточно информации о кабельных потоках?",
+          "severity": "medium",
+          "entities": [
+            "InstallationView"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "attribute_check",
+              "field": "cable_flow_diagram",
+              "exists": true,
+              "error_message": "Отсутствует информация о кабельных потоках"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 60,
+            "template_id": "T23"
+          }
+        },
+        {
+          "check_id": "T24",
+          "title": "На плане нет колиззии ненормативного транзита кабелей через помещения или технологические узлы?",
+          "severity": "high",
+          "entities": [
+            "Cable",
+            "InstallationView"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "geometry_check",
+              "rule": "no_transit_through('restricted_areas')",
+              "error_message": "Кабель {cable_mark} проходит через запретную зону"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 61,
+            "template_id": "T24"
+          }
+        },
+        {
+          "check_id": "T25",
+          "title": "Соединительные коробки расположены по ходу магистральной трассы?",
+          "severity": "medium",
+          "entities": [
+            "JunctionBox",
+            "CableTray"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "geometry_check",
+              "rule": "is_on_main_path",
+              "error_message": "Коробка {tag} расположена в стороне от магистральной трассы"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 62,
+            "template_id": "T25"
+          }
+        },
+        {
+          "check_id": "T26",
+          "title": "Датчики давления и перепада давления расположены с учетом удобства монтажа импульсных линиий?",
+          "severity": "high",
+          "entities": [
+            "KipPosition",
+            "ImpulseLine"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "geometry_check",
+              "rule": "impulse_line_length <= 5000 and slope >= 5",
+              "error_message": "Импульсная линия для {tag} не соответствует требованиям монтажа"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 63,
+            "template_id": "T26"
+          }
+        },
+        {
+          "check_id": "T27",
+          "title": "Импульсные линии и линии воздуха КИПиА не мешают проходу персонала?",
+          "severity": "high",
+          "entities": [
+            "ImpulseLine",
+            "InstallationView"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "geometry_check",
+              "rule": "elevation >= 2200 or not in walkway",
+              "error_message": "Импульсная линия на отметке {elevation} мешает проходу"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 64,
+            "template_id": "T27"
+          }
+        },
+        {
+          "check_id": "T28",
+          "title": "На плане явно указана точка подключения к коллектору воздуха КИП и ссылка на СМО/монт. марку?",
+          "severity": "high",
+          "entities": [
+            "InstallationView",
+            "DocumentReference"
+          ],
+          "applicability": {
+            "when": "relevant_entities_and_evidence_available",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "legacy_adapter_or_expert",
+            "legacy_logic": {
+              "type": "presence_check",
+              "required_elements": [
+                "air_collector_point",
+                "reference_to_SMO"
+              ],
+              "error_message": "Отсутствует точка подключения к коллектору воздуха КИП или ссылка на СМО"
+            },
+            "implementation_status": "requires_adapter"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "original",
+            "workbook": "Чеклист проверки РД.xlsx",
+            "row": 65,
+            "template_id": "T28"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "model_integrity",
+      "title": "Семантическая модель и охват",
+      "checks": [
+        {
+          "check_id": "M01",
+          "title": "Каждая позиция КИП имеет устойчивый уникальный идентификатор в пределах проекта",
+          "severity": "high",
+          "entities": [
+            "kip_position"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "unique_within_scope",
+            "operands": [
+              "kip_position.tag",
+              "project.id"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "M02",
+          "title": "Одинаковая позиция не описывает разные типы приборов без явной ревизии или разделения",
+          "severity": "high",
+          "entities": [
+            "kip_position"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "functional_attributes_consistent",
+            "operands": [
+              "kip_position.tag",
+              "kip_position.device_type",
+              "kip_position.function"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "M03",
+          "title": "Каждая позиция на схеме имеет представление на плане либо документированное исключение",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "installation_view"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "coverage_with_exceptions",
+            "operands": [
+              "wiring.position_tags",
+              "plan.position_tags",
+              "approved_exceptions"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "M04",
+          "title": "Каждая позиция на плане имеет цепь или обоснование отсутствия электрического подключения",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "installation_view"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "coverage_with_exceptions",
+            "operands": [
+              "plan.position_tags",
+              "wiring.position_tags",
+              "approved_exceptions"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "M05",
+          "title": "Документные ссылки и ссылки сущностей разрешаются в конкретный лист, таблицу или опросный лист",
+          "severity": "high",
+          "entities": [
+            "document",
+            "inquiry_sheet"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "references_resolve",
+            "operands": [
+              "document.references",
+              "entity.references"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "M06",
+          "title": "При смене ревизии нет одновременно действующих несовместимых характеристик одной позиции",
+          "severity": "high",
+          "entities": [
+            "document",
+            "kip_position"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "revision_consistency",
+            "operands": [
+              "document.revision",
+              "kip_position.tag",
+              "kip_position.attributes"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "instrument_chains",
+      "title": "Измерительные и исполнительные цепочки",
+      "checks": [
+        {
+          "check_id": "I01",
+          "title": "Первичный элемент FE связан с соответствующим PDT и импульсной линией",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "impulse_line"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "required_relation",
+            "operands": [
+              "FE.tag",
+              "PDT.tag",
+              "primary_to_secondary",
+              "impulse_line"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "I02",
+          "title": "Первичный элемент TE связан с нужным TT; нет потерянных и перекрёстных пар",
+          "severity": "high",
+          "entities": [
+            "kip_position"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "pairing_consistency",
+            "operands": [
+              "TE.tag",
+              "TT.tag",
+              "primary_to_secondary"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "I03",
+          "title": "Измеряемый параметр, диапазон и единицы согласованы между схемой, ОЛ и позицией КИП",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "inquiry_sheet"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "attributes_equal_normalized",
+            "operands": [
+              "kip_position.parameter",
+              "kip_position.range",
+              "inquiry_sheet.parameter",
+              "inquiry_sheet.range"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "I04",
+          "title": "Тип сигнала соответствует физическому принципу устройства и фактическим клеммам",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "inquiry_sheet"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "expert_assisted",
+            "operator": "signal_compatibility",
+            "operands": [
+              "device_type",
+              "signal_type",
+              "terminal_function",
+              "inquiry_sheet.interface"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          },
+          "review_note": "Не считать шаблонное поле доказательством фактического сигнала без схемы подключения."
+        },
+        {
+          "check_id": "I05",
+          "title": "Датчики и исполнительные механизмы ПАЗ не смешаны с РСУ на уровне коробок и цепей",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "junction_box",
+            "cable"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "safety_domain_segregation",
+            "operands": [
+              "position.system",
+              "junction_box.system",
+              "cable.system"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "I06",
+          "title": "Клапаны и приводы имеют все требуемые цепи управления, состояния и питания по ОЛ",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "inquiry_sheet",
+            "cable"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "required_circuits_present",
+            "operands": [
+              "inquiry_sheet.circuits",
+              "wiring.circuits"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "cable_graph",
+      "title": "Кабели, жилы и клеммы",
+      "checks": [
+        {
+          "check_id": "C01",
+          "title": "У каждого кабеля определены начало, конец и оба подключения",
+          "severity": "high",
+          "entities": [
+            "cable",
+            "junction_box",
+            "kip_position"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "endpoints_complete",
+            "operands": [
+              "cable.from",
+              "cable.to",
+              "terminal_connections"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "C02",
+          "title": "Одно обозначение кабеля имеет согласованную длину на схеме, плане и в журнале",
+          "severity": "high",
+          "entities": [
+            "cable",
+            "document"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "quantity_equal_normalized",
+            "operands": [
+              "cable.tag",
+              "wiring.length_m",
+              "plan.length_m",
+              "schedule.length_m"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          },
+          "review_note": "Разные участки допускаются только с отдельными идентификаторами или явной сегментацией."
+        },
+        {
+          "check_id": "C03",
+          "title": "Маркировка каждой жилы непрерывна между прибором, кабелем и клеммной коробкой",
+          "severity": "high",
+          "entities": [
+            "cable",
+            "kip_position",
+            "junction_box"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "expert_assisted",
+            "operator": "wire_identity_continuity",
+            "operands": [
+              "device.wires",
+              "cable.wires",
+              "junction_box.terminals"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          },
+          "review_note": "Локальные номера клемм и глобальные имена жил нормализуются раздельно."
+        },
+        {
+          "check_id": "C04",
+          "title": "Жила не назначена двум несовместимым цепям и не оставлена неподключённой без статуса резерва",
+          "severity": "high",
+          "entities": [
+            "cable"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "wire_assignment_valid",
+            "operands": [
+              "cable.cores",
+              "terminal_connections",
+              "reserve_flags"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "C05",
+          "title": "Число рабочих и резервных жил не превышает ёмкость выбранного кабеля",
+          "severity": "high",
+          "entities": [
+            "cable"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "capacity_gte_demand",
+            "operands": [
+              "cable.core_count",
+              "assigned_cores",
+              "reserve_cores"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "C06",
+          "title": "Тип, сечение, экранирование и броня кабеля согласованы между схемой, ОЛ, планом и спецификацией",
+          "severity": "high",
+          "entities": [
+            "cable",
+            "inquiry_sheet",
+            "specification"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "attributes_equal_normalized",
+            "operands": [
+              "cable.tag",
+              "cable.type",
+              "cable.cross_section",
+              "cable.shield",
+              "cable.armour"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "C07",
+          "title": "Сигнальные, силовые и искробезопасные цепи разделены согласно проектному профилю",
+          "severity": "high",
+          "entities": [
+            "cable",
+            "cable_tray"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "expert_assisted",
+            "operator": "segregation_by_profile",
+            "operands": [
+              "cable.circuit_class",
+              "tray.segment",
+              "project.segregation_rules"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "C08",
+          "title": "Экран и защитный проводник подключены по принятой схеме заземления без случайных разрывов или двойного заземления",
+          "severity": "high",
+          "entities": [
+            "cable",
+            "junction_box"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "expert_assisted",
+            "operator": "shield_grounding_consistency",
+            "operands": [
+              "cable.shield_endpoints",
+              "grounding_scheme"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "C09",
+          "title": "Каждый кабель в схеме учтён в кабельном журнале ровно в нужном объёме",
+          "severity": "high",
+          "entities": [
+            "cable",
+            "document"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "set_and_count_reconcile",
+            "operands": [
+              "wiring.cables",
+              "cable_schedule.cables",
+              "approved_exceptions"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "routes_and_materials",
+      "title": "Трассы, монтаж и количества",
+      "checks": [
+        {
+          "check_id": "Q01",
+          "title": "Длина кабеля в ведомости согласована с трассой, спусками, вводами и принятым запасом",
+          "severity": "high",
+          "entities": [
+            "cable",
+            "installation_view"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "expert_assisted",
+            "operator": "length_balance",
+            "operands": [
+              "route_segments_m",
+              "drops_m",
+              "terminations_m",
+              "reserve_rule",
+              "schedule.length_m"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "Q02",
+          "title": "Количество лотка рассчитано по сегментам, типоразмерам и единицам, без двойного учёта общих участков",
+          "severity": "high",
+          "entities": [
+            "cable_tray",
+            "specification"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "segment_quantity_reconcile",
+            "operands": [
+              "tray_segments",
+              "shared_segment_ids",
+              "specification.rows"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "Q03",
+          "title": "Фасонные элементы лотка соответствуют геометрии поворотов, ответвлений и переходов",
+          "severity": "high",
+          "entities": [
+            "cable_tray",
+            "cable_tray_fitting"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "fittings_match_topology",
+            "operands": [
+              "tray_graph",
+              "fittings"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "Q04",
+          "title": "Опоры и крепёж рассчитаны по шагу монтажа, длине трассы и типу опоры",
+          "severity": "high",
+          "entities": [
+            "cable_rack",
+            "fastener",
+            "specification"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "support_quantity_reconcile",
+            "operands": [
+              "route_length_m",
+              "mount_step_m",
+              "supports",
+              "fasteners",
+              "specification.rows"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "Q05",
+          "title": "Материал с одной позицией спецификации имеет один код и одну единицу в пределах раздела",
+          "severity": "high",
+          "entities": [
+            "specification"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "position_code_unit_unique",
+            "operands": [
+              "specification.section",
+              "row.position",
+              "row.code",
+              "row.unit"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "Q06",
+          "title": "Одинаковые материалы агрегируются без потери, дублей и смешения единиц измерения",
+          "severity": "high",
+          "entities": [
+            "specification"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "grouped_sum_reconcile",
+            "operands": [
+              "source_object_quantities",
+              "row.code",
+              "row.unit",
+              "row.quantity"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "Q07",
+          "title": "Позиции выносок совпадают с позициями фактических строк спецификации",
+          "severity": "high",
+          "entities": [
+            "installation_view",
+            "specification"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "callout_position_reconcile",
+            "operands": [
+              "callout.position",
+              "material.position",
+              "specification.row.position"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "Q08",
+          "title": "Для каждой позиции спецификации есть источник в модели либо документированная ручная добавка",
+          "severity": "high",
+          "entities": [
+            "specification"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "provenance_complete",
+            "operands": [
+              "specification.rows",
+              "source_entities",
+              "approved_manual_rows"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "Q09",
+          "title": "Кабельные вводы, металлорукав и защита трассы обеспечены для всех применимых кабелей",
+          "severity": "high",
+          "entities": [
+            "cable",
+            "conduit",
+            "junction_box"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "accessory_coverage",
+            "operands": [
+              "cable.ends",
+              "conduit.sections",
+              "glands",
+              "installation_conditions"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "documents_and_procurement",
+      "title": "Комплект, ОЛ и поставка",
+      "checks": [
+        {
+          "check_id": "D01",
+          "title": "Каждая закупаемая позиция КИП есть в сводной спецификации и опросном листе, если он требуется",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "specification",
+            "inquiry_sheet"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "procurement_coverage",
+            "operands": [
+              "kip_positions",
+              "specification.rows",
+              "inquiry_sheets"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "D02",
+          "title": "Количество приборов и коробок в спецификации равно количеству уникальных устанавливаемых единиц",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "junction_box",
+            "specification"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "entity_count_reconcile",
+            "operands": [
+              "installed_entities",
+              "specification.rows",
+              "kit_composition"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "D03",
+          "title": "Комплектно поставляемые части не задублированы как самостоятельная закупка",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "specification",
+            "inquiry_sheet"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "kit_deduplication",
+            "operands": [
+              "kit_components",
+              "specification.rows"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "D04",
+          "title": "Характеристики оборудования в ОЛ, спецификации и на схеме согласованы",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "specification",
+            "inquiry_sheet"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "attributes_equal_normalized",
+            "operands": [
+              "model",
+              "range",
+              "process_connection",
+              "electrical_connection",
+              "ex_protection"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "D05",
+          "title": "Закладные конструкции из ПЗК покрывают требуемые точки установки и не дублируют поставку",
+          "severity": "high",
+          "entities": [
+            "kip_position",
+            "specification"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "automatic",
+            "operator": "embedded_parts_reconcile",
+            "operands": [
+              "PZK.rows",
+              "installation_points",
+              "supply_boundary"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        },
+        {
+          "check_id": "D06",
+          "title": "Граница поставки и ответственности между АТХ, АК, ЭМ и ТХ указана для пересекающихся позиций",
+          "severity": "medium",
+          "entities": [
+            "document",
+            "specification"
+          ],
+          "applicability": {
+            "when": "all_required_sources_present",
+            "otherwise": "not_evaluated"
+          },
+          "evaluation": {
+            "mode": "expert_assisted",
+            "operator": "discipline_boundary_explicit",
+            "operands": [
+              "cross_discipline_items",
+              "responsibility_matrix"
+            ],
+            "implementation_status": "specified_not_implemented"
+          },
+          "evidence": {
+            "required": [
+              "source_document",
+              "sheet_or_table",
+              "entity_id_or_position",
+              "observed_values"
+            ]
+          },
+          "source": {
+            "kind": "extension",
+            "basis": "Объектная модель марки АТХ и иерархия комплекта"
+          }
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "original": 60,
+    "extended": 36
+  }
+}

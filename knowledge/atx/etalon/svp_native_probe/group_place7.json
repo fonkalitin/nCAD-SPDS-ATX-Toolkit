@@ -1,0 +1,101 @@
+{
+ "ok": true,
+ "value": {
+  "step": "group",
+  "mcsuid": 6129448862968939297,
+  "loaded": true,
+  "origin": true,
+  "place": "s_Ok",
+  "id": 1427,
+  "members": [
+   {
+    "id": 1428,
+    "className": "Multicad.Symbols.McUMarker"
+   },
+   {
+    "id": 1429,
+    "className": "McConnection.McTraceObj2"
+   },
+   {
+    "id": 1430,
+    "className": "Multicad.Symbols.McUMarker"
+   },
+   {
+    "id": 1431,
+    "className": "Multicad.Symbols.Tables.McTable"
+   },
+   {
+    "id": 1432,
+    "className": "Multicad.Symbols.McUMarker"
+   },
+   {
+    "id": 1435,
+    "className": "Multicad.Symbols.McUMarker"
+   },
+   {
+    "id": 1436,
+    "className": "Multicad.Symbols.McUMarker"
+   },
+   {
+    "id": 1437,
+    "className": "Multicad.Symbols.McUMarker"
+   },
+   {
+    "id": 1438,
+    "className": "Multicad.Symbols.McUMarker"
+   }
+  ],
+  "created": [
+   {
+    "id": 1436,
+    "className": "Multicad.Symbols.McUMarker",
+    "name": "Обозначение технол. линии"
+   },
+   {
+    "id": 1435,
+    "className": "Multicad.Symbols.McUMarker",
+    "name": "Выноска КИПиА на плане"
+   },
+   {
+    "id": 1432,
+    "className": "Multicad.Symbols.McUMarker",
+    "name": "КИП-ОЛ-Дистанционный"
+   },
+   {
+    "id": 1429,
+    "className": "McConnection.McTraceObj2",
+    "name": "Кабель КИПиА"
+   },
+   {
+    "id": 1428,
+    "className": "Multicad.Symbols.McUMarker",
+    "name": "КИПиА на схеме внешних"
+   },
+   {
+    "id": 1438,
+    "className": "Multicad.Symbols.McUMarker",
+    "name": "Длины и типы кабеля и материалов"
+   },
+   {
+    "id": 1427,
+    "className": "Multicad.Symbols.McGroup",
+    "name": "КИП с кабелем v1"
+   },
+   {
+    "id": 1430,
+    "className": "Multicad.Symbols.McUMarker",
+    "name": "Кабельный маркер"
+   },
+   {
+    "id": 1437,
+    "className": "Multicad.Symbols.McUMarker",
+    "name": "Кабель и способ прокладки"
+   },
+   {
+    "id": 1431,
+    "className": "Multicad.Symbols.Tables.McTable",
+    "name": "Описание КИПиА на схеме внешних"
+   }
+  ]
+ }
+}

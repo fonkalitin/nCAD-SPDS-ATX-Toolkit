@@ -1,0 +1,13 @@
+{
+  "tool": "spds__markers.link",
+  "arguments": {
+    "documentPath": "C:/path/to/SVP_r3.dwg",
+    "confirm": true,
+    "id": 1430,
+    "tag": "wire1",
+    "target": 1428,
+    "sourceProp": "wire1",
+    "propertyType": "Object",
+    "feedType": 2
+  }
+}

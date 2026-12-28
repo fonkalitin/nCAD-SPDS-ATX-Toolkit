@@ -1,0 +1,45 @@
+{
+  "comment": "Заготовка блока SVP_CABLE_CALLOUT для r3: капсула + марка + полка + подписи (аналог KIP_CABLE_INSTR). Координаты геометрии взять из красной разметки SVP_2FT_LT_TT_r2.dwg; скрытые атрибуты — из 04-svp-application.md.",
+  "tool": "spds__blocks.create",
+  "arguments": {
+    "documentPath": "C:/path/to/SVP_2FT_LT_TT_r3_blocks.dwg",
+    "confirm": true,
+    "name": "SVP_CABLE_CALLOUT",
+    "baseX": 0,
+    "baseY": 0,
+    "primitives": [
+      {"type": "polyline", "layer": "SVP_CAB_TAG", "closed": true,
+       "points": [[0, 0, 0.5], [24, 0, 0.5], [24, 8, 0.5], [0, 8, 0.5]]},
+      {"type": "line", "layer": "SVP_CAB_SHELF", "x1": 24, "y1": 4, "x2": 80, "y2": 4},
+      {"type": "line", "layer": "SVP_CAB_SHELF", "x1": 24, "y1": 4, "x2": 24, "y2": -18}
+    ],
+    "attributes": [
+      {"tag": "POSITION", "default": "FT101", "x": 3, "y": 3, "height": 3,
+       "layer": "SVP_CAB_TAG", "invisible": true, "preset": true},
+      {"tag": "CAB_TAG", "default": "C-FT101", "x": 4, "y": 3, "height": 3,
+       "layer": "SVP_CAB_TAG", "field": "C-{POSITION}"},
+      {"tag": "MATERIAL", "default": "КУИНнг(А)-LS 2x2x1,0", "x": 26, "y": 1,
+       "height": 2.5, "layer": "SVP_CAB_SHELF", "invisible": true, "preset": true},
+      {"tag": "LENGTH_M", "default": "15", "x": 26, "y": -2,
+       "height": 2.5, "layer": "SVP_CAB_SHELF", "invisible": true, "preset": true},
+      {"tag": "HOSE_TYPE", "default": "Труба ПВХ 20", "x": 26, "y": -5,
+       "height": 2.5, "layer": "SVP_CAB_SHELF", "invisible": true, "preset": true},
+      {"tag": "HOSE_LEN", "default": "3", "x": 26, "y": -8,
+       "height": 2.5, "layer": "SVP_CAB_SHELF", "invisible": true, "preset": true},
+      {"tag": "FIT_TYPE", "default": "РКн20", "x": 26, "y": -11,
+       "height": 2.5, "layer": "SVP_CAB_SHELF", "invisible": true, "preset": true},
+      {"tag": "FIT_QTY", "default": "2", "x": 26, "y": -14,
+       "height": 2.5, "layer": "SVP_CAB_SHELF", "invisible": true, "preset": true},
+      {"tag": "RKN", "default": "РКн20", "x": 26, "y": -17,
+       "height": 2.5, "layer": "SVP_CAB_SHELF", "invisible": true, "preset": true},
+      {"tag": "NOTE_TYPE", "default": "КУИНнг(А)-LS 2x2x1,0", "x": 26, "y": 1,
+       "height": 2.5, "layer": "SVP_CAB_SHELF", "field": "{MATERIAL}"},
+      {"tag": "NOTE_LEN", "default": "15 м", "x": 26, "y": -2,
+       "height": 2.5, "layer": "SVP_CAB_SHELF", "field": "{LENGTH_M} м"},
+      {"tag": "NOTE_HOSE", "default": "Труба ПВХ 20 — 3 м", "x": 26, "y": -5,
+       "height": 2.5, "layer": "SVP_CAB_SHELF", "field": "{HOSE_TYPE} — {HOSE_LEN} м"},
+      {"tag": "NOTE_FIT", "default": "РКн20 — 2 шт", "x": 26, "y": -8,
+       "height": 2.5, "layer": "SVP_CAB_SHELF", "field": "{FIT_TYPE} — {FIT_QTY} шт"}
+    ]
+  }
+}

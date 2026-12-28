@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "value": {
+  "step": "param",
+  "mcsuid": 5246987148440947793,
+  "log": [
+   "signature: Boolean Initialize(System.Int64 elementID)",
+   "Initialize=True",
+   "Origin=ok",
+   "AddToCurrentDocument=True"
+  ],
+  "id": 1421,
+  "created": [
+   {
+    "id": 1421,
+    "className": "Multicad.Objects.McParametricObject",
+    "name": ""
+   }
+  ]
+ }
+}

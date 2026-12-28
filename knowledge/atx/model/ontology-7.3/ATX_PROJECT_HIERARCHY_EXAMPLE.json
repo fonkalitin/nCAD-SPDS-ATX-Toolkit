@@ -1,0 +1,463 @@
+{
+  "title": "Иерархическая модель комплекта АТХ",
+  "version": "1.0",
+  "description": "Полная структура комплекта рабочей документации АТХ с вложенностью документов, таблиц и представлений семантических сущностей",
+
+  "project": {
+    "name": "CODE-OBJECT-RD",
+    "description": "Реконструкция установки",
+    "base_designation": "CODE-OBJECT-RD",
+    "complexes": [
+      {
+        "mark": "АТХ",
+        "name": "Автоматизация технологического процесса. Техническая часть",
+        "description": "Полевой уровень, оборудование до кроссового клеммника"
+      },
+      {
+        "mark": "АК",
+        "name": "Автоматизация технологического процесса. Контроль",
+        "description": "Аппаратная, шкафы, ПЛК, АРМ"
+      }
+    ]
+  },
+
+  "atx_complex": {
+    "mark": "АТХ",
+    "designation": "CODE-OBJECT-RD-АТХ",
+    "publication_type": "series",
+    "documents": [
+      {
+        "document_id": "general_data",
+        "code": "АТХ",
+        "name": "Общие данные",
+        "description": "Титульные листы, ведомости, общие указания",
+        "sheets": [
+          {
+            "sheet_number": 1,
+            "name": "Общие данные",
+            "elements": [
+              {
+                "type": "table",
+                "name": "Ведомость рабочих чертежей основного комплекта",
+                "content_ref": "list_of_drawings"
+              },
+              {
+                "type": "table",
+                "name": "Ведомость ссылочных и прилагаемых документов",
+                "content_ref": "reference_documents"
+              },
+              {
+                "type": "table",
+                "name": "Условные обозначения",
+                "content_ref": "symbols"
+              },
+              {
+                "type": "text",
+                "name": "Общие указания",
+                "content_ref": "general_instructions"
+              },
+              {
+                "type": "table",
+                "name": "Перечень закладных конструкций (ПЗК)",
+                "content_ref": "embedded_parts_list",
+                "description": "Закладные конструкции на технологическом оборудовании (ответные части)"
+              },
+              {
+                "type": "table",
+                "name": "Перечень первичных приборов и средств автоматизации",
+                "content_ref": "primary_devices_list"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "document_id": "automation_diagram",
+        "code": "АТХ.С2",
+        "name": "Схема автоматизации",
+        "description": "Функциональная схема с приборами и связями",
+        "sheets": [
+          {
+            "sheet_number": 1,
+            "name": "Схема автоматизации (основная)",
+            "elements": [
+              {
+                "type": "drawing",
+                "name": "Схема автоматизации",
+                "entities_refs": ["PT3044", "PDT3044", "TT1098", "UV6046", "FE3044"],
+                "corner_tables": [
+                  {
+                    "type": "corner_specification",
+                    "name": "Угловая спецификация приборов",
+                    "position": "lower_right",
+                    "entities_refs": ["PT3044", "PDT3044", "TT1098"]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "document_id": "external_wiring",
+        "code": "АТХ.С4",
+        "name": "Схема соединений внешних проводок",
+        "description": "Кабельные соединения между приборами и клеммными коробками",
+        "sheets": [
+          {
+            "sheet_number": 1,
+            "name": "Схема соединений (лист 1)",
+            "elements": [
+              {
+                "type": "drawing",
+                "name": "Схема соединений",
+                "entities_refs": ["UV6046", "UV6047", "UV6048", "JBD6046"],
+                "corner_tables": [
+                  {
+                    "type": "corner_specification",
+                    "name": "Угловая спецификация кабелей",
+                    "position": "lower_right",
+                    "entities_refs": ["CABLE_1x2x1.0", "CABLE_2x2x1.0"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sheet_number": 2,
+            "name": "Таблица соединений и подключений (Кабельный журнал)",
+            "elements": [
+              {
+                "type": "table",
+                "name": "Кабельный журнал",
+                "content_ref": "cable_log",
+                "entities_refs": ["CABLE_1x2x1.0", "CABLE_2x2x1.0", "CABLE_10x2x1.0"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "document_id": "layout_plan",
+        "code": "АТХ.С7",
+        "name": "План расположения оборудования и проводок",
+        "description": "Геометрическое расположение приборов и кабельных трасс",
+        "sheets": [
+          {
+            "sheet_number": 1,
+            "name": "План трасс на отм. +0.000",
+            "elements": [
+              {
+                "type": "drawing",
+                "name": "План трасс",
+                "entities_refs": ["CABLE_TRAY_LK1", "CABLE_RACK_8", "CABLE_RACK_9", "JBD6046", "JBD6048"],
+                "views": [
+                  {
+                    "view_id": "А",
+                    "type": "cross_section",
+                    "name": "Сечение 1-1",
+                    "entities_refs": ["CABLE_TRAY_LK1", "CABLE_TRAY_LK2", "CABLE_TRAY_LK3"]
+                  },
+                  {
+                    "view_id": "Г",
+                    "type": "installation_view",
+                    "name": "Эскиз установки коробки и пульта",
+                    "entities_refs": ["JBD6046", "CONTROL_PANEL_PR2"]
+                  }
+                ],
+                "corner_tables": [
+                  {
+                    "type": "corner_specification",
+                    "name": "Угловая спецификация материалов",
+                    "position": "lower_right",
+                    "entities_refs": ["CABLE_TRAY_LK1", "CABLE_TRAY_LK2", "CABLE_TRAY_LK3", "CABLE_RACK_8", "CABLE_RACK_9"]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "document_id": "sketch_drawings",
+        "code": "АТХ.Н",
+        "name": "Эскизные чертежи общих видов",
+        "description": "Нестандартные изделия, шкафы, коробки",
+        "note": "При количестве более 3-х объединяются в отдельный альбом",
+        "sheets": [
+          {
+            "sheet_number": 1,
+            "name": "Шкаф управления KIP-001. Общий вид",
+            "elements": [
+              {
+                "type": "drawing",
+                "name": "Эскиз общего вида",
+                "entities_refs": ["KIP_001_CABINET"],
+                "corner_tables": [
+                  {
+                    "type": "specification",
+                    "name": "Спецификация оборудования шкафа",
+                    "position": "lower_right",
+                    "entities_refs": ["PLC_MODULE", "POWER_SUPPLY", "TERMINAL_BLOCK"]
+                  }
+                ]
+              },
+              {
+                "type": "drawing",
+                "name": "Схема соединений внутри шкафа",
+                "entities_refs": ["PLC_MODULE", "POWER_SUPPLY", "TERMINAL_BLOCK"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "document_id": "specification",
+        "code": "АТХ.СО",
+        "name": "Спецификация оборудования",
+        "description": "Заказная спецификация на оборудование и материалы",
+        "sheets": [
+          {
+            "sheet_number": 1,
+            "name": "Спецификация оборудования. Приборы КИПиА",
+            "elements": [
+              {
+                "type": "table",
+                "name": "Спецификация",
+                "content_ref": "specification_main",
+                "entities_refs": ["PT3044", "PDT3044", "TT1098", "TE1024", "UV6046", "FE3044"]
+              }
+            ]
+          },
+          {
+            "sheet_number": 2,
+            "name": "Спецификация оборудования. Коробки и кабели",
+            "elements": [
+              {
+                "type": "table",
+                "name": "Спецификация",
+                "content_ref": "specification_continued",
+                "entities_refs": ["JBD6046", "JBD6048", "CABLE_1x2x1.0", "CABLE_2x2x1.0", "CONDUIT_MG16"]
+              }
+            ]
+          },
+          {
+            "sheet_number": 3,
+            "name": "Спецификация оборудования. Кабельные конструкции",
+            "elements": [
+              {
+                "type": "table",
+                "name": "Спецификация",
+                "content_ref": "specification_continued",
+                "entities_refs": ["CABLE_TRAY_LK1", "CABLE_TRAY_LK2", "CABLE_RACK_8", "CABLE_RACK_9"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "document_id": "inquiry_sheets",
+        "code": "АТХ.ОЛ",
+        "name": "Опросные листы",
+        "description": "Технические требования к закупаемому оборудованию",
+        "sheets": [
+          {
+            "sheet_number": 1,
+            "name": "Опросный лист на термопреобразователи (ОЛ3-ТТ)",
+            "elements": [
+              {
+                "type": "table",
+                "name": "Опросный лист",
+                "content_ref": "inquiry_sheet_TT",
+                "entities_refs": ["TT1098", "TT1002", "TT1004"]
+              }
+            ]
+          },
+          {
+            "sheet_number": 2,
+            "name": "Опросный лист на преобразователи давления (ОЛ4-РТ)",
+            "elements": [
+              {
+                "type": "table",
+                "name": "Опросный лист",
+                "content_ref": "inquiry_sheet_PT",
+                "entities_refs": ["PT3044", "PT2001", "PT2002"]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  "entity_views": {
+    "description": "Представления одной сущности в разных документах (фильтры атрибутов)",
+    "PT3044": {
+      "global_attributes": {
+        "tag": "PT3044",
+        "device_type": "pressure_transmitter",
+        "measurement_range": "0-16 bar",
+        "output_signal": "4-20 mA + HART",
+        "accuracy": "0.2%"
+      },
+      "views": [
+        {
+          "document": "АТХ.С2 (Схема автоматизации)",
+          "presentation_type": "symbol",
+          "attributes": ["tag", "measurement_range", "functional_connections"],
+          "graphical": "circle_with_horizontal_line",
+          "connected_to": ["PID_CONTROLLER"]
+        },
+        {
+          "document": "АТХ.С4 (Схема соединений внешних проводок)",
+          "presentation_type": "connection_point",
+          "attributes": ["tag", "cable", "terminal", "junction_box"],
+          "graphical": "circle_with_connection_point",
+          "connected_to": ["CABLE_10x2x1.0", "JBD6048"]
+        },
+        {
+          "document": "АТХ.С7 (План расположения)",
+          "presentation_type": "geometric_symbol",
+          "attributes": ["tag", "coordinates", "elevation", "accessibility"],
+          "location": {"x": 150.2, "y": 210.5, "elevation": "+1.500"}
+        },
+        {
+          "document": "АТХ.СО (Спецификация)",
+          "presentation_type": "table_row",
+          "attributes": ["tag", "manufacturer", "model", "quantity", "price"],
+          "tabular": {"row": 12, "quantity": 1}
+        },
+        {
+          "document": "АТХ.ОЛ (Опросный лист)",
+          "presentation_type": "table_row",
+          "attributes": ["tag", "technical_parameters", "certification"],
+          "inquiry_sheet": "ОЛ4-РТ"
+        },
+        {
+          "document": "АТХ.ПЗК (Перечень закладных конструкций)",
+          "presentation_type": "table_row",
+          "attributes": ["tag", "connection_method", "zakladnaya_ref"],
+          "process_connection": {
+            "instrument_side": "Фланец DN50 PN40, тип C",
+            "zakladnaya_ref": "ZK-3044"
+          }
+        }
+      ]
+    }
+  },
+
+  "table_hierarchy": {
+    "description": "Иерархия таблиц в документах и чертежах",
+    "tables": [
+      {
+        "table_id": "list_of_drawings",
+        "name": "Ведомость рабочих чертежей",
+        "type": "document_table",
+        "container": "АТХ (Общие данные)",
+        "columns": ["Лист", "Наименование", "Примечание"],
+        "rows_ref": "document_sheets"
+      },
+      {
+        "table_id": "reference_documents",
+        "name": "Ведомость ссылочных и прилагаемых документов",
+        "type": "document_table",
+        "container": "АТХ (Общие данные)",
+        "sections": ["Ссылочные документы", "Прилагаемые документы"]
+      },
+      {
+        "table_id": "embedded_parts_list",
+        "name": "Перечень закладных конструкций (ПЗК)",
+        "type": "document_table",
+        "container": "АТХ (Общие данные)",
+        "columns": ["Поз. прибора", "Наименование", "Сторона прибора", "Закладная конструкция", "Обозначение ЗК", "Примечание"],
+        "entities_refs": ["PT3044", "PDT3044", "TT1098"],
+        "external_refs": ["ZK-3044", "ZK-1098"]
+      },
+      {
+        "table_id": "corner_specification_А",
+        "name": "Угловая спецификация (к виду А)",
+        "type": "corner_table",
+        "container": "АТХ.С7-01 (План трасс, вид А)",
+        "position": "lower_right",
+        "columns": ["Поз.", "Обозначение", "Наименование", "Кол.", "Масса ед.кг", "Примечание"],
+        "rows": [
+          {"position": "1", "name": "Лоток GL-100-100", "quantity": 48, "note": "Указано как аналог"},
+          {"position": "2", "name": "Крышка 100 мм", "quantity": 48, "parent": "1"},
+          {"position": "2.1", "name": "Лоток GL-200-100", "quantity": 6},
+          {"position": "8", "name": "Стойка СП-400", "quantity": 10},
+          {"position": "9", "name": "Консоль КП-250", "quantity": 200}
+        ]
+      },
+      {
+        "table_id": "cable_log",
+        "name": "Кабельный журнал",
+        "type": "document_table",
+        "container": "АТХ.С4-02",
+        "columns": ["Кабель", "Откуда", "Куда", "Длина", "Примечание"],
+        "rows": [
+          {"cable": "КуПТекс 1x2x1,0", "from": "UV6046", "to": "JBD6046", "length": 114},
+          {"cable": "КуПТекс 2x2x1,0", "from": "UV6048", "to": "JBD6046", "length": 114},
+          {"cable": "КуПТекс 10x2x1,0", "from": "PDT3044", "to": "JBD6048", "length": 236}
+        ]
+      },
+      {
+        "table_id": "specification_main",
+        "name": "Спецификация оборудования",
+        "type": "document_table",
+        "container": "АТХ.СО",
+        "columns": ["Поз.", "Наименование", "Тип, марка", "Кол.", "Примечание"],
+        "rows": [
+          {"position": "PT3044", "name": "Преобразователь давления", "quantity": 1, "inquiry": "ОЛ4-РТ"},
+          {"position": "TT1098", "name": "Термопреобразователь", "quantity": 1, "inquiry": "ОЛ3-ТТ"},
+          {"position": "JBD6046", "name": "Коробка клеммная", "quantity": 1, "spec": "20 клемм"}
+        ]
+      }
+    ]
+  },
+
+  "hierarchy_rules": {
+    "description": "Правила формирования иерархии",
+    "document_publication": [
+      {
+        "condition": "количество листов <= 10",
+        "rule": "допустимо выпускать как единый документ"
+      },
+      {
+        "condition": "количество листов > 10",
+        "rule": "рекомендуется выпускать как серию самостоятельных документов (АТХ1.1, АТХ1.2...)"
+      }
+    ],
+    "sketch_drawings": [
+      {
+        "condition": "количество эскизных чертежей <= 3",
+        "rule": "допустимо включать в прилагаемые документы основного комплекта"
+      },
+      {
+        "condition": "количество эскизных чертежей > 3",
+        "rule": "следует объединять в отдельный альбом (АТХ.Н)"
+      }
+    ],
+    "entity_filtering": [
+      {
+        "document_type": "Схема автоматизации",
+        "attributes_shown": ["tag", "measurement_range", "functional_connections"],
+        "attributes_hidden": ["cable", "price", "zakladnaya"]
+      },
+      {
+        "document_type": "Схема соединений",
+        "attributes_shown": ["tag", "cable", "terminal", "junction_box"],
+        "attributes_hidden": ["measurement_range", "price", "zakladnaya"]
+      },
+      {
+        "document_type": "План расположения",
+        "attributes_shown": ["tag", "coordinates", "elevation"],
+        "attributes_hidden": ["cable", "functional_connections", "price"]
+      },
+      {
+        "document_type": "Спецификация",
+        "attributes_shown": ["tag", "manufacturer", "model", "quantity", "price"],
+        "attributes_hidden": ["coordinates", "cable", "functional_connections"]
+      }
+    ]
+  }
+}

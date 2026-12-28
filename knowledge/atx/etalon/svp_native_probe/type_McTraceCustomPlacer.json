@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "value": {
+  "type": "McConnection.McTraceCustomPlacer",
+  "base": "System.Object",
+  "signatures": [
+   ".ctor(McConnection.McTraceObj2 obj)",
+   "Void Dispose()",
+   "hresult FinalizePlaceObject(System.Boolean bEnableAttachStart, System.Boolean bEnableAttachEnd)",
+   "Boolean CalcSpecialAttachParametersToTrace(Multicad.DatabaseServices.McEntity objAttach, Multicad.DatabaseServices.McGeomParam paramAttach, System.Boolean bStartAttach, System.Double& rAttachDistance, System.Double& rAttachAngle)"
+  ]
+ }
+}

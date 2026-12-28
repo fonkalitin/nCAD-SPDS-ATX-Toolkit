@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "value": {
+  "step": "McConnection.McConnectorObj2",
+  "mcsuid": 4974481704552484601,
+  "log": [
+   "ctor()",
+   "GetElement=Точка подключения кабеля",
+   "LoadFromXmlTemplate(Element)=True",
+   "InsertPoint=ok",
+   "AddToCurrentDocument=True"
+  ],
+  "id": 1441,
+  "inspect": {
+   "id": 1441,
+   "className": "McConnection.McConnectorObj2",
+   "net": {
+    "CustomName": "Точка подключения кабеля",
+    "CustomId": 12,
+    "TemplateName": "Точка подключения кабеля",
+    "TemplateUId": 4974481704552484601,
+    "TraceTemplateName": "",
+    "TraceTemplateUId": 0,
+    "ObjNetId": 0,
+    "NetNetId": 0,
+    "ObjNetState": 104,
+    "InsertPoint": [
+     220,
+     30,
+     0
+    ]
+   },
+   "interact": [],
+   "references": []
+  }
+ }
+}

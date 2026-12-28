@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "cross_document_conflict": {
+    "resolution": "expert_review",
+    "source_priority": null,
+    "default_status": "needs_review",
+    "required_evidence": ["source_document", "sheet_or_table", "entity_id_or_position", "observed_values"]
+  },
+  "identity": {
+    "ambiguous_cable_marks_excluded_from_one_cable_length_rule": ["C-INST001", "C-PT112"]
+  },
+  "visualization": {
+    "mode": "transient_overlay",
+    "unresolved_color": "red",
+    "write_entity_color_to_dwg": false,
+    "save_overlay_to_dwg": false,
+    "statuses_shown": ["open", "needs_review", "collision"]
+  }
+}

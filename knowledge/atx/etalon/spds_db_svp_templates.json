@@ -1,0 +1,834 @@
+{
+ "database": "nspds260",
+ "items": [
+  {
+   "counter": 2549,
+   "mcsuid": "5338861761166525758",
+   "object_class": 821,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Кабель КИПиА",
+   "changed": "2025-03-07",
+   "documents": [
+    "Template",
+    "ContainerInfo"
+   ],
+   "kind": "McTraceObj2 (шаблон XML)",
+   "template_xml": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>\n<root version=\"2.1\">\n  <Templates>\n    <Template object=\"McConnection.McTraceObj2\">\n      <group userName=\"Параметры объекта\">\n        <prop sysName=\"CustomLT\" userName=\"Тип линии\" ctrlType=\"ComboBox\" dataType=\"string\" value=\"ByLayer\" depend=\"Internal\" readonly=\"False\" fixed=\"True\">\n          <ListItems />\n        </prop>\n        <prop sysName=\"OffsetStep\" userName=\"OffsetStep\" ctrlType=\"EditBox\" dataType=\"real\" value=\"1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"Directional\" userName=\"Directional\" ctrlType=\"CheckBox\" dataType=\"bool\" value=\"True\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomName\" userName=\"Наименование\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Кабель КИПиА\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomId\" userName=\"Номер\" ctrlType=\"EditBox\" dataType=\"uint\" value=\"1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"ConnectType\" userName=\"Тип соединения\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Кабель\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Свойства\">\n        <prop sysName=\"SystemComboBox_layer\" userName=\"Слой\" ctrlType=\"SystemComboBox\" dataType=\"layer\" value=\"КИПиА - кабель на схеме\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_color\" userName=\"Цвет\" ctrlType=\"SystemComboBox\" dataType=\"color\" value=\"RGB(0,127,255)\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_lineweight\" userName=\"Вес линии\" ctrlType=\"SystemComboBox\" dataType=\"lineweight\" value=\"60\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Автоматизация (АТХ)\">\n        <prop sysName=\"PosKIP\" userName=\"Поз. КИПиА\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112\" depend=\"Double\" readonly=\"False\" />\n      </group>\n      <group userName=\"Провода\">\n        <prop sysName=\"wire1\" userName=\"wire1\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112+\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"wire2\" userName=\"wire2\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112-\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"wire3\" userName=\"wire3\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112-3\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"wire4\" userName=\"wire4\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112-4\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"wire5\" userName=\"wire5\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112-5\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"wire6\" userName=\"wire6\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112-6\" depend=\"Double\" readonly=\"False\" />\n      </group>\n      <group userName=\"Автоматизация (АТХ)\">\n        <prop sysName=\"cableFullName\" userName=\"Поз. кабеля\" ctrlType=\"EditBox\" dataType=\"string\" value=\"C-PT112\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"Wires\" userName=\"Кол-во проводов\" ctrlType=\"EditBox\" dataType=\"string\" value=\"В корпусе - 2 клеммы\" depend=\"Double\" readonly=\"False\" />\n      </group>\n      <group userName=\"Кабельная линия\">\n        <prop sysName=\"cabL\" userName=\"Длина кабельной линии\" ctrlType=\"EditBox\" dataType=\"string\" value=\"10\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"CableType\" userName=\"Тип кабеля\" ctrlType=\"EditBox\" dataType=\"string\" value=\"\" depend=\"Double\" readonly=\"False\" />\n      </group>\n      <Markers />\n    </Template>\n  </Templates>\n</root>"
+  },
+  {
+   "counter": 2550,
+   "mcsuid": "5246987148440947793",
+   "object_class": 647,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Клеммная коробка",
+   "changed": "2025-11-28",
+   "documents": [
+    "ObjectTemplate",
+    "ObjectForm",
+    "DataStorage"
+   ],
+   "kind": "параметрический объект / McTable с формой"
+  },
+  {
+   "counter": 2551,
+   "mcsuid": "5890347166962791695",
+   "object_class": 650,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Коробка с 1 кабелем",
+   "changed": "2026-01-21",
+   "documents": [
+    "GroupBin",
+    "CustomForm",
+    "CustomOptions",
+    "Parts"
+   ],
+   "kind": "McGroup",
+   "parts": [
+    "Клеммная коробка",
+    "Кабельный маркер коробки",
+    "Кабель КИПиА",
+    "Точка подключения кабеля",
+    "КИП-ОЛ-JB",
+    "Заземление (FE/PE)",
+    "Выноска КИПиА на плане для коробок",
+    "Кабель и способ прокладки",
+    "Длины и типы кабеля и материалов"
+   ]
+  },
+  {
+   "counter": 2548,
+   "mcsuid": "5488563712172708755",
+   "object_class": 601,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Описание КИПиА на схеме внешних",
+   "changed": "2025-03-07",
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "kind": "McTable (прототип таблицы-отчёта)"
+  },
+  {
+   "counter": 2543,
+   "mcsuid": "5667509478624685177",
+   "object_class": 601,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Описание КИПиА на схеме внешних (таблица)",
+   "changed": "2024-12-16",
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "kind": "McTable (прототип таблицы-отчёта)"
+  },
+  {
+   "counter": 2546,
+   "mcsuid": "6249562628425526513",
+   "object_class": 601,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Перечень КИПиА на схеме внешних",
+   "changed": "2025-03-07",
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "kind": "McTable (прототип таблицы-отчёта)"
+  },
+  {
+   "counter": 2545,
+   "mcsuid": "5525139739717999387",
+   "object_class": 601,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Перечень элементов",
+   "changed": "2025-03-07",
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "kind": "McTable (прототип таблицы-отчёта)"
+  },
+  {
+   "counter": 2541,
+   "mcsuid": "5577592112116068051",
+   "object_class": 601,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Угловая спецификация для схемы внешних (ver.3)",
+   "changed": "2026-01-15",
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "kind": "McTable (прототип таблицы-отчёта)"
+  },
+  {
+   "counter": 2542,
+   "mcsuid": "6279228810834311452",
+   "object_class": 647,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Шапка КИПиА на схеме внешних",
+   "changed": "2025-09-01",
+   "documents": [
+    "AcadDwgFile",
+    "DataStorage",
+    "ObjectForm"
+   ],
+   "kind": "параметрический объект / McTable с формой"
+  },
+  {
+   "counter": 2552,
+   "mcsuid": "4977479575043313611",
+   "object_class": 647,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Шапка КИПиА на схеме внешних (таблица)",
+   "changed": "2025-12-07",
+   "documents": [
+    "ObjectTemplate",
+    "ObjectForm"
+   ],
+   "kind": "параметрический объект / McTable с формой"
+  },
+  {
+   "counter": 2544,
+   "mcsuid": "5650406047185724785",
+   "object_class": 647,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Шапка схем внешних",
+   "changed": "2024-12-16",
+   "documents": [
+    "ObjectForm",
+    "ObjectTemplate"
+   ],
+   "kind": "параметрический объект / McTable с формой"
+  },
+  {
+   "counter": 2547,
+   "mcsuid": "5890782555159609304",
+   "object_class": 601,
+   "folder_id": 334,
+   "folder": "Схемы внешних проводок",
+   "name": "Шапка схем внешних (таблица)",
+   "changed": "2025-03-07",
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "kind": "McTable (прототип таблицы-отчёта)"
+  },
+  {
+   "counter": 2558,
+   "mcsuid": "6129448862968939297",
+   "object_class": 650,
+   "folder_id": 335,
+   "folder": "Прибор с проводами",
+   "name": "КИП с кабелем v1",
+   "changed": "2026-01-21",
+   "documents": [
+    "Parts",
+    "CustomForm",
+    "GroupBin",
+    "CustomOptions",
+    "DataStorage"
+   ],
+   "kind": "McGroup",
+   "parts": [
+    "КИПиА на схеме внешних",
+    "Кабель КИПиА",
+    "Кабельный маркер",
+    "Описание КИПиА на схеме внешних",
+    "КИП-ОЛ-Дистанционный",
+    "KIP_PRIBOR",
+    "Выноска КИПиА на плане",
+    "Обозначение технол. линии",
+    "Кабель и способ прокладки",
+    "Длины и типы кабеля и материалов"
+   ]
+  },
+  {
+   "counter": 2557,
+   "mcsuid": "5785006546606330900",
+   "object_class": 650,
+   "folder_id": 335,
+   "folder": "Прибор с проводами",
+   "name": "КИП с преобразователем и кабелями",
+   "changed": "2026-01-15",
+   "documents": [
+    "GroupBin",
+    "CustomForm",
+    "CustomOptions",
+    "Parts"
+   ],
+   "kind": "McGroup",
+   "parts": [
+    "TT124",
+    "КИПиА на схеме внешних",
+    "Кабель КИПиА",
+    "Провода КИПиА на схеме внешних (на кабель)",
+    "КИПиА на схеме внешних",
+    "Кабель схем АТХ",
+    "Кабельный маркер",
+    "Провода КИПиА на схеме внешних (на кабель)",
+    "Обозначение технол. линии",
+    "Кабельный маркер",
+    "Выноска КИПиА на плане",
+    "Описание КИПиА на схеме внешних",
+    "КИП-ОЛ-Дистанционный",
+    "KIP_PRIBOR"
+   ]
+  },
+  {
+   "counter": 2553,
+   "mcsuid": "5767403248786411062",
+   "object_class": 648,
+   "folder_id": 335,
+   "folder": "Прибор с проводами",
+   "name": "КИПиА на схеме внешних",
+   "changed": "2025-03-07",
+   "documents": [
+    "Без корпуса - 6 клемм",
+    "В корпусе - 6 клемм",
+    "Без корпуса - 5 клемм",
+    "Marker",
+    "CustomForm",
+    "Без корпуса - 4 клеммы",
+    "Без корпуса - 3 клеммы",
+    "Без корпуса - 2 клеммы",
+    "В корпусе - 5 клемм",
+    "В корпусе - 4 клеммы",
+    "В корпусе - 3 клеммы",
+    "В корпусе - 2 клеммы",
+    "Трансмиттер 2 провода",
+    "Трансмиттер - 2 провода",
+    "Header",
+    "DataStorage"
+   ],
+   "kind": "McUMarker"
+  },
+  {
+   "counter": 2556,
+   "mcsuid": "5530875350754857390",
+   "object_class": 648,
+   "folder_id": 335,
+   "folder": "Прибор с проводами",
+   "name": "Маркировка клемм в коробке (на кабель)",
+   "changed": "2025-03-07",
+   "documents": [
+    "Marker",
+    "В корпусе - 6 клемм",
+    "Трансмиттер - 2 провода",
+    "Header",
+    "DataStorage",
+    "CustomForm",
+    "Без корпуса - 6 клемм",
+    "Без корпуса - 5 клемм",
+    "Без корпуса - 4 клеммы",
+    "Без корпуса - 3 клеммы",
+    "Без корпуса - 2 клеммы",
+    "В корпусе - 2 клеммы",
+    "В корпусе - 3 клеммы",
+    "В корпусе - 4 клеммы",
+    "В корпусе - 5 клемм"
+   ],
+   "kind": "McUMarker"
+  },
+  {
+   "counter": 2554,
+   "mcsuid": "5333542591179143344",
+   "object_class": 648,
+   "folder_id": 335,
+   "folder": "Прибор с проводами",
+   "name": "Маркировка клемм в коробке (от прибора)",
+   "changed": "2025-03-07",
+   "documents": [
+    "Без корпуса - 3 клеммы",
+    "Без корпуса - 2 клеммы",
+    "В корпусе - 2 клеммы",
+    "В корпусе - 3 клеммы",
+    "В корпусе - 4 клеммы",
+    "В корпусе - 5 клемм",
+    "В корпусе - 6 клемм",
+    "Marker",
+    "CustomForm",
+    "Без корпуса - 6 клемм",
+    "Без корпуса - 5 клемм",
+    "Без корпуса - 4 клеммы"
+   ],
+   "kind": "McUMarker"
+  },
+  {
+   "counter": 2555,
+   "mcsuid": "5441330959332410731",
+   "object_class": 647,
+   "folder_id": 335,
+   "folder": "Прибор с проводами",
+   "name": "Маркировка клемм/проводов в коробке",
+   "changed": "2025-03-07",
+   "documents": [
+    "ObjectForm",
+    "ObjectTemplate"
+   ],
+   "kind": "параметрический объект / McTable с формой"
+  },
+  {
+   "counter": 2560,
+   "mcsuid": "5936396270605890026",
+   "object_class": 650,
+   "folder_id": 335,
+   "folder": "Прибор с проводами",
+   "name": "Пост местной сигнализации (2 звука + 2 света)",
+   "changed": "2026-01-21",
+   "documents": [
+    "Parts",
+    "GroupBin",
+    "CustomForm",
+    "CustomOptions"
+   ],
+   "kind": "McGroup",
+   "parts": [
+    "AcDbText",
+    "AcDbText",
+    "AcDbText",
+    "AcDbText",
+    "Комплектный кабель",
+    "КИПиА на схеме внешних",
+    "Кабель КИПиА",
+    "КИПиА на схеме внешних",
+    "Кабель КИПиА",
+    "AcDbPolyline",
+    "Клеммная коробка",
+    "Кабель КИПиА",
+    "Точка подключения кабеля",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbCircle",
+    "AcDbCircle",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbCircle",
+    "AcDbCircle",
+    "SB1",
+    "SB2",
+    "Из_буфера27199",
+    "Из_буфера27199",
+    "Из_буфера27199",
+    "Из_буфера27199",
+    "Из_буфера27199",
+    "Из_буфера27199",
+    "AcDbPolyline",
+    "AcDbPolyline",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "Кабель КИПиА",
+    "Кабель КИПиА",
+    "КИПиА на схеме внешних",
+    "Кабель КИПиА",
+    "AcDbPolyline",
+    "AcDbPolyline",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbPolyline",
+    "AcDbPolyline",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbPolyline",
+    "AcDbPolyline",
+    "AcDbLine",
+    "AcDbLine",
+    "AcDbLine",
+    "Провода КИПиА на схеме внешних (на кабель)",
+    "AcDbPolyline",
+    "AcDbPolyline",
+    "КИП-ОЛ-CS",
+    "Точка подключения кабеля",
+    "KIP_PRIBOR",
+    "KIP_PRIBOR",
+    "KIP_PRIBOR",
+    "Кабельный маркер коробки",
+    "Кабельный маркер коробки",
+    "Заземление (FE/PE)",
+    "Провода КИПиА на схеме внешних (на кабель)",
+    "Провода КИПиА на схеме внешних (на кабель)",
+    "Провода КИПиА на схеме внешних (на кабель)",
+    "Провода КИПиА на схеме внешних (на кабель)",
+    "Описание КИПиА на схеме внешних",
+    "Описание КИПиА на схеме внешних",
+    "Описание КИПиА на схеме внешних",
+    "Выноска КИПиА на плане",
+    "Кабель и способ прокладки",
+    "Длины и типы кабеля и материалов",
+    "Длины и типы кабеля и материалов"
+   ]
+  },
+  {
+   "counter": 2559,
+   "mcsuid": "5635659972217850602",
+   "object_class": 650,
+   "folder_id": 335,
+   "folder": "Прибор с проводами",
+   "name": "Электрозадвижка",
+   "changed": "2026-01-21",
+   "documents": [
+    "Parts",
+    "GroupBin",
+    "CustomForm",
+    "CustomOptions"
+   ],
+   "kind": "McGroup",
+   "parts": [
+    "КИПиА на схеме внешних",
+    "Кабельный маркер",
+    "Кабель КИПиА",
+    "AcDbPolyline",
+    "AcDbPolyline",
+    "Кабель КИПиА",
+    "AcDbPolyline",
+    "КИПиА на схеме внешних",
+    "Выноска КИПиА на плане",
+    "Кабельный маркер",
+    "Описание КИПиА на схеме внешних",
+    "KIP_PRIBOR",
+    "Провода КИПиА на схеме внешних (на кабель)",
+    "Провода КИПиА на схеме внешних (на кабель)",
+    "Обозначение технол. линии",
+    "Кабель и способ прокладки",
+    "Длины и типы кабеля и материалов",
+    "Кабель и способ прокладки",
+    "Длины и типы кабеля и материалов"
+   ]
+  },
+  {
+   "counter": 2564,
+   "mcsuid": "5486283014040011772",
+   "object_class": 647,
+   "folder_id": 336,
+   "folder": "Кабель",
+   "name": "Выноска кабеля с обозначением",
+   "changed": "2024-12-16",
+   "documents": [
+    "ObjectTemplate"
+   ],
+   "kind": "параметрический объект / McTable с формой"
+  },
+  {
+   "counter": 2563,
+   "mcsuid": "5867240038996249724",
+   "object_class": 648,
+   "folder_id": 336,
+   "folder": "Кабель",
+   "name": "Длина кабеля",
+   "changed": "2026-01-15",
+   "documents": [
+    "Только засечка",
+    "CustomForm",
+    "DataStorage",
+    "С засечкой",
+    "Без засечки",
+    "С засечкой – только кабель",
+    "С засечкой - кабель + мат.№1",
+    "С засечкой - кабель + мат.№1 + №2",
+    "С засечкой - кабель + мат.№2",
+    "Marker"
+   ],
+   "kind": "McUMarker"
+  },
+  {
+   "counter": 2561,
+   "mcsuid": "5779737567157818921",
+   "object_class": 648,
+   "folder_id": 336,
+   "folder": "Кабель",
+   "name": "Кабель и способ прокладки",
+   "changed": "2025-03-07",
+   "documents": [
+    "Marker",
+    "CustomForm",
+    "DataStorage",
+    "Header"
+   ],
+   "kind": "McUMarker"
+  },
+  {
+   "counter": 2567,
+   "mcsuid": "4813342973169427712",
+   "object_class": 647,
+   "folder_id": 336,
+   "folder": "Кабель",
+   "name": "Кабель с обозначением",
+   "changed": "2025-03-07",
+   "documents": [
+    "ObjectTemplate",
+    "ObjectForm"
+   ],
+   "kind": "параметрический объект / McTable с формой"
+  },
+  {
+   "counter": 2568,
+   "mcsuid": "5079389768976474628",
+   "object_class": 648,
+   "folder_id": 336,
+   "folder": "Кабель",
+   "name": "Кабельный маркер",
+   "changed": "2025-03-07",
+   "documents": [
+    "Marker",
+    "Стандартный",
+    "Вертикальный удлиненный",
+    "Вертикальный длинный",
+    "Горизонтальный стандартный",
+    "Горизонтальный удлиненный",
+    "Горизонтальный длинный",
+    "CustomForm",
+    "Header",
+    "DataStorage"
+   ],
+   "kind": "McUMarker"
+  },
+  {
+   "counter": 2562,
+   "mcsuid": "6041628151032438463",
+   "object_class": 648,
+   "folder_id": 336,
+   "folder": "Кабель",
+   "name": "Кабельный маркер коробки",
+   "changed": "2025-11-28",
+   "documents": [
+    "Marker",
+    "Стандартный",
+    "Вертикальный длинный",
+    "Горизонтальный стандартный",
+    "Горизонтальный удлиненный",
+    "Горизонтальный длинный",
+    "CustomForm",
+    "Header",
+    "DataStorage",
+    "Вертикальный удлиненный"
+   ],
+   "kind": "McUMarker"
+  },
+  {
+   "counter": 2566,
+   "mcsuid": "4992498763561285320",
+   "object_class": 647,
+   "folder_id": 336,
+   "folder": "Кабель",
+   "name": "Таблица кабелей",
+   "changed": "2025-03-07",
+   "documents": [
+    "ObjectTemplate",
+    "ObjectForm"
+   ],
+   "kind": "параметрический объект / McTable с формой"
+  },
+  {
+   "counter": 2565,
+   "mcsuid": "4974481704552484601",
+   "object_class": 820,
+   "folder_id": 336,
+   "folder": "Кабель",
+   "name": "Точка подключения кабеля",
+   "changed": "2025-03-07",
+   "documents": [
+    "Template",
+    "ContainerInfo"
+   ],
+   "kind": "McConnectorObj2 (шаблон XML)",
+   "template_xml": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>\n<root version=\"2.1\">\n  <Templates>\n    <Template object=\"McConnection.McConnectorObj2\">\n      <group userName=\"Параметры объекта\">\n        <prop sysName=\"TemplateGraphics\" userName=\"TemplateGraphics\" ctrlType=\"EditBox\" dataType=\"string\" value=\"BgAAAAAAAQBKAgAAHAAAAOMEAAAAAAAAAAAAACACARym8J6u+GV9R49zqWMkJuYeIAUHDSQ85BN2VbZCqGRqGBUBCOwEAAAAJgIBAwICMiABASIaIgMEMd4LIjIDBQAAAPwD/gQiKSYCAR8BAwMAQBorNDk5IiYCATEyAwJkHwMiGh8BIhofASIaGiABARkBMyIWA80BBcgBAAAGAAAAAAABAKwBAAAcAAAA4wQAAAAAAAAAAAAAIAIBEwOfAZsBAAABAQcaTQBjAEcAcgBhAHAAaABpAGMAcwBPAGIAagABCk0AYQBqAG8AcgACCk0AaQBuAG8AcgADDEcAQwBvAHUAbgB0AAQERwAwAAUIRABhAHQAYQAGBEcAMQAHBjEALgAyAAkBBjEALgAzAAkBBjEALgA0AAkCCjEALgA1AC4AMgAJAQoxAC4ANQAuADMACQEKMQAuADUALgA2AAGGfwYAAAAAAAAAYwAAABwAAADjBAAAAAAAAAAAAAAPAmAfAQMEADECHwIDAgMCAgICJgIBAgMCAQkCJ90CEiIEPgQ7BEkEOAQ9BDAEIAA7BDgEPQQ4BDgEIAAwAC4AMgA1AAIBAgADAgEaLDAuJQYYLURU+yEZQAYA1sYdqrXxPxoKMQAuADcALgAyAAkBCjEALgA3AC4AMwAJAQoxAC4ANwAuADYAAYZWBgAAAAAAAAA6AAAAHAAAAOMEAAAAAAAAAAAAAA8CNx8BAwMAMQMCAR8CAwIDAgICAiYCAQIDAgEJAgTuAgEwAgECAAMCAhoLAgsGANbGHaq18T8lJRo6MgMCARoaIho=\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"InsertPoint\" userName=\"InsertPoint\" ctrlType=\"StaticBox\" dataType=\"point3d\" value=\"(1.10685168868565; 0; 0)\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocParam\" userName=\"AssocParam\" ctrlType=\"EditBox\" dataType=\"real\" value=\"1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocGSMarker\" userName=\"AssocGSMarker\" ctrlType=\"EditBox\" dataType=\"int\" value=\"-1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocData\" userName=\"AssocData\" ctrlType=\"EditBox\" dataType=\"int64\" value=\"1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"TemplateTrace\" userName=\"Шаблон трассы\" ctrlType=\"EditBox\" dataType=\"int64\" value=\"0\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AttachToTrace\" userName=\"Привязка к трассе\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Ось\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomName\" userName=\"Наименование\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Точка подключения кабеля\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomId\" userName=\"Номер\" ctrlType=\"EditBox\" dataType=\"uint\" value=\"12\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"HasDirection\" userName=\"Направление коннектора\" ctrlType=\"CheckBox\" dataType=\"bool\" value=\"False\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"ConnectType\" userName=\"Тип соединения\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Электроснабжение\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"ExistedLinks\" userName=\"Существующие соединения\" ctrlType=\"EditBox\" dataType=\"string\" value=\"\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Свойства\">\n        <prop sysName=\"SystemComboBox_layer\" userName=\"Слой\" ctrlType=\"SystemComboBox\" dataType=\"layer\" value=\"СПДС_КИПиА - кабель на схеме\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_color\" userName=\"Цвет\" ctrlType=\"SystemComboBox\" dataType=\"color\" value=\"ByLayer\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_lineweight\" userName=\"Вес линии\" ctrlType=\"SystemComboBox\" dataType=\"lineweight\" value=\"35\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_linetype\" userName=\"Тип линии\" ctrlType=\"SystemComboBox\" dataType=\"linetype\" value=\"Continuous\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Автоматизация (АТХ)\">\n        <prop sysName=\"cableFullName\" userName=\"Поз. кабеля\" ctrlType=\"EditBox\" dataType=\"string\" value=\"C-123\" depend=\"Double\" readonly=\"False\" />\n      </group>\n      <Markers />\n    </Template>\n  </Templates>\n</root>"
+  },
+  {
+   "counter": 2570,
+   "mcsuid": "6071661467881437979",
+   "object_class": 648,
+   "folder_id": 337,
+   "folder": "Заземление",
+   "name": "Заземление (PE/FE)",
+   "changed": "2025-03-07",
+   "documents": [
+    "FE (слева)",
+    "FE (справа)",
+    "PE (слева)",
+    "PE (справа)",
+    "Marker",
+    "CustomForm",
+    "FE (снизу)",
+    "PE (снизу)",
+    "Header",
+    "DataStorage"
+   ],
+   "kind": "McUMarker"
+  },
+  {
+   "counter": 2569,
+   "mcsuid": "5872413031469449329",
+   "object_class": 820,
+   "folder_id": 337,
+   "folder": "Заземление",
+   "name": "Заземление защитное (PE)",
+   "changed": "2025-03-07",
+   "documents": [
+    "Template",
+    "ContainerInfo"
+   ],
+   "kind": "McConnectorObj2 (шаблон XML)",
+   "template_xml": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>\n<root version=\"2.1\">\n  <Templates>\n    <Template object=\"McConnection.McConnectorObj2\">\n      <group userName=\"Параметры объекта\">\n        <prop sysName=\"TemplateGraphics\" userName=\"TemplateGraphics\" ctrlType=\"EditBox\" dataType=\"string\" value=\"BgAAAAAAAQCABAAAHAAAAOMEAAAAAAAAAAAAACACARym8J6u+GV9R49zqWMkJuYeIAUHDama1fShSlpGlby9kKJKG3gEAAAAJgIBAwICMiABASIaIgMEMd4LIjIDBQAAAPwD/gQiKSYCAR8BAwMAQBorNDk5IiYCATEyAwJkHwMiGh8BIhofASIaGiABARkBMyIWAwMEBf4DAAAGAAAAAAABAOIDAAAcAAAA4wQAAAAAAAAAAAAAIAIBEwPVA9EDAAABAQoaTQBjAEcAcgBhAHAAaABpAGMAcwBPAGIAagABCk0AYQBqAG8AcgACCk0AaQBuAG8AcgADDEcAQwBvAHUAbgB0AAQERwAwAAUIRABhAHQAYQAGBEcAMQAHBEcAMgAIBEcAMwAJBEcANAAKBjEALgAyAAkBBjEALgAzAAkBBjEALgA0AAkFCjEALgA1AC4AMgAJAQoxAC4ANQAuADMACQEKMQAuADUALgA2AAGGXgYAAAAAAAAAQgAAABwAAADjBAAAAAAAAAAAAAAPAj8fAQMDADEDAgEfAgMCAwICAgImAgECAwIBCQIE7gIBMAIBAgADAgEaCwITBoCS56S+mQRABpBg2A9f9BHAJRoKMQAuADcALgAyAAkBCjEALgA3AC4AMwAJAQoxAC4ANwAuADYAAYZ1BgAAAAAAAABZAAAAHAAAAOMEAAAAAAAAAAAAAA8CVh8BAwQAEQEDAgEfAgMCAwICAgImAgUCAwIBCQIE7gIBMAIBAgADAgIaCwITBgA0Hh6t6Ou/BkAti9WDhvO/JQsCEwYAdKwerejrvwawu5gKXx4TQCUaCjEALgA4AC4AMgAJAQoxAC4AOAAuADMACQEKMQAuADgALgA2AAGGdQYAAAAAAAAAWQAAABwAAADjBAAAAAAAAAAAAAAPAlYfAQMEABEBAwIBHwIDAgMCAgICJgIFAgMCAQkCBO4CATACAQIAAwIDGgsCEwYAOrFzWIX7vwYANUFggTrevyULAhMGADqxc1iF+78GsOz76VccEEAlGgoxAC4AOQAuADIACQEKMQAuADkALgAzAAkBCjEALgA5AC4ANgABhnUGAAAAAAAAAFkAAAAcAAAA4wQAAAAAAAAAAAAADwJWHwEDBAARAQMCAR8CAwIDAgICAiYCBQIDAgEJAgTuAgEwAgECAAMCBBoLAhMGAJPnpL6ZBMAGgKHOAvzT4D8lCwITBgCT56S+mQTABmCoswD/NAhAJRoMMQAuADEAMAAuADIACQEMMQAuADEAMAAuADMACQEMMQAuADEAMAAuADYAAYa9AQYAAAAAAAAAoQAAABwAAADjBAAAAAAAAAAAAAAPA50AHwEDBAARBAMCAR8CAwIDAgICAgYAAAAAAAAEQAIDAgEJAgTuAgEwAgECAAMCBRogAQIZACUDAgMlJSULAhMGgJLnpL6ZBEAGkGDYD1/0EcAlMC0tAgElJSULAhMGgJLnpL6ZBEAGwOBrKnx5/D8lMC0tAgElJSULAhMGAE55Hq3o678GwOBrKnx5/D8lMC0tAgECAAIAAgAkJCQaGjoyAwIBGhoiGg==\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"InsertPoint\" userName=\"InsertPoint\" ctrlType=\"StaticBox\" dataType=\"point3d\" value=\"(2.57507065612509; -4.48864388235246; 0)\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocParam\" userName=\"AssocParam\" ctrlType=\"EditBox\" dataType=\"real\" value=\"2.58523292357879\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocGSMarker\" userName=\"AssocGSMarker\" ctrlType=\"EditBox\" dataType=\"int\" value=\"-1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocData\" userName=\"AssocData\" ctrlType=\"EditBox\" dataType=\"int64\" value=\"2\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"TemplateTrace\" userName=\"Шаблон трассы\" ctrlType=\"EditBox\" dataType=\"int64\" value=\"0\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AttachToTrace\" userName=\"Привязка к трассе\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Ось\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomName\" userName=\"Наименование\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Заземление защитное (PE)\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomId\" userName=\"Номер\" ctrlType=\"EditBox\" dataType=\"uint\" value=\"56\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"HasDirection\" userName=\"Направление коннектора\" ctrlType=\"CheckBox\" dataType=\"bool\" value=\"False\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"ConnectType\" userName=\"Тип соединения\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Электроснабжение\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"ExistedLinks\" userName=\"Существующие соединения\" ctrlType=\"EditBox\" dataType=\"string\" value=\"\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Свойства\">\n        <prop sysName=\"SystemComboBox_layer\" userName=\"Слой\" ctrlType=\"SystemComboBox\" dataType=\"layer\" value=\"СПДС_КИПиА - заземление PE на схеме\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_color\" userName=\"Цвет\" ctrlType=\"SystemComboBox\" dataType=\"color\" value=\"ByLayer\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_lineweight\" userName=\"Вес линии\" ctrlType=\"SystemComboBox\" dataType=\"lineweight\" value=\"30\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_linetype\" userName=\"Тип линии\" ctrlType=\"SystemComboBox\" dataType=\"linetype\" value=\"Continuous\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Автоматизация (АТХ)\">\n        <prop sysName=\"sysName3\" userName=\"Заземление\" ctrlType=\"ComboBox\" dataType=\"string\" value=\"PE\" depend=\"None\" readonly=\"False\" fixed=\"True\">\n          <ListItems>\n            <item>FE</item>\n            <item>PE</item>\n            <item>FE*</item>\n            <item>PE*</item>\n          </ListItems>\n        </prop>\n      </group>\n      <Markers />\n    </Template>\n  </Templates>\n</root>"
+  },
+  {
+   "counter": 2572,
+   "mcsuid": "5752449239992262683",
+   "object_class": 820,
+   "folder_id": 337,
+   "folder": "Заземление",
+   "name": "Заземление экрана (FE)",
+   "changed": "2025-03-07",
+   "documents": [
+    "Template",
+    "ContainerInfo"
+   ],
+   "kind": "McConnectorObj2 (шаблон XML)",
+   "template_xml": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>\n<root version=\"2.1\">\n  <Templates>\n    <Template object=\"McConnection.McConnectorObj2\">\n      <group userName=\"Параметры объекта\">\n        <prop sysName=\"TemplateGraphics\" userName=\"TemplateGraphics\" ctrlType=\"EditBox\" dataType=\"string\" value=\"BgAAAAAAAQArBQAAHAAAAOMEAAAAAAAAAAAAACACARym8J6u+GV9R49zqWMkJuYeIAUHDeI3BnM54h9CoUwPTI7SVAUEAAAAJgIBAwICMiABASIaIgMEMd4LIjIDBQAAAPwD/gQiKSYCAR8BAwMAQBorNDk5IiYCATEyAwJkHwMiGh8BIhofASIaGiABARkBMyIWA64EBakEAAAGAAAAAAABAI0EAAAcAAAA4wQAAAAAAAAAAAAAIAIBEwOABHwEAAABAQsaTQBjAEcAcgBhAHAAaABpAGMAcwBPAGIAagABCk0AYQBqAG8AcgACCk0AaQBuAG8AcgADDEcAQwBvAHUAbgB0AAQERwAwAAUIRABhAHQAYQAGBEcAMQAHBEcAMgAIBEcAMwAJBEcANAAKBEcANQALBjEALgAyAAkBBjEALgAzAAkBBjEALgA0AAkGCjEALgA1AC4AMgAJAQoxAC4ANQAuADMACQEKMQAuADUALgA2AAGGfAYAAAAAAAAAYAAAABwAAADjBAAAAAAAAAAAAAAPAl0fAQMDABEDAwAEAwP1Ax8CAwIDAgICAiYCAQIDAgEJAgTuAgEwAgECAAMCARoLAhMGAJPnpL6ZAMAGQBxxGr4SDcAlDAIFJSb+ASUuJQYYLURU+yEZQCYCAiYCARoKMQAuADcALgAyAAkBCjEALgA3AC4AMwAJAQoxAC4ANwAuADYAAYa4AQYAAAAAAAAAnAAAABwAAADjBAAAAAAAAAAAAAAPA5gAHwEDBAARBAMD9QMfAgMCAwICAgImAgECAwIBCQIE7gIBMAIBAgADAgIaIAECGQAlAwIDJSUlCwITBgCT56S+mQDABoA44jR8Jfq/JTAtLQIBJSUlCwITBgCT56S+mQDABkCVdRq+EgVAJTAtLQIBJSUlCwITBgCmPI9W9PU/BkCVdRq+EgVAJTAtLQIBAgACAAIAJCQkGhoKMQAuADgALgAyAAkBCjEALgA4AC4AMwAJAQoxAC4AOAAuADYAAYZ1BgAAAAAAAABZAAAAHAAAAOMEAAAAAAAAAAAAAA8CVh8BAwQAEQEDAgEfAgMCAwICAgImAgECAwIBCQIE7gIBMAIBAgADAgMaCwITBgAaD49W9PU/BiCOOA1fiRZAJQsCEwYAOVaPVvT1PwYAji8sD2rXvyUaCjEALgA5AC4AMgAJAQoxAC4AOQAuADMACQEKMQAuADkALgA2AAGGdQYAAAAAAAAAWQAAABwAAADjBAAAAAAAAAAAAAAPAlYfAQMEABEBAwIBHwIDAgMCAgICJgIBAgMCAQkCBO4CATACAQIAAwIEGgsCEwaAnNg5rMIBQAYg1tktZosTQCULAhMGgJzYOazCAUAGAGKd3WK22D8lGgwxAC4AMQAwAC4AMgAJAQwxAC4AMQAwAC4AMwAJAQwxAC4AMQAwAC4ANgABhnUGAAAAAAAAAFkAAAAcAAAA4wQAAAAAAAAAAAAADwJWHwEDBAARAQMCAR8CAwIDAgICAiYCAQIDAgEJAgTuAgEwAgECAAMCBRoLAhMGgJLnpL6ZCEAGwN33Ln0aD0AlCwITBoCS56S+mQhABoC77136NPY/JRoMMQAuADEAMQAuADIACQEMMQAuADEAMQAuADMACQEMMQAuADEAMQAuADYAAYZeBgAAAAAAAABCAAAAHAAAAOMEAAAAAAAAAAAAAA8CPx8BAwMAMQMCAR8CAwIDAgICAiYCAQIDAgEJAgTuAgEwAgECAAMCBhoLAhMGAJPnpL6ZAMAGQBxxGr4SDcAlGjoyAwIBGhoiGg==\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"InsertPoint\" userName=\"InsertPoint\" ctrlType=\"StaticBox\" dataType=\"point3d\" value=\"(-2.07507065612515; -3.63415165574727; 0)\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocParam\" userName=\"AssocParam\" ctrlType=\"EditBox\" dataType=\"real\" value=\"2.75019294267415\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocGSMarker\" userName=\"AssocGSMarker\" ctrlType=\"EditBox\" dataType=\"int\" value=\"-1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocData\" userName=\"AssocData\" ctrlType=\"EditBox\" dataType=\"int64\" value=\"1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"TemplateTrace\" userName=\"Шаблон трассы\" ctrlType=\"EditBox\" dataType=\"int64\" value=\"0\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AttachToTrace\" userName=\"Привязка к трассе\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Ось\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomName\" userName=\"Наименование\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Заземление экрана (FE)\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomId\" userName=\"Номер\" ctrlType=\"EditBox\" dataType=\"uint\" value=\"49\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"HasDirection\" userName=\"Направление коннектора\" ctrlType=\"CheckBox\" dataType=\"bool\" value=\"False\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"ConnectType\" userName=\"Тип соединения\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Электроснабжение\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"ExistedLinks\" userName=\"Существующие соединения\" ctrlType=\"EditBox\" dataType=\"string\" value=\"\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Свойства\">\n        <prop sysName=\"SystemComboBox_layer\" userName=\"Слой\" ctrlType=\"SystemComboBox\" dataType=\"layer\" value=\"СПДС_КИПиА - заземление FE на схеме\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_lineweight\" userName=\"Вес линии\" ctrlType=\"SystemComboBox\" dataType=\"lineweight\" value=\"30\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_linetype\" userName=\"Тип линии\" ctrlType=\"SystemComboBox\" dataType=\"linetype\" value=\"JIS_02_0.7\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Автоматизация (АТХ)\">\n        <prop sysName=\"sysName3\" userName=\"Заземление\" ctrlType=\"ComboBox\" dataType=\"string\" value=\"FE\" depend=\"Double\" readonly=\"False\" fixed=\"True\">\n          <ListItems>\n            <item>FE</item>\n            <item>PE</item>\n            <item>FE*</item>\n            <item>PE*</item>\n          </ListItems>\n        </prop>\n      </group>\n      <Markers>\n        <Marker>46E73329B5036683</Marker>\n      </Markers>\n    </Template>\n  </Templates>\n</root>"
+  },
+  {
+   "counter": 2571,
+   "mcsuid": "5767424496987181845",
+   "object_class": 647,
+   "folder_id": 337,
+   "folder": "Заземление",
+   "name": "Обозначение FE/PE",
+   "changed": "2025-03-07",
+   "documents": [
+    "ObjectTemplate"
+   ],
+   "kind": "параметрический объект / McTable с формой"
+  },
+  {
+   "counter": 2593,
+   "mcsuid": "5543156173551227538",
+   "object_class": 647,
+   "folder_id": 344,
+   "folder": "Выноска материлала  + угловая спец.",
+   "name": "Выноска КИПиА на плпне v.2 (1 каб.)",
+   "changed": "2025-03-07",
+   "documents": [
+    "ObjectTemplate"
+   ],
+   "kind": "параметрический объект / McTable с формой"
+  },
+  {
+   "counter": 2592,
+   "mcsuid": "4949515417623469062",
+   "object_class": 601,
+   "folder_id": 344,
+   "folder": "Выноска материлала  + угловая спец.",
+   "name": "Таблица настройки угловых на плане",
+   "changed": "2025-03-07",
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "kind": "McTable (прототип таблицы-отчёта)"
+  },
+  {
+   "counter": 2591,
+   "mcsuid": "5263430860543857250",
+   "object_class": 601,
+   "folder_id": 344,
+   "folder": "Выноска материлала  + угловая спец.",
+   "name": "Угловая спецификация монтажных материалов (ver. 6)",
+   "changed": "2025-09-24",
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "kind": "McTable (прототип таблицы-отчёта)"
+  },
+  {
+   "counter": 2683,
+   "mcsuid": "5531094240969683340",
+   "object_class": 648,
+   "folder_id": 357,
+   "folder": "\u001f_Схемы внешних - старые версии",
+   "name": "КИПиА на схеме внешних (старый)",
+   "changed": "2025-03-07",
+   "documents": [
+    "Marker",
+    "CustomForm",
+    "Без корпуса - 6 клемм",
+    "Без корпуса - 5 клемм",
+    "Без корпуса - 4 клеммы",
+    "Без корпуса - 3 клеммы",
+    "Без корпуса - 2 клеммы",
+    "В корпусе - 6 клемм",
+    "В корпусе - 5 клемм",
+    "В корпусе - 4 клеммы",
+    "В корпусе - 3 клеммы",
+    "В корпусе - 2 клеммы",
+    "Трансмиттер 2 провода",
+    "Трансмиттер - 2 провода",
+    "DataStorage"
+   ],
+   "kind": "McUMarker"
+  },
+  {
+   "counter": 2687,
+   "mcsuid": "4813428912442156032",
+   "object_class": 648,
+   "folder_id": 357,
+   "folder": "\u001f_Схемы внешних - старые версии",
+   "name": "Маркер связи для схем внешних проводок",
+   "changed": "2025-03-07",
+   "documents": [
+    "Marker",
+    "CustomForm",
+    "DataStorage",
+    "Хороший",
+    "Нормальный"
+   ],
+   "kind": "McUMarker"
+  },
+  {
+   "counter": 2688,
+   "mcsuid": "5606796849281869854",
+   "object_class": 648,
+   "folder_id": 357,
+   "folder": "\u001f_Схемы внешних - старые версии",
+   "name": "Маркер связи для схем внешних проводок (маркер_версия)",
+   "changed": "2025-03-07",
+   "documents": [
+    "Marker",
+    "CustomForm",
+    "DataStorage",
+    "Хороший",
+    "Нормальный"
+   ],
+   "kind": "McUMarker"
+  },
+  {
+   "counter": 2684,
+   "mcsuid": "4926892184123249601",
+   "object_class": 601,
+   "folder_id": 357,
+   "folder": "\u001f_Схемы внешних - старые версии",
+   "name": "Угловая спецификация для схемы внешних",
+   "changed": "2025-03-07",
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "kind": "McTable (прототип таблицы-отчёта)"
+  },
+  {
+   "counter": 2685,
+   "mcsuid": "4829842146260990816",
+   "object_class": 601,
+   "folder_id": 357,
+   "folder": "\u001f_Схемы внешних - старые версии",
+   "name": "Угловая спецификация для схемы внешних (ver.2)",
+   "changed": "2025-03-07",
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "kind": "McTable (прототип таблицы-отчёта)"
+  },
+  {
+   "counter": 2686,
+   "mcsuid": "6235818812692995857",
+   "object_class": 601,
+   "folder_id": 357,
+   "folder": "\u001f_Схемы внешних - старые версии",
+   "name": "Угловая спецификация схем внешних",
+   "changed": "2025-03-07",
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "kind": "McTable (прототип таблицы-отчёта)"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "ok": true,
+ "value": {
+  "type": "Multicad.DataServices.Connection",
+  "base": "System.Object",
+  "signatures": [
+   ".ctor()",
+   "IsOpen : System.Boolean",
+   "Folder GetRoot(System.String path, System.Boolean createIfNotExist)",
+   "Folder GetRoot(System.String path)",
+   "Folder GetRoot()",
+   "ICollection`1 GetElements(Multicad.DataServices.ElementFilter filter)",
+   "Element ShowCreateElementDialog(System.IntPtr parentWindowHandle, System.String elementName, System.String folderName)",
+   "Element ShowCreateElementDialog(System.Windows.Forms.IWin32Window sender, System.String elementName, System.String folderName)",
+   "Element ShowCreateElementDialog(System.IntPtr parentWindowHandle)",
+   "Element ShowCreateElementDialog(System.Windows.Forms.IWin32Window sender)",
+   "Element ShowCreateElementDialog()",
+   "ICollection`1 ShowElementBrowseDialog(Multicad.DataServices.DialogOptions filter, System.Windows.Forms.IWin32Window sender)",
+   "ICollection`1 ShowElementBrowseDialog(Multicad.DataServices.DialogOptions filter, System.IntPtr parentWindowHandle)",
+   "ICollection`1 ShowElementBrowseDialog(Multicad.DataServices.ElementFilter filter, System.Windows.Forms.IWin32Window sender)",
+   "ICollection`1 ShowElementBrowseDialog(Multicad.DataServices.ElementFilter filter, System.IntPtr parentWindowHandle)",
+   "ICollection`1 ShowElementBrowseDialog(Multicad.DataServices.ElementFilter filter)",
+   "Folder ShowFolderBrowseDialog(System.String pathRoot, System.String SelectedFolderPath, System.Windows.Forms.IWin32Window sender)",
+   "Folder ShowFolderBrowseDialog(System.String pathRoot, System.Windows.Forms.IWin32Window sender)",
+   "Folder ShowFolderBrowseDialog(System.String pathRoot)",
+   "Element GetElement(System.Int64 elementID)",
+   "Folder GetFolder(System.Int32 id)",
+   "String GetFullPath(System.Int32 id)",
+   "UserRoleType GetUserRole()",
+   "Int32 GetUserID()",
+   "Void Dispose()"
+  ]
+ }
+}
