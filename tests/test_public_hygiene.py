@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+import os
 import re
 import unittest
 import zipfile
@@ -22,7 +23,12 @@ SKIP_PARTS = {"upstream", "vendor", ".git", "__pycache__", "runtime"}
 
 
 def relative_parts(path: Path) -> tuple[str, ...]:
-    return path.resolve().relative_to(ROOT.resolve()).parts
+    resolved = path.resolve()
+    root = ROOT.resolve()
+    try:
+        return resolved.relative_to(root).parts
+    except ValueError:
+        return Path(os.path.relpath(resolved, root)).parts
 
 
 class PublicHygieneTest(unittest.TestCase):

@@ -173,11 +173,15 @@ def target_exists(source: Path, target: str, root: Path) -> bool:
     return any(candidate.exists() for candidate in candidate_paths(source, target, root))
 
 
+def repo_relative(path: Path, root: Path) -> str:
+    return str(path.resolve().relative_to(Path(root).resolve())).replace("\\", "/")
+
+
 def check_markdown_file(path: Path, root: Path) -> tuple[list[dict], list[dict]]:
     failures = []
     advisories = []
     text = path.read_text(encoding="utf-8", errors="replace")
-    rel = str(path.relative_to(root)).replace("\\", "/")
+    rel = repo_relative(path, root)
     for lineno, line in enumerate(text.splitlines(), start=1):
         for match in MD_LINK.finditer(line):
             href = match.group(1).strip()
@@ -245,6 +249,7 @@ def check_markdown_file(path: Path, root: Path) -> tuple[list[dict], list[dict]]
 
 
 def run_check(root: Path) -> dict:
+    root = Path(root).resolve()
     failures = []
     advisories = []
     files = owned_markdown(root)

@@ -73,6 +73,14 @@ class CheckProductDocsTest(unittest.TestCase):
             report = run_check(root)
             self.assertEqual(report["failures"], [])
 
+    def test_unresolved_temp_root_matches_resolved_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "README.md").write_text("[нет](missing.md)\n", encoding="utf-8")
+            report = run_check(root)
+            self.assertEqual(report["files"], 1)
+            self.assertEqual(report["failures"][0]["file"], "README.md")
+
     def test_checkout_under_runtime_directory_is_scanned(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "runtime" / "toolkit"
