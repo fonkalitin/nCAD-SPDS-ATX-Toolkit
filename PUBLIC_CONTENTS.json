@@ -81,7 +81,7 @@
     },
     {
       "path": ".github/workflows/tests.yml",
-      "sha256": "3aafe99cda7ab5d24ba01b48370f00fff91dddc012a453d409ca7f21b7b05433",
+      "sha256": "ef5ac4f38b2ab8087f803c866c99c74f2a8a92daecd322dcd9b3984cc33d16ff",
       "origin": "authored_product_content"
     },
     {
@@ -11197,6 +11197,11 @@
     {
       "path": "tools/probe_table_routes.py",
       "sha256": "dbf0fed7352190785b6fa0931dd159a2e630372db9c788e363991a9870463071",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/run_ci_tests.py",
+      "sha256": "781ccf6e7dde59c412df431ad6bd85c9019f5c2e5a530aeb885cea74de6b1251",
       "origin": "authored_product_content"
     },
     {
