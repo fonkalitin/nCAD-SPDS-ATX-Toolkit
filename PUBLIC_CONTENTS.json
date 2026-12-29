@@ -21,7 +21,7 @@
     },
     {
       "path": ".cursor/skills/atx-rd-kit-review/SKILL.md",
-      "sha256": "50decf7657adaf761cd2b5f7a66a27cbb18d4b9643356d5696aa8c7bdb9015fe",
+      "sha256": "dd8c3351e3b2beacca2458fc9fb03c71dc78632e860cbe91a34c2b42143bdfd0",
       "origin": "authored_product_content"
     },
     {
@@ -51,12 +51,12 @@
     },
     {
       "path": ".cursor/skills/plan-to-3d/SKILL.md",
-      "sha256": "8cf413a4b88820344fc74cf35358e66cdd75c4f92787e873fea5d72973d4cfb0",
+      "sha256": "f281ba460f3e7c4b6ee1e9676b4af720f66d4060c9caca21f97731012a15d8f4",
       "origin": "authored_product_content"
     },
     {
       "path": ".cursor/skills/sketch-to-dwg/SKILL.md",
-      "sha256": "1f7723a5a53cf460d53a6222dbaa3c22ba95cc955419e9675ff72cb388ca66fa",
+      "sha256": "b80b735a0ce1b03dd8524aa1e0e619cfad0bed01ede02ab4a26e34e4f26231c4",
       "origin": "authored_product_content"
     },
     {
@@ -76,12 +76,12 @@
     },
     {
       "path": ".cursor/skills/svp-wiring-scheme/SKILL.md",
-      "sha256": "74896b7364817cf00e6a6fe89c2fd724cb16393f5371443d208847ffeae7048b",
+      "sha256": "cffea3f73286348d853c873c9b57ecb87cc3dae7434a18c56f6e3777edf79090",
       "origin": "authored_product_content"
     },
     {
       "path": ".github/workflows/tests.yml",
-      "sha256": "bf30172ff7ee4ff2bf52c86c13b9f66f34273706aca208ea1eaa190cd58e75f6",
+      "sha256": "be022351df87107f02e1e5c7ec43afbcc5219aadf65addfa92658af609801cf4",
       "origin": "authored_product_content"
     },
     {
@@ -91,12 +91,12 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "b1e9d36a08584e94c8d13eaee4b04d094cffb3abdec1d95fb02c396bf4367f08",
+      "sha256": "b80fcb9b883e606daadfb928894c0a111d1e71c1bc2ec346ff960fd213caff4d",
       "origin": "authored_product_content"
     },
     {
       "path": "FIRST_START.md",
-      "sha256": "ac50b1c0d3d81374627e9a227d7dd8d8d9e8dde0151c3f0232a987b05e6ea27e",
+      "sha256": "be76272b6c3f940c6ac2c62f14298e40809c60ab401084c04a4f36a0d78035f9",
       "origin": "authored_product_content"
     },
     {
@@ -106,7 +106,7 @@
     },
     {
       "path": "NANOCAD_PREREQUISITES.md",
-      "sha256": "9f79ea2376f793841a1acab99b1214fae65ffadfe5129d105797455338040a3d",
+      "sha256": "14e70c67950d2e525a1d5455f3ae87f7694f754d14e603a9cb71c4d33f2ab583",
       "origin": "authored_product_content"
     },
     {
@@ -121,7 +121,7 @@
     },
     {
       "path": "PRPR_APISTART_NC/README.md",
-      "sha256": "9b0c956afa0dfdb9982df2d9c9a90b18b9c9d0b66389edf44b194b6d3302aa7e",
+      "sha256": "3676fcbb8a5edc92b5b62ff21774cd76e71fad4e38de79344b6baaf073026224",
       "origin": "authored_product_content"
     },
     {
@@ -316,7 +316,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "557f1a9c483954b30bbbcc1d0c6262dba3687741485a9515331a7d03c33cce3c",
+      "sha256": "55a55bb2695f6d2a8c0029cc3b12ca70322100111763644c97cf6657180291b6",
       "origin": "authored_product_content"
     },
     {
@@ -331,12 +331,12 @@
     },
     {
       "path": "docs/39_ATX_EXTERNAL_WIRING_CANON.md",
-      "sha256": "da7219c0027b14813e4401e074e304774eff504c26c86bedcd5c26fa999868d4",
+      "sha256": "97c64d2f8f0a9a0c5015725817b81e04c359a11de65598bc3ce6376d250156f3",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/40_ATX_DATASET_STRUCTURE.md",
-      "sha256": "1913d1059847e4643f9db2adf0c95bd8eb5127ed821a0aa823ff32948c6b5b20",
+      "sha256": "a41bfdbd51f709c35bc20ad62db976d37d1509a2d3f144eeb00a9c98dbb8c95e",
       "origin": "authored_product_content"
     },
     {
@@ -346,22 +346,37 @@
     },
     {
       "path": "docs/AGENT_SYSTEM.md",
-      "sha256": "0a1c9943b4046853f6557f487d7915463d0c843591595e408a3b6c78cba76383",
+      "sha256": "bac65770ad50ec107a75999a9ea46dceb83f0f79ef814e9ccfd8498e4018c1dd",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "799f77b234fb6386689baf20476476f17ec30ef086074e98500d5463b688d609",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/ARCHITECTURE_STATUS.md",
-      "sha256": "5a0024becca3e95cfd8788176991c35107846e249c252f36ba34d08ec4d1170f",
+      "sha256": "1a9f3fb1897b5d92efb24d1b23768291c663508b78f619e67c1bdff088d010e8",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/CAPABILITIES.md",
-      "sha256": "3ef592b08cd3bb617aa0b0486e02d2f4ef3cdb5bb4bee05027b33b938ec8d3db",
+      "sha256": "2426b399f8455a75bb4eefa1164df88af7d194c2a77985ccec2a8cf3b69104a7",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "docs/DATA_CONTRACT.md",
+      "sha256": "1fe50cbf363a9b3787add1222aa8376c3ecc2574454646321723ab7b3268aeec",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/DATA_HYGIENE.md",
       "sha256": "4821443715c459c82f217834b23e8f1bbbd2bce6fd2d9449a152f7fc29740b29",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "sha256": "c2bc9f46546f17725eda0675a91c1c2af2c920b37993f8cefa6c231804c72fb1",
       "origin": "authored_product_content"
     },
     {
@@ -371,67 +386,72 @@
     },
     {
       "path": "docs/NATIVE_HOST_MCP.md",
-      "sha256": "c46af3217c93a71ae931874435c87e59623b6cd3b8f7db566c0b6ce269ccb252",
+      "sha256": "2d1d3e5b3f7d15d506d0fa390ac97a553a9411b0dab9e10bc156bcb160a8ea93",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/PUBLIC_RELEASE_AUDIT.md",
-      "sha256": "d3a95e1d6b02b94f2c73a4becc7c3d72610862737705756f5b2160e8559be7d7",
+      "sha256": "e4779393595ae8e280bb5ebd393e12d79d754bb7bf2185d81b26353f06f01b6c",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/PUBLIC_STATUS.md",
-      "sha256": "72a4fc6127405dfc0b48270299a7d780751dfd7373a389573e0f79b27e47a119",
+      "sha256": "b8b3329a77916a0d07a2070e0ece93f2bcacc9f64d99f225cdc0cd5ab774f5d9",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/SESSION_ANON_REFERENCE_HANDOFF.md",
-      "sha256": "3ef53a8b439a8e33b4e3e67df4591acde4e96502f44ff7be774d200e7043b8fd",
+      "sha256": "8eb1af70e326cdc996f5360ece100fbebd03305bb16ff6d801351ab101c9c217",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/SESSION_ATX_PROJECTING_TREATISE_HANDOFF.md",
-      "sha256": "70853fd99e24adf15f417df8047b3e21ac343677ae9924a46af95983298110da",
+      "sha256": "ed84db62ec0c39e94e841ec929c0453711dff5a8841de318cc7bcbfef8a1eb8b",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/SESSION_ATX_WIRING_HANDOFF.md",
-      "sha256": "76d140b2d355a51793f6fb008c909898aaef979a30c0893e159507f48bd68f9e",
+      "sha256": "ba9c782d79ef8ed8fe5f44bbb8df93e247f6b4f9c3bf4b324e1e412a367f0e79",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/SESSION_HANDOFF.md",
-      "sha256": "f66ae069d5a1861965b7cce00075489df398734cd5da74657050b9ef4f6930ef",
+      "sha256": "83d4a7b713d7a297ac0b796acde961e7735ae0134539606b86454677b66e9320",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "docs/SPDS_TEMPLATE_MANIFEST.md",
+      "sha256": "72edec1729dd620de24e57294c009ea6a34144af6e3cc8f004068ab5c94c256d",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/review-2026-12-28/ATX_AUDIT.md",
-      "sha256": "2992a97db2451b5f42d5387c094889334419e965ab915990f5ad1cdc299691b3",
+      "sha256": "398e957484fdad1ea559db7fc4940c927b9c39b2ea7842a6cc906369001533cc",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/review-2026-12-28/CHECKPOINT.md",
-      "sha256": "ba4ad07cbbc960f654fc2b9939d5c4e70f1eefd57608b91eb2b2f6d572615284",
+      "sha256": "23e4a39aa37f16575e528f5a5b4ab7035852fcba6c9cbfc61200402d14999f9c",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/review-2026-12-28/DATA_SVP_AUDIT.md",
-      "sha256": "b7446d48d89c280a7cb807226c713f29076869be930bc841d43ca979d6df1bc8",
+      "sha256": "62b385b2515c6e70aa1c56e84f680ee36fc11102372ce5eda4cba73f981900ad",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/review-2026-12-28/MCP_AUDIT.md",
-      "sha256": "a7b12fbdb0833fee9809f8d002bf7b319f67d448744c8c60e46a68ff78bb1742",
+      "sha256": "4ab399a31bdc7f2881521c5022ea95f0a9ffa17b889994afffdc49279489cdab",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/review-2026-12-28/REPOSITORIES.md",
-      "sha256": "bcb9abb402ecf644fd826c76af2655727084eb8803714fbba6144db52fb21f26",
+      "sha256": "f50aafdfc8858a56460eb0e21b9603fa47fbba110054d91f01cacbb4ddbb4bd2",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/review-2026-12-28/ROADMAP.md",
-      "sha256": "f96373971e76f46d39429668f182ab652bed2d2f76e7b0c0b4e6803e3c7cbb45",
+      "sha256": "01e805218cc9bc198733a2bdb8e36928ba941c2daa2d4424fe4f41c63c490a68",
       "origin": "authored_product_content"
     },
     {
@@ -1001,7 +1021,7 @@
     },
     {
       "path": "examples/prompts/01-generate-svp.md",
-      "sha256": "8452c65668f683d048be2292df6d9affe1ba4672999358d84a325612974fb161",
+      "sha256": "312a061b595d855af451328ce134a6090860ee385d2383e70d53e435ac4c98f4",
       "origin": "authored_product_content"
     },
     {
@@ -1011,17 +1031,17 @@
     },
     {
       "path": "examples/prompts/03-highlight-dwg-errors.md",
-      "sha256": "deeda002a013a32a12ee36871c415c749f1b6e37d915d49be8fa906925d2a25b",
+      "sha256": "034c3bea70b8e2cf82e6ef9e6446d5a94c8ccae2c807dfaa7ab19a482c0c99c7",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/prompts/04-review-atx-kit.md",
-      "sha256": "6b810f41f0c388cec1993d8efe4f0463bb08acc59a0a9b41efa0578043da6c97",
+      "sha256": "8d25726586883ae6e06b96c7f766abd1553ada9e86ccc0567fef8e53848b9213",
       "origin": "authored_product_content"
     },
     {
       "path": "examples/prompts/README.md",
-      "sha256": "03a532a99d94324380167940986bbdd8d5403bdca3c0e9398e79e87eabfe2cb0",
+      "sha256": "1e3692369e6466527be07a770106f461d413c21e69c3e9e18ac57edccd49d970",
       "origin": "authored_product_content"
     },
     {
@@ -1465,23 +1485,28 @@
       "origin": "authored_product_content"
     },
     {
-      "path": "knowledge/atx-wiring/README.md",
-      "sha256": "315545f03acc6e2711d35b04ce490542264b281fc465f48d62c9688c5bfc5a2e",
+      "path": "knowledge/README.md",
+      "sha256": "4ad33f6a6918c4d90e043552371729ec20cc0947c960427e20c36f9c63311ccd",
       "origin": "authored_knowledge"
     },
     {
-      "path": "knowledge/atx-wiring/deepseek_xml_20261225_8b5b0d.xml",
-      "sha256": "1ed8322280a30e304b06fcb3461e519ab1ff313e1185b91f8cdc8b680003f269",
+      "path": "knowledge/atx-wiring/README.md",
+      "sha256": "f580bc5cf447752369fd6b08ac5eac2bb33989bfde58609594a5164d6a9b7891",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/COVERAGE.md",
+      "sha256": "db3316262f0289b150640278fdf5e06d62195905eb273889447f2f3ff2ac99ff",
       "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/PROMPT_SVP_FROM_SOURCE.md",
-      "sha256": "146d49ac1984839d6b1c9822c79dc983cced8f37f01f50304fe1f8c7b895faa3",
+      "sha256": "ae1c0eebe43119e4907fcec4b457a403113fe90d3312af52c45edba020883deb",
       "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/START_HERE.md",
-      "sha256": "e46b913d9ec6f77d73548115db6752638bcd7abe4e744a4f69a1323730e358b2",
+      "sha256": "a2ca656b397e3f85efc16c4691f25b018822eb67e6e158ae1e2c0e8783fa8926",
       "origin": "authored_knowledge"
     },
     {
@@ -1571,7 +1596,7 @@
     },
     {
       "path": "knowledge/atx/docs/203_ACCEPTED_BASELINE_AND_TEST_MATRIX_2026-12-22.md",
-      "sha256": "15e8a330d9124f87ba0e50e84888f9439e3512804fdbd833d45d943c2efd876a",
+      "sha256": "95c7a577a9dae8c75ee5d86f4792568078979721f0ca3f0505c54acd1eae2cd9",
       "origin": "authored_knowledge"
     },
     {
@@ -1581,22 +1606,22 @@
     },
     {
       "path": "knowledge/atx/docs/205_SVP_USER_CORRECTIONS_ETALON.md",
-      "sha256": "9e537510badc436a877f5a72ea0a221d7798cd74b5d138bf4d6ec45cb61626ab",
+      "sha256": "4a29523e2ece3349850b03f800a4ee1e14f5cf7e96051f23ca900855e9f95d20",
       "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/docs/206_SVP_NATIVE_SPDS_LINKS.md",
-      "sha256": "fbf0307194bd71a57567422b6852913903f6dfcbb49157991cbe74fe3dbef8eb",
+      "sha256": "7b2b5da6494f00685b482e210ccda2db8cddd94c6baec002c569c6b0da76ef06",
       "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/docs/207_SPDS_DB_SVP_TEMPLATES.md",
-      "sha256": "d8d5408259aff1f2c3d359f7827c4f00a04d8a7eb2689a448808fb8618b73a28",
+      "sha256": "104627eb3b9890e0c7b406983292bd06c50ea05ff80ccad3057fccefdd5e8530",
       "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/docs/208_SVP_NATIVE_PROBE.md",
-      "sha256": "878d7b98b05cd9d2e3c0e63740b6fd152db2d789207365bed202df2d9db209da",
+      "sha256": "40f4970a376b4dc69b0f99a32f201c5045e8cb548ce857e9513469659ea08abf",
       "origin": "authored_knowledge"
     },
     {
@@ -1606,7 +1631,7 @@
     },
     {
       "path": "knowledge/atx/docs/210_SVP_FROM_MINIMAL_SOURCE.md",
-      "sha256": "8b34746d69ff0f0de550dd368e7a19829d273048bb83034974a6d1737d208c7f",
+      "sha256": "8b58ec95827485b577f061b72ebf954df28a9193e932b6a36811902d3010953d",
       "origin": "authored_knowledge"
     },
     {
@@ -1635,8 +1660,23 @@
       "origin": "authored_knowledge"
     },
     {
+      "path": "knowledge/atx/docs/215_ATX_WIRING_GENERATION_CANON.md",
+      "sha256": "23f8a6342fe3d26db543687d3e788b5264579ba504b2bd865530285620be5a25",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/docs/216_ATX_DOCUMENT_MODEL.md",
+      "sha256": "1ee4a9e127a15d86ca0673450fa61d3910ac65126df6d7aa0eb3df2bed845349",
+      "origin": "authored_knowledge"
+    },
+    {
       "path": "knowledge/atx/docs/ATX_MODEL_SOURCE_CROSSWALK.md",
-      "sha256": "9643f66403ac87d6b7fcbcedc0008529ffe32221c1737b2a7fa1758eceb4c2db",
+      "sha256": "34a609a99002514cc19351cdf5a1aae7a995f2da665353cc11ed3b7bc22095c1",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/docs/ATX_ONTOLOGY_7_3_CHECKPOINT.md",
+      "sha256": "601638e69485f325e0a95cba0c3aba8598655ceddcc871dc16f564b9dd6fc975",
       "origin": "authored_knowledge"
     },
     {
@@ -1891,22 +1931,22 @@
     },
     {
       "path": "knowledge/atx/expert-kb/IMPLEMENTATION.md",
-      "sha256": "e2ed2b98819030be163668783d91de35db17045bff8fb5eccf551ef1fd094201",
+      "sha256": "3d597963c7a90d56dac640ed58021c9da39d8414f2c48a52b03d602765f3fb85",
       "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/expert-kb/QUESTIONNAIRE_GUIDE.md",
-      "sha256": "7f70e1b2693e62a8a514d0a0c4fb880261837fc8097e787ba309ac75a6865f74",
+      "sha256": "23abb8a078ba9b394ef4015dff23325f50680e16644b563092da9b28bb04018a",
       "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/expert-kb/README.md",
-      "sha256": "9d3a9e9c9b81fb7e22fd5a31cc1e7eef3b6649fac9111504c564cf1c1366a294",
+      "sha256": "b0712f12e1f8b933ce5fd674fe63f49555ea7717a4c7bb3fd6038cfafcab5c47",
       "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/expert-kb/SOURCES_REVIEW.md",
-      "sha256": "1b80014987ec450f2adeb4de388322d43e047ec6cb64ddd9bbcfdd1b6cac354e",
+      "sha256": "0147ca2709ee5d8fe3770015685c69c4230bc1f7433b41e0b4a39890d1f94fa3",
       "origin": "authored_knowledge"
     },
     {
@@ -1966,7 +2006,12 @@
     },
     {
       "path": "knowledge/atx/model/ontology-7.3/README.md",
-      "sha256": "90b2005722b6e16e3ac087741fa066bbce1fd0dc556ca760e57a7036b624205a",
+      "sha256": "311c3a7823f242d486e2161c918abd969e99f03daf3f5de113c37176aaceb606",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/atx/nmd/REGISTRY.md",
+      "sha256": "91ea6f7592a661acb8b7c5d1c293ed558389104430d6470107bbb490d08a3b4a",
       "origin": "authored_knowledge"
     },
     {
@@ -1976,7 +2021,7 @@
     },
     {
       "path": "knowledge/atx/reference/external-wiring-v1/README.md",
-      "sha256": "ccb2eef1e310f7f9bfc712bb63b160ffb5b05ecdd0af1714e8464d34d868f5de",
+      "sha256": "4ace78727cfe2069679266c71e3d3f1d001bd613823a242b7e620031a7536711",
       "origin": "authored_knowledge"
     },
     {
@@ -1990,8 +2035,13 @@
       "origin": "authored_knowledge"
     },
     {
+      "path": "knowledge/atx/templates/CATALOG.md",
+      "sha256": "fbec5b8eced5c046eaf556958832f4c16f20ecdd212e2e247d466b4dcd4ca3ad",
+      "origin": "authored_knowledge"
+    },
+    {
       "path": "knowledge/atx/templates/README.md",
-      "sha256": "7a238f8797603895037f6ed54a999a9f6e4a9e13d6c152525a40c96f05d7fb72",
+      "sha256": "142ee7cc8b9134eb9cf457fe2d51ff181fdc2fbe26bf57133ccf48a598d166d4",
       "origin": "authored_knowledge"
     },
     {
@@ -2006,12 +2056,12 @@
     },
     {
       "path": "knowledge/atx/textbook/README.md",
-      "sha256": "9b54caccb903aedcb6b522a47bc0ab3e595897a76fbc9c055d4d45a1efc6c797",
+      "sha256": "eefece1121c3f0149082675629101e06d51269504b34deaf74021cdd9dfcd3ec",
       "origin": "authored_knowledge"
     },
     {
       "path": "knowledge/atx/textbook/atx_agent_textbook.json",
-      "sha256": "93388f9267ef5e08baba7e8daa83adba0cd4cf0a8ef936e16df06feb6a2888fa",
+      "sha256": "5d6ce44beff8ef5847e4003439ade5f9f9a95e67382faa91cc1e995d7280cc14",
       "origin": "authored_knowledge"
     },
     {
@@ -2022,6 +2072,361 @@
     {
       "path": "knowledge/mcp/README.md",
       "sha256": "5c631591e726605414ce7b9d5d649fcc4ed1d3cc08103193be7b63f58805ec47",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/00_PLATFORM.md",
+      "sha256": "69a329f98f47fc32cc10dd897cf241e91ef4db9e1fa09388f1743a6afb400238",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/01_MCDI_OBJECTS.md",
+      "sha256": "aa0a0f7af9bcbf2f4de637ce0539f9f92e3320f4a738fe94582e44751da3ba1b",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/02_TABLES_MARKERS_UI.md",
+      "sha256": "8cc2b33aa9ea48f819c7b6e0f75631218f7680d84fbfe81f6d3bdedcb6b54260",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/03_ENTITIES_FORMATS_GROUPS.md",
+      "sha256": "cca00228c128c1083903606c754a2c04fe76b2bab12f836232c5d31dd63ad605",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/04_ELEMENT_DB_TABLES.md",
+      "sha256": "c962515da412edf68a00dc4b314d1fc9cf752cd2e2d655fa6b0a5de5117d3d21",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/05_MARKER_AUTOCALC.md",
+      "sha256": "cc071625e5e35db9b9094ca905bab268e62033b7c4091cf24e986a7ca5d83a76",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/06_MCTABLE_FORMULAS_GROUPING.md",
+      "sha256": "761c3182801de155515e8067be5186d4939d318754b1415855f36b415dca9152",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/07_NATIVE_FORMS.md",
+      "sha256": "a795437e536c8eee0a159c22a168336ec930c22a51a7c658c44f96b93f596054",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/08_CALLOUT_SHELF.md",
+      "sha256": "f61dbde0f5f0a2fa5a76ba26ef39468c66344c82155af19b5bd0922f164ac015",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/09_CALLOUT_UI.md",
+      "sha256": "b52859cb08bf03e7202e1b6dbfcdffe06432fbedf83f08c5f9ef7f6154c76428",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/10_LEGACY_MARKER_REWRITE.md",
+      "sha256": "2096f7e4c6b2ece8ab3aca620b7a2e36e73ae90c1eba654f653bf31efecd8b6b",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/11_MARKER_FULL_READ.md",
+      "sha256": "03e82814c5789006d21c923c4d1d2422c23953848b49bf7fe529a1a0d1b49eb1",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/12_FORM_LISTS_SELECTINCACHE.md",
+      "sha256": "524acc3ae6cd5fae04736932ee42aafe469a8c34bbcc78417bdbe0e6542c0d59",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/13_INSERT_LEADER.md",
+      "sha256": "d73918c96aeddc4189e548a64db3503ebfe25ec4db524640fed7468a5ea22f52",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/14_INDEX_AUTONUMBERING.md",
+      "sha256": "63bd92ea6a94fc826afbd4d806d008b49b70927e1b35db4145d5ab25c7c1963e",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/15_NATIVE_REPORT_TABLE.md",
+      "sha256": "83b4e2ff0ec449cf311c3d981db465671ba2a0ebbb2775902f3ec75f8aa5c9cf",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/16_CALLOUT_SHELF_SKILL.md",
+      "sha256": "99374753f3543e35bac9c43f68c8aaf43b815ede8c48af769f787404ebc2cf9f",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/17_INSERT_LEADER_SKILL.md",
+      "sha256": "02e182d30a743ebfd6c6b5b610130535a8300b78ff52deadf74d5c0141474784",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/18_SLOT_RENUMBER.md",
+      "sha256": "10ba0c34bd500af439611485233854676ed239b99882b0f6e3ce97c2e25bfb89",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/19_TABLEEDIT_CATALOG.md",
+      "sha256": "e9f0b3976351097ea42ce156ae59cba80feaf9c0c6a2a16a7f5a581055c8d43b",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/20_FORM_LISTS.md",
+      "sha256": "2ca9b2a8f701548447850cc9bc4f9b2cb36bdf92dbb1233368c2a8db4b4da6d7",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/21_MARKER_FIELDS_FORMULAS.md",
+      "sha256": "40b6f6bdb092693914937eb60a612939df2de012ab01df931749307d76301de8",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/22_FORM_CODEC.md",
+      "sha256": "8e5827fda13ccdf4147322ebe23bc78ae8b81687c07faa9c8b4959a12a421f47",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/23_FORM_HANDLER_BINDING.md",
+      "sha256": "32d5448802493be837d674278a734d9edce790e59e743fe4160b469847391bd2",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/24_DYNAMIC_FORM_ROWS.md",
+      "sha256": "07af94503941447ee0a9f40a9503c6336b509338485fe63faa6952f2e153a9b5",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/25_MARKER_FORM_CLONE.md",
+      "sha256": "ac3c6cbb2e3865c1b142bfba70cae0b53cd1816af73d422c321ba64b0eae78c7",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/26_PAIR_ACCEPTANCE.md",
+      "sha256": "f34d936f24697023be2b8d58974aeddf186de773ca474afa0a007abfff85e4b1",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/27_PLATFORM_API.md",
+      "sha256": "47540b8aafdfc5fb140e76e62b9e5a462ea6385927c4291e7c8ec34011f3c628",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/28_MULTICAD_NET_PLUGIN.md",
+      "sha256": "18581d92cf7ad40e4722e8d03e3a0f4668f4ff957fd6c84a4b65af652f08c715",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/29_DRAWING_OBJECTS.md",
+      "sha256": "09f43f0d490b2a0e2c3e1805d4c277a516ab35569c455d87b870e084c15571ec",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/30_CUSTOMENTITY.md",
+      "sha256": "b24da93ca4eb6e5add29821728a13cb969663f85e3e3806f3595eb0566c190d3",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/31_NATIVE_FORMS_PLAYBOOK.md",
+      "sha256": "ec65f01abb9156dfab74a2b7c1cf86a99faaec0e904f428e1499dd546bb985d7",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/32_OBJECT_EDITOR.md",
+      "sha256": "488649025ba5c17ef371d286b3e41d6e665b6e8ce8a860b06e703da1a796a1fb",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/33_MCP_HOST.md",
+      "sha256": "f11761ce30df7661dce1d3307961db955c115c97536b87dd0b2c2ebe9d1720ac",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/34_NATIVE_RECOVERY.md",
+      "sha256": "206247b061641c4f46e4daf499a2972131e3ddfbbfcc7a7b6e2737dab033d9ef",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/36_MCTABLE_HELP_TOPICS.md",
+      "sha256": "b2f04b06b7b1d9b2575d03aa12bd15d69e639003fd572e8bdbbe695ebdcc2b61",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/37_DATABASE_TEMPLATE_POLICY.md",
+      "sha256": "449404293a5d9bfaa7aac828ff59e5342ce6e04705289d063cf1033876fbf506",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/38_NATIVE_OBJECT_WORKFLOW.md",
+      "sha256": "db8c5cd05819c6958586d6ab62cf141ff554067ebea36396007682497b7713af",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/README.md",
+      "sha256": "896e63aa3adc4cbd4ac9fd84035b6f464eb367bfdb7b40634ae231edcded1ebf",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/01_PluginEntry_IExtensionApplication.cs",
+      "sha256": "3ae84c6b2643ed85f08da59e14ede09c5dd2e400814659ca4ad26c48337c38a8",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/02_CommandMethod_Registration.cs",
+      "sha256": "e21db673f05362d0d10518157248bc0fa1f289ef4fb3dcbb6c827b71008a7a38",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/03_GlobalEvents_Subscription.cs",
+      "sha256": "f93492ec27932c76f13f5261cf8388131530b12737a3039db92c8ef0c14eb4de",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/04_Selection_ObjectFilter.cs",
+      "sha256": "a63ec76af189cc3d8e9cc993ecab915d971997d61f52f5bc14edc2d8dca0bb54",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/05_ParamObj_ExValue_Operations.cs",
+      "sha256": "76de37d936c218967af77aa2b3bdc698bf19f391cf708b9f62a0ace7692a17ea",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/06_McTable_Operations.cs",
+      "sha256": "844b664fe6056287bb65fc0d1ae2764f2611a467e8b45a9f6d6d1cf932d43c23",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/07_MCDI_Database_Import.cs",
+      "sha256": "27fc89e44185d3f37c06f0ebd9e7fa7bca64d89e2bdf1fa557bb6c9e82567e85",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/08_McUMarker_Operations.cs",
+      "sha256": "f9fecf412951d69ed5d7e1d9a5da5276dd098dc82c832fc000529df398eed212",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/09_CustomEntity_Skeleton.cs",
+      "sha256": "520ae994d19c6c70eca7ae36e4ca6e0f55bfce8d9058c814ab26b23ae0aabd21",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/10_WPF_UI_NanoCadChild.cs",
+      "sha256": "63889131419713cf2eb315e8ef04c13709f77c911550a5267155eba4e1cea123",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/11_ObjectTraversal_ReferenceItems.cs",
+      "sha256": "81fe6e177925fa94c214aec65a7a09f802f1d3159a9d6fd19a32a55022a28d17",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/12_GSMarker_Constants.cs",
+      "sha256": "5b4f9802f294a409ca710df2e4aab848416d1e7af32174842923d7db9042766f",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/13_DocumentCustomProperties.cs",
+      "sha256": "e25e8840ada24a03db9745239991876f1f971847fe7af15aaa95d92ef28dc06f",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/14_Highlight_Selection_Helper.cs",
+      "sha256": "19ee322fd2682290c1ebb8cfeb1b7cc50bc22e82a639c584d3db80b77da2016b",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/15_McFormat_PlotOperations.cs",
+      "sha256": "079d48465d85c556967d6d607d81ed28dd375a98880294a17f0ba5a5560e1340",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/16_PluginExceptionHandling.cs",
+      "sha256": "33c3cd714273b26516ce8f2c22d473fbd6d1932fe768a0dad481de1b51095cfb",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/17_AttributeMapping_ConfigDriven.cs",
+      "sha256": "690d8c356a1f0268fa8b96cf8d0a8806bcf668a73d3cf6a82ca9e25c26c9902d",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/18_ParObjResolver_Pattern.cs",
+      "sha256": "53b2719732c38c33aecb96c5f5af65b7b87e54b3426e4fc8da9f1b8dd4217d9e",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/19_McUMarker_FeedBackLink.cs",
+      "sha256": "8f74ee1f6007f3ed92d78e7810f75d788c05013e4a869d656aacaf2032340ade",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/20_MarkerPropertyReference_RtfLink.cs",
+      "sha256": "0503313fe08710fdb8b1eeea7af0a88a3b5f2ca9a6549cb167bb1bed0ea7910a",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/21_MarkerBidirectionalPair_Scenario.cs",
+      "sha256": "49a751c3db0c31262cd38c3e8170397e1208b2fede6091cd7ca681a7bcee778f",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/22_McFormat_SpdsOperations.cs",
+      "sha256": "83fcc52cdb50c3ef087222cacaf0a666a7640e4125129eaad30e78042207b4e7",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/23_McParametricObject_Operations.cs",
+      "sha256": "4278b3205cdfedeae752f56edaea8689249ec7214be41193986eecfcd71cfff5",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/24_McGroup_SpdsOperations.cs",
+      "sha256": "aebf0a97208d7641864af7e2201fa16f916a213d5409a680b1bd26799edea467",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/README.md",
+      "sha256": "dcfae77db94311a5a27be05bba3042b3f0150f4fa71ecbcbd55a08ac43323efb",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/csproj/PluginTemplate.csproj",
+      "sha256": "d39857bcf1eef2204bd4f1d83581613a2eb129e2cb8535b604ed7b24bef92e0f",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/custom_properties/CustomProperties_Serialization_Pattern.cs",
+      "sha256": "5948316782a676cf49fb6adbc40acbcd321ccb194cac334a4bf5361a32fed75f",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/custom_properties/DocumentCustomProperties_Pool.cs",
+      "sha256": "0e27233f73ca6221d823a005afd48b0ddf2652e98e78bce5721ebdfd2e7f7fd9",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/custom_properties/SheetAndBlockCustomProperties.cs",
+      "sha256": "dc15b8fccc26613a9830da9f0493bb5fdfc75108606493cf3c8f66359b380817",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/mcs/MCDI_Insert_Leader_Rubberband.header.snippet.mcs",
+      "sha256": "44649070bb446bf125e44c44e4a4fff13090b0f2e55002f20f83f0e95e35e278",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/mcs/MCDI_PIDR_Object_Starter.graphics.mcs",
+      "sha256": "e826b02863368204289c81c376cbe8db098c15b858428aa15c262e8f53bef297",
+      "origin": "authored_knowledge"
+    },
+    {
+      "path": "knowledge/spds/templates/mcs/MCDI_PIDR_Object_Starter.object.mcs",
+      "sha256": "1a1743ba6e4ddfe6eb2c92384e473b87532f152dd211a0a201faec8433ae1f36",
       "origin": "authored_knowledge"
     },
     {
@@ -2040,18 +2445,23 @@
       "origin": "authored_product_content"
     },
     {
+      "path": "schemas/spds-template-manifest.schema.json",
+      "sha256": "59589225ce8bb08a95ff824562ba7ca9319814d4e27dcb534397c4804a7ee7cb",
+      "origin": "authored_product_content"
+    },
+    {
       "path": "setup.ps1",
       "sha256": "ba0cc507eb446ec0a1d38aa79aa9f6ba65f540be58787db7240c7a1ec8f7e3e3",
       "origin": "authored_product_content"
     },
     {
       "path": "skills/README.md",
-      "sha256": "db76eff868151d12c0f9c0107cacd1056d35660bdd2938746770a2e4d0d3cc1e",
+      "sha256": "b1231da1ee894c2723e308bae08df42e8d7a52c61d0df076bfd4a8314b43f46e",
       "origin": "authored_skill"
     },
     {
       "path": "skills/atx-rd-kit-review/SKILL.md",
-      "sha256": "31cd252f75612e6a38049b24627c488619326010b2b9cad583b5d052badc12d9",
+      "sha256": "b296ba91feb30e7e56e076ddbf4261d1949f32db051cc39173f687508f198cd0",
       "origin": "authored_skill"
     },
     {
@@ -2061,22 +2471,22 @@
     },
     {
       "path": "skills/atx-review-audit/SKILL.md",
-      "sha256": "0458e841f469ab76cfb1be25f85ae63938ee2112796d5becc1a64b672fc6655f",
+      "sha256": "8cfd41a9d04411f3882e42d8c566efb33007f226518fab93225319606c7a1564",
       "origin": "authored_skill"
     },
     {
       "path": "skills/atx-route-plan/SKILL.md",
-      "sha256": "7ca00fedc912bb3e3ff924152e73e182f613ad7b3154ee0459a124dd18c77529",
+      "sha256": "61259b96ee22e9c662b167892a0e4aef249410fdd084f2d71c811af19fe0b505",
       "origin": "authored_skill"
     },
     {
       "path": "skills/atx-semantic-review/SKILL.md",
-      "sha256": "250fbcb03de42f6a0bcc638b754417f9bd45953e81c311d375f03b2035a984ba",
+      "sha256": "1227fad6de57213144517b01982233ca4953970534bcd897144d0ce4076917d3",
       "origin": "authored_skill"
     },
     {
       "path": "skills/blocks-fields-markers/SKILL.md",
-      "sha256": "50eee81eded3935780d59ddc5984996d1b51515f68ec9a9fb36e3ddcdb6fa320",
+      "sha256": "a1ebd42b69ce11262580f71930ee49b87635ad50ca59a7446b85283c874047f5",
       "origin": "authored_skill"
     },
     {
@@ -2116,7 +2526,7 @@
     },
     {
       "path": "skills/blocks-fields-markers/references/02-markers-links.md",
-      "sha256": "4a4a8fa0ae8ea7241de6254168294811f8b5a4ec24c929c7edc3621ca60c3638",
+      "sha256": "7fb54ceb939f4aadd3ac68cc2b78e9d71980d7d7d6e34c5ad94ba52dabb5066b",
       "origin": "authored_skill"
     },
     {
@@ -2126,12 +2536,12 @@
     },
     {
       "path": "skills/blocks-fields-markers/references/04-svp-application.md",
-      "sha256": "e5f2c52634f2d791e28cf5446d84af9f5f14877dbde40bf588cd8b4ea64ba900",
+      "sha256": "70a444b8b207860452a6eeeefc95f2e76e5224deff086644fe568e1e3d414fc2",
       "origin": "authored_skill"
     },
     {
       "path": "skills/blocks-fields-markers/references/05-mcdi-autocalc-forms.md",
-      "sha256": "69c8ebc080db0986caab66fbd169a24cc8a2c4299eb386e9b332d4a7b7f43c5c",
+      "sha256": "8ab23f3f554c48222701c6a016a61cba64b995eabe24645279a25ca5d118ba28",
       "origin": "authored_skill"
     },
     {
@@ -2141,42 +2551,52 @@
     },
     {
       "path": "skills/nanocad-live-stand/SKILL.md",
-      "sha256": "a1aab73217c28ec38ec55e8ca784054033ec35062008901bcfef2cdd12d85ae9",
+      "sha256": "d373788a30f1cdd9d417a7b62c8de0e4537f70dfd1126c3a2f943e1bf5f42d9d",
       "origin": "authored_skill"
     },
     {
       "path": "skills/plan-to-3d/SKILL.md",
-      "sha256": "de0069c4dc3908a7ca105dfe2fe889fce649e0caf26aac44fb3ef3fcbd4d361d",
+      "sha256": "a0efd5e3a5d8d86db0aaa29d65a2af1ac2a501203f173445467f21f2f4186bba",
       "origin": "authored_skill"
     },
     {
       "path": "skills/sketch-to-dwg/SKILL.md",
-      "sha256": "818d0f4df3285a4c2492f5f157ceb274fca338d9e7e05e7a25c2ec8591e035fd",
+      "sha256": "953fe894e12448d937087b2e7c3c47780f70a6647db108fe582b3bdbfe971cd3",
       "origin": "authored_skill"
     },
     {
       "path": "skills/spds-native-links/SKILL.md",
-      "sha256": "e4755835c863aa07d9c25ba21c69130ae7766752fe0b64ec20061b390c32ec98",
+      "sha256": "b3976744920aa68fab8ce0efcabb619f1aebf309271bdb4878e9347f6547e9cb",
       "origin": "authored_skill"
     },
     {
       "path": "skills/svp-cable-materials/SKILL.md",
-      "sha256": "c075a050e057b6aeed6a7fa7b0cd67b110d9dfdae5e84990fa61a5c21c9a9809",
+      "sha256": "041d45b974ec89f30017a99805cdf01168898d3efd724406328e24014e40658b",
       "origin": "authored_skill"
     },
     {
       "path": "skills/svp-from-source-data/SKILL.md",
-      "sha256": "b316771168d0adea46baeb92b440b1eab3f55f88e7ecda41cf05302029bc71e6",
+      "sha256": "d46411d9b309e00268ed54164fdbdf951397f9d3f5217bbefe25ccc8fc941d96",
       "origin": "authored_skill"
     },
     {
       "path": "skills/svp-wiring-scheme/SKILL.md",
-      "sha256": "afa736e7d65c1a3fee1bb88a8d9a2087d0bb41e308bc23dafecb294711ad1acf",
+      "sha256": "69371b6c51facd2efb76fe8d76bc2ffc8faa5e80fec047dbd89c83436cde661f",
       "origin": "authored_skill"
     },
     {
       "path": "tests/fixtures/accepted-four-callouts.json",
       "sha256": "b17b05f4418bb681bb5b24a1910db52de43841c5ff9ef621fbdeb86dc3341774",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tests/fixtures/spds-template-manifest.min.json",
+      "sha256": "7b95a301931f85868af414a3062082ecf6c53e835a22d79fa199829d37d5dfc2",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tests/test_check_product_docs.py",
+      "sha256": "a8896a02e16c3f7049bf15fb709885e874000a91292be0456d7d8de66f853641",
       "origin": "authored_product_content"
     },
     {
@@ -2192,6 +2612,11 @@
     {
       "path": "tests/test_real_material_matrix.py",
       "sha256": "41e3409afc589c27a25d4e12e9f414f015f4704301892fec2b3a565e4e2a5894",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tests/test_spds_template_manifest.py",
+      "sha256": "38456080da821dfeea0aa442a7b7f57c7649cdef30879a832e89b36f98847868",
       "origin": "authored_product_content"
     },
     {
@@ -2445,13 +2870,18 @@
       "origin": "authored_product_content"
     },
     {
+      "path": "tools/check_product_docs.py",
+      "sha256": "ee8346e4a2109d00b40e731f1a87b2592a897d4efd422c93c2f2ee977b79bdfd",
+      "origin": "authored_product_content"
+    },
+    {
       "path": "tools/dll_public_api.ps1",
       "sha256": "7d8e72bf800e5a4a190e194879436db6fb91e183bfbc6bafb67daf9997202be0",
       "origin": "authored_product_content"
     },
     {
       "path": "tools/nanocad-combine/README.md",
-      "sha256": "3ae129f692a551e127c7079f4f7d5e7b1c8ae3029ec605e91d90f95a550bfb58",
+      "sha256": "713243b4cd6e550941a90d1bd589fc895e0df2b0748b389292c7bd5ca9fef82d",
       "origin": "authored_product_content"
     },
     {
