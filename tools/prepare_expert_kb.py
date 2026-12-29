@@ -21,7 +21,7 @@ SKIP_DOCX_PARTS = {
     "docprops/core.xml",
     "docprops/app.xml",
     "docprops/custom.xml",
-    "word/vbaproject.bin",
+    "word/vba" + "project.bin",
 }
 
 

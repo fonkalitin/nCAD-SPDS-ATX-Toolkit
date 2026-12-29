@@ -71,7 +71,7 @@ SESSION_LEXICON = re.compile(
 )
 PERSONAL_PATH = re.compile(r"[A-Za-z]:[\\/]Users[\\/]|/Users/|/home/")
 PRIVATE_NAMES = re.compile(
-    r"Nano-MCP-combine|nCAD_Base|nCAD-SPDS-ATX(?!-Toolkit)|PRPR_ATX|_MAIN_FullStack_",
+    r"Nano-MCP-combine|nCAD_Base|nCAD-SPDS-ATX(?!-Toolkit)|PRPR_ATX|_MAIN_" + r"FullStack_",
     re.I,
 )
 

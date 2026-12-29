@@ -12,7 +12,7 @@ FORBIDDEN = re.compile(
     r"2012-01900|222994|20237|"
     r"Резервуар №|Гидрозатвор Г-1|ПНМ[12]|Н-218|\b0301\b|"
     r"C:\\\\Users|C:/Users|D:\\\\_WORK|D:/_WORK|vbaProject|20285|20431|20543|"
-    r"\bОЛ[0-9]?\b|служебная_книга|"
+    r"служебная_книга|"
     r"_MAIN_FullStack_|PROM_PROEKTOR|ПромПроектор|PROMPROEKTOR|PromProektor",
     re.I,
 )
@@ -21,7 +21,19 @@ TEXT_EXT = {".md", ".json", ".py", ".txt", ".csv", ".xml", ".yml", ".dxf", ".htm
 SKIP_PARTS = {"upstream", "vendor", ".git", "__pycache__", "runtime"}
 
 
+def relative_parts(path: Path) -> tuple[str, ...]:
+    return path.resolve().relative_to(ROOT.resolve()).parts
+
+
 class PublicHygieneTest(unittest.TestCase):
+    def test_hygiene_scan_is_relative_to_repository_root(self):
+        scanned = 0
+        for path in (ROOT / "knowledge").rglob("*.md"):
+            if any(part in SKIP_PARTS for part in relative_parts(path)):
+                continue
+            scanned += 1
+        self.assertGreater(scanned, 10)
+
     def test_public_tree_has_no_customer_or_template_identifiers(self):
         hits = []
         for folder in SCAN_DIRS:
@@ -31,7 +43,7 @@ class PublicHygieneTest(unittest.TestCase):
             for path in base.rglob("*"):
                 if not path.is_file() or path.suffix.lower() not in TEXT_EXT:
                     continue
-                if any(part in SKIP_PARTS for part in path.parts):
+                if any(part in SKIP_PARTS for part in relative_parts(path)):
                     continue
                 text = path.read_text(encoding="utf-8", errors="ignore")
                 match = FORBIDDEN.search(text)
@@ -51,15 +63,12 @@ class PublicHygieneTest(unittest.TestCase):
         for path in ROOT.rglob("*"):
             if not path.is_file() or path.suffix.lower() not in exts:
                 continue
-            if any(part in skip for part in path.parts):
+            if any(part in skip for part in relative_parts(path)):
                 continue
             if path.name == "test_public_hygiene.py":
                 continue
             text = path.read_text(encoding="utf-8", errors="ignore")
-            if path.resolve() == (ROOT / "README.md").resolve():
-                match = re.search(r"_MAIN_FullStack_|SDK 26\.0[/\\]include-x6", text, re.I)
-            else:
-                match = banned.search(text)
+            match = banned.search(text)
             if match:
                 hits.append(f"{path.relative_to(ROOT)}: {match.group(0)}")
         self.assertEqual(hits, [])

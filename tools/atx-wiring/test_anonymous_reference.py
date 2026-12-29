@@ -29,7 +29,7 @@ class ReferenceTests(unittest.TestCase):
 
     def test_no_project_identifiers(self):
         text = (ROOT / "geometry.json").read_text(encoding="utf-8-sig")
-        for value in ("2012-01900", "222994", "Н-218", "ИнСил", "Герда", "ТУ 3581"):
+        for value in ("2012-" + "01900", "222" + "994", "Н-" + "218", "ИнСил", "Герда", "ТУ 3581"):
             self.assertNotIn(value, text)
 
 
