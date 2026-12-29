@@ -81,7 +81,7 @@
     },
     {
       "path": ".github/workflows/tests.yml",
-      "sha256": "be022351df87107f02e1e5c7ec43afbcc5219aadf65addfa92658af609801cf4",
+      "sha256": "04f7ee44c84889f28521b3563213ef8e2bb140bfb3474b9fc7d2f1efaecef33b",
       "origin": "authored_product_content"
     },
     {
@@ -316,7 +316,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "55a55bb2695f6d2a8c0029cc3b12ca70322100111763644c97cf6657180291b6",
+      "sha256": "34141b46e1ab1eb4df00d1a811a681fbf2045a0f171a3675e003af4847dd3e92",
       "origin": "authored_product_content"
     },
     {
@@ -355,13 +355,8 @@
       "origin": "authored_product_content"
     },
     {
-      "path": "docs/ARCHITECTURE_STATUS.md",
-      "sha256": "1a9f3fb1897b5d92efb24d1b23768291c663508b78f619e67c1bdff088d010e8",
-      "origin": "authored_product_content"
-    },
-    {
       "path": "docs/CAPABILITIES.md",
-      "sha256": "2426b399f8455a75bb4eefa1164df88af7d194c2a77985ccec2a8cf3b69104a7",
+      "sha256": "d6b97b1bc31298de126014c091f7026366269808053e846a1b5f80a3cc2b8a2f",
       "origin": "authored_product_content"
     },
     {
@@ -376,7 +371,7 @@
     },
     {
       "path": "docs/INDEX.md",
-      "sha256": "c2bc9f46546f17725eda0675a91c1c2af2c920b37993f8cefa6c231804c72fb1",
+      "sha256": "1672e194c2a410b4a9bb67eaf3fc0bdba240a5ce3bafcf667583eba6558c5ca3",
       "origin": "authored_product_content"
     },
     {
@@ -390,68 +385,23 @@
       "origin": "authored_product_content"
     },
     {
-      "path": "docs/PUBLIC_RELEASE_AUDIT.md",
-      "sha256": "e4779393595ae8e280bb5ebd393e12d79d754bb7bf2185d81b26353f06f01b6c",
+      "path": "docs/OPEN_TASKS.md",
+      "sha256": "81c2af13df0a1d1dfdd76bf12d06e891185ba0383d599881ff7c527619334f93",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "docs/PUBLIC_RELEASE.md",
+      "sha256": "5ad97d9c0bf0c142572508053b9c54cfc70a6ff5252717b452840d5abff2fb43",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/PUBLIC_STATUS.md",
-      "sha256": "b8b3329a77916a0d07a2070e0ece93f2bcacc9f64d99f225cdc0cd5ab774f5d9",
-      "origin": "authored_product_content"
-    },
-    {
-      "path": "docs/SESSION_ANON_REFERENCE_HANDOFF.md",
-      "sha256": "8eb1af70e326cdc996f5360ece100fbebd03305bb16ff6d801351ab101c9c217",
-      "origin": "authored_product_content"
-    },
-    {
-      "path": "docs/SESSION_ATX_PROJECTING_TREATISE_HANDOFF.md",
-      "sha256": "ed84db62ec0c39e94e841ec929c0453711dff5a8841de318cc7bcbfef8a1eb8b",
-      "origin": "authored_product_content"
-    },
-    {
-      "path": "docs/SESSION_ATX_WIRING_HANDOFF.md",
-      "sha256": "ba9c782d79ef8ed8fe5f44bbb8df93e247f6b4f9c3bf4b324e1e412a367f0e79",
-      "origin": "authored_product_content"
-    },
-    {
-      "path": "docs/SESSION_HANDOFF.md",
-      "sha256": "83d4a7b713d7a297ac0b796acde961e7735ae0134539606b86454677b66e9320",
+      "sha256": "07ceb5ba5615295144779ec1c077a30dbf210dae05ae10baf87e53149ddfccf1",
       "origin": "authored_product_content"
     },
     {
       "path": "docs/SPDS_TEMPLATE_MANIFEST.md",
       "sha256": "72edec1729dd620de24e57294c009ea6a34144af6e3cc8f004068ab5c94c256d",
-      "origin": "authored_product_content"
-    },
-    {
-      "path": "docs/review-2026-12-28/ATX_AUDIT.md",
-      "sha256": "398e957484fdad1ea559db7fc4940c927b9c39b2ea7842a6cc906369001533cc",
-      "origin": "authored_product_content"
-    },
-    {
-      "path": "docs/review-2026-12-28/CHECKPOINT.md",
-      "sha256": "23e4a39aa37f16575e528f5a5b4ab7035852fcba6c9cbfc61200402d14999f9c",
-      "origin": "authored_product_content"
-    },
-    {
-      "path": "docs/review-2026-12-28/DATA_SVP_AUDIT.md",
-      "sha256": "62b385b2515c6e70aa1c56e84f680ee36fc11102372ce5eda4cba73f981900ad",
-      "origin": "authored_product_content"
-    },
-    {
-      "path": "docs/review-2026-12-28/MCP_AUDIT.md",
-      "sha256": "4ab399a31bdc7f2881521c5022ea95f0a9ffa17b889994afffdc49279489cdab",
-      "origin": "authored_product_content"
-    },
-    {
-      "path": "docs/review-2026-12-28/REPOSITORIES.md",
-      "sha256": "f50aafdfc8858a56460eb0e21b9603fa47fbba110054d91f01cacbb4ddbb4bd2",
-      "origin": "authored_product_content"
-    },
-    {
-      "path": "docs/review-2026-12-28/ROADMAP.md",
-      "sha256": "01e805218cc9bc198733a2bdb8e36928ba941c2daa2d4424fe4f41c63c490a68",
       "origin": "authored_product_content"
     },
     {
@@ -1486,7 +1436,7 @@
     },
     {
       "path": "knowledge/README.md",
-      "sha256": "4ad33f6a6918c4d90e043552371729ec20cc0947c960427e20c36f9c63311ccd",
+      "sha256": "87aa25b93dd6ed7a3a614e732b6340c94a964c87e19cf1ca6d97541fc6eadef0",
       "origin": "authored_knowledge"
     },
     {
@@ -1496,7 +1446,7 @@
     },
     {
       "path": "knowledge/atx/COVERAGE.md",
-      "sha256": "db3316262f0289b150640278fdf5e06d62195905eb273889447f2f3ff2ac99ff",
+      "sha256": "fe7d8ce7de16040e524c3f26655fc42afe4f45d7b3609c35b14ba5ad079a2c61",
       "origin": "authored_knowledge"
     },
     {
@@ -1506,7 +1456,7 @@
     },
     {
       "path": "knowledge/atx/START_HERE.md",
-      "sha256": "a2ca656b397e3f85efc16c4691f25b018822eb67e6e158ae1e2c0e8783fa8926",
+      "sha256": "923fcc2ac3afeaab372afe389e69fab801280477eb95c45850fd8ba28dd2a8e7",
       "origin": "authored_knowledge"
     },
     {
@@ -1941,7 +1891,7 @@
     },
     {
       "path": "knowledge/atx/expert-kb/README.md",
-      "sha256": "b0712f12e1f8b933ce5fd674fe63f49555ea7717a4c7bb3fd6038cfafcab5c47",
+      "sha256": "eb80670b809ddf25802cdb8dfc0c4cd31cca90817deeb2acf12bab6cbba348db",
       "origin": "authored_knowledge"
     },
     {
@@ -2456,7 +2406,7 @@
     },
     {
       "path": "skills/README.md",
-      "sha256": "b1231da1ee894c2723e308bae08df42e8d7a52c61d0df076bfd4a8314b43f46e",
+      "sha256": "31c4e805f6e91b181859798d55f7088dd81e08c83216ce5c9db35f938a42f073",
       "origin": "authored_skill"
     },
     {
