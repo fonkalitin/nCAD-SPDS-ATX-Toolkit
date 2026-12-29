@@ -2556,7 +2556,7 @@
     },
     {
       "path": "tests/test_public_hygiene.py",
-      "sha256": "e77540ea40da4a48df4b183aed7152ecb7bd157861aa1a583194f52521ecf163",
+      "sha256": "e87c794243e0d06b55cf3457a11bcb3df7812109b26bb2b4d40f4f51ef15a3fd",
       "origin": "authored_product_content"
     },
     {
