@@ -2,7 +2,7 @@
 
 ## Назначение
 
-Краткое состояние поставки. Матрица операций — [CAPABILITIES.md](CAPABILITIES.md). Запуск — [ARCHITECTURE.md](ARCHITECTURE.md). Открытые задачи — [review-2026-12-28/ROADMAP.md](review-2026-12-28/ROADMAP.md).
+Краткое состояние поставки. Матрица операций — [CAPABILITIES.md](CAPABILITIES.md). Запуск — [ARCHITECTURE.md](ARCHITECTURE.md). Открытые задачи — [OPEN_TASKS.md](OPEN_TASKS.md).
 
 На новой машине начать с [FIRST_START.md](../FIRST_START.md). Предметный вход — [knowledge/atx/START_HERE.md](../knowledge/atx/START_HERE.md).
 

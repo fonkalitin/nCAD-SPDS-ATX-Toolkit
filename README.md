@@ -1,32 +1,26 @@
 # nCAD-SPDS-ATX-Toolkit
 
-Комплект агента для работы с чертежами nanoCAD, объектами СПДС и документацией АТХ: загрузчик, MCP-шлюз, навыки, предметные знания и учебные примеры.
+Комплект для работы с чертежами nanoCAD, объектами СПДС и документацией АТХ: загрузчик, MCP-шлюз, навыки, предметные знания и учебные примеры.
 
-Назначение этой страницы: дать вход в продукт, состав поставки и четыре рабочих сценария. Карта канонов — [docs/INDEX.md](docs/INDEX.md). Правила агента — [AGENTS.md](AGENTS.md).
+Карта документов — [docs/INDEX.md](docs/INDEX.md). Правила агента — [AGENTS.md](AGENTS.md). На новой машине — [FIRST_START.md](FIRST_START.md).
 
 ## Для кого
 
-Назначение раздела: назвать читателя комплекта.
-
 Комплект рассчитан на инженеров и агентов, которым нужны воспроизводимые процедуры генерации и проверки схем соединений внешних проводок, чтения связей СПДС и исследования объектов чертежа.
 
-Клиент агента предоставляет доступ к репозиторию и MCP. Подключение одного шлюза открывает инструменты и оставляет чтение навыков и знаний отдельной обязанностью клиента.
+Клиент агента предоставляет доступ к репозиторию и MCP. Подключение одного шлюза открывает инструменты; навыки и знания читаются из этого репозитория.
 
 ## Три слоя
 
-Назначение раздела: разделить CAD, СПДС и АТХ и указать вход каждого слоя.
-
-| Слой | Назначение | Вход |
+| Слой | Содержание | Вход |
 |---|---|---|
 | CAD | документы, слои, примитивы и CAD-мост | [knowledge/mcp/README.md](knowledge/mcp/README.md) |
 | СПДС | форматка, таблицы, маркеры, группы и связи | [knowledge/spds/README.md](knowledge/spds/README.md) |
 | АТХ | правила листа, модель 7.3, генерация и проверка | [knowledge/atx/START_HERE.md](knowledge/atx/START_HERE.md) |
 
-Предметная база всех слоёв собрана в [knowledge/README.md](knowledge/README.md). Процедуры — в [skills/README.md](skills/README.md). Файлы `.cursor/skills/*/SKILL.md` указывают на тот же канон.
+Предметная база всех слоёв собрана в [knowledge/README.md](knowledge/README.md). Процедуры — в [skills/README.md](skills/README.md). Файлы `.cursor/skills/*/SKILL.md` указывают на тот же каталог навыков.
 
 ## Что поставляется
-
-Назначение раздела: отделить состав репозитория от внешних установок.
 
 В репозитории есть:
 
@@ -35,13 +29,11 @@
 - учебные листы схем внешних со составом, DXF A2 и PNG;
 - учебные отчёты проверки, JSON-шаблоны и черновики документов марки.
 
-Отдельно ставятся nanoCAD 26 x64 и модуль СПДС. SDK и host-библиотеки берутся из установленного продукта и в репозиторий не входят. Исходники заказчика и комплекты с шифром объекта в поставку не входят.
+Отдельно ставятся nanoCAD 26 x64 и модуль СПДС. SDK и host-библиотеки берутся из установленного продукта. Исходники заказчика и комплекты с шифром объекта в поставку не входят.
 
 Состав файлов: [PUBLIC_CONTENTS.json](PUBLIC_CONTENTS.json). Краткое состояние поставки: [docs/PUBLIC_STATUS.md](docs/PUBLIC_STATUS.md). Зрелость операций: [docs/CAPABILITIES.md](docs/CAPABILITIES.md).
 
 ## Первый запуск
-
-Назначение раздела: указать канон установки.
 
 На новой машине читать [FIRST_START.md](FIRST_START.md). Требования к nanoCAD и SDK — [NANOCAD_PREREQUISITES.md](NANOCAD_PREREQUISITES.md).
 
@@ -49,17 +41,15 @@
 
 Учебные листы `examples/svp` читаются как DXF и PNG без nanoCAD. Полный лист с нативной форматкой `McFormat` и таблицами СПДС собирается на живом стенде.
 
-## Сценарий 1. Генерация схем соединений внешних проводок
+## Генерация схем соединений внешних проводок
 
-Назначение: построить схемы внешних по исходным данным КИП.
+Исходные данные: P&ID и/или таблица данных, места установки, контур ПАЗ/РСУ.
 
-Входы: P&ID и/или таблица данных, места установки, контур ПАЗ/РСУ.
+Маршрут: [knowledge/atx/START_HERE.md](knowledge/atx/START_HERE.md) → [svp-from-source-data](skills/svp-from-source-data/SKILL.md) или [svp-wiring-scheme](skills/svp-wiring-scheme/SKILL.md) → [материалы перечня](skills/svp-cable-materials/SKILL.md). Типовой промпт: [PROMPT_SVP_FROM_SOURCE.md](knowledge/atx/PROMPT_SVP_FROM_SOURCE.md). Ключевая фраза: `СВП из исходных данных`. Порядок генерации: [215](knowledge/atx/docs/215_ATX_WIRING_GENERATION_CANON.md).
 
-Процедура: [knowledge/atx/START_HERE.md](knowledge/atx/START_HERE.md) → [svp-from-source-data](skills/svp-from-source-data/SKILL.md) или [svp-wiring-scheme](skills/svp-wiring-scheme/SKILL.md) → [материалы перечня](skills/svp-cable-materials/SKILL.md). Типовой промпт: [PROMPT_SVP_FROM_SOURCE.md](knowledge/atx/PROMPT_SVP_FROM_SOURCE.md). Ключевая фраза: `СВП из исходных данных`. Канон генерации: [215](knowledge/atx/docs/215_ATX_WIRING_GENERATION_CANON.md).
+На учебном листе читаются состав, схема, перечень и суммы кабеля. Книга комплекта лежит в одном DWG.
 
-Проверка: состав, схема, перечень и суммы кабеля читаются на учебном листе; книга комплекта лежит в одном DWG.
-
-Ограничение: учебный лист и книга конкретного состава подтверждают этот состав. Генерация произвольного набора приборов требует исходных данных текущего задания.
+Учебный лист и книга конкретного состава подтверждают этот состав. Генерация произвольного набора приборов требует исходных данных текущего задания.
 
 Учебные листы используют штамп `XXXX-XX-АТХ2`. У каждого примера есть исходный состав, DXF A2 и PNG.
 
@@ -75,17 +65,15 @@
 
 Задание: [сгенерировать схемы внешних по P&ID или таблице данных](examples/prompts/01-generate-svp.md). Обзор примеров: [examples/svp/README.md](examples/svp/README.md).
 
-## Сценарий 2. Проверка чертежей и комплекта АТХ
+## Проверка чертежей и комплекта АТХ
 
-Назначение: найти расхождения на схемах и в комплекте документации по доказательствам.
+Исходные данные: чертежи, PDF, исходные данные и состав комплекта текущего задания.
 
-Входы: чертежи, PDF, исходные данные и состав комплекта текущего задания.
+Маршрут: [проверить чертежи схем соединений](examples/prompts/02-review-svp-drawings.md), [выделить найденные ошибки в DWG](examples/prompts/03-highlight-dwg-errors.md), [проверить комплект АТХ](examples/prompts/04-review-atx-kit.md). Навыки: [atx-rd-kit-review](skills/atx-rd-kit-review/SKILL.md), [atx-semantic-review](skills/atx-semantic-review/SKILL.md), [atx-review-audit](skills/atx-review-audit/SKILL.md). Инструменты отчёта: [tools/atx_review/README.md](tools/atx_review/README.md).
 
-Процедура: [проверить чертежи схем соединений](examples/prompts/02-review-svp-drawings.md), [выделить найденные ошибки в DWG](examples/prompts/03-highlight-dwg-errors.md), [проверить комплект АТХ](examples/prompts/04-review-atx-kit.md). Навыки: [atx-rd-kit-review](skills/atx-rd-kit-review/SKILL.md), [atx-semantic-review](skills/atx-semantic-review/SKILL.md), [atx-review-audit](skills/atx-review-audit/SKILL.md). Инструменты отчёта: [tools/atx_review/README.md](tools/atx_review/README.md).
+Замечание содержит место, оба значения, причину и действие. Сводка — цветной отчёт и СУЗ.
 
-Проверка: замечание содержит место, оба значения, причину и действие; сводка — цветной отчёт и СУЗ.
-
-Ограничение: сборка отчёта из списка замечаний оформляет уже полученные findings. Чеклист шире реализованных правил; неисполненный пункт получает статус `not_evaluated`. Границы автоматизации — [knowledge/atx/COVERAGE.md](knowledge/atx/COVERAGE.md).
+Сборка отчёта из списка замечаний оформляет уже полученные findings. Чеклист шире реализованных правил; неисполненный пункт получает статус `not_evaluated`. Границы автоматизации — [knowledge/atx/COVERAGE.md](knowledge/atx/COVERAGE.md).
 
 Учебная сверка трёх листов:
 
@@ -97,33 +85,27 @@
 
 Черновики документов марки и JSON-шаблоны: [examples/atx-docs](examples/atx-docs/README.md), [knowledge/atx/templates](knowledge/atx/templates/README.md).
 
-## Сценарий 3. Данные и связи
+## Данные и связи
 
-Назначение: прочитать и связать данные объектов чертежа, блоков, маркеров и таблиц.
+Исходные данные: открытый чертёж или учебный лист, каталог MCP, правила модели 7.3.
 
-Входы: открытый чертёж или учебный лист, каталог MCP, правила модели 7.3.
+Маршрут: [blocks-fields-markers](skills/blocks-fields-markers/SKILL.md), [spds-native-links](skills/spds-native-links/SKILL.md). Модель данных: [онтология 7.3](knowledge/atx/model/ontology-7.3/README.md). Нативные связи схем внешних: [206](knowledge/atx/docs/206_SVP_NATIVE_SPDS_LINKS.md). Структуры СПДС: [knowledge/spds/README.md](knowledge/spds/README.md).
 
-Процедура: [blocks-fields-markers](skills/blocks-fields-markers/SKILL.md), [spds-native-links](skills/spds-native-links/SKILL.md). Модель данных: [онтология 7.3](knowledge/atx/model/ontology-7.3/README.md). Нативные связи схем внешних: [206](knowledge/atx/docs/206_SVP_NATIVE_SPDS_LINKS.md). Структуры СПДС: [knowledge/spds/README.md](knowledge/spds/README.md).
+Свойства, feedback, `ReferenceItems` и содержимое таблиц читаются повторно после операции. Совпадение текста подтверждает подпись; связь и физическое соединение проверяются отдельно.
 
-Проверка: свойства, feedback, `ReferenceItems` и содержимое таблиц читаются повторно после операции. Совпадение текста подтверждает подпись, а связь и физическое соединение проверяются отдельно.
+Handle локален документу. Чтение связи маркера описывает ссылку. Топология клемм проверяется отдельно. Статусы операций — [docs/CAPABILITIES.md](docs/CAPABILITIES.md).
 
-Ограничение: handle локален документу. Чтение связи маркера описывает ссылку и оставляет топологию клемм предметом отдельной проверки. Статусы операций — [docs/CAPABILITIES.md](docs/CAPABILITIES.md).
+## Исследование СПДС
 
-## Сценарий 4. Исследование СПДС
+Для живых проб нужен установленный nanoCAD СПДС. Тексты базы знаний читаются и без стенда.
 
-Назначение: изучить платформу, MCDI, формы, базу элементов и нативные объекты.
+Маршрут: [knowledge/spds/README.md](knowledge/spds/README.md) → [00_PLATFORM.md](knowledge/spds/00_PLATFORM.md) → [38_NATIVE_OBJECT_WORKFLOW.md](knowledge/spds/38_NATIVE_OBJECT_WORKFLOW.md). Шаблоны C# и MCS: [knowledge/spds/templates](knowledge/spds/templates/README.md). Живой стенд: [nanocad-live-stand](skills/nanocad-live-stand/SKILL.md).
 
-Входы: установленный nanoCAD СПДС для живых проб; тексты базы знаний для чтения без стенда.
+Наблюдение отделяется от ограничения стенда. Нет данных — `not_evaluated`. Эталонный элемент базы и эталонный DWG остаются без правок; опыт ставится на копии.
 
-Процедура: [knowledge/spds/README.md](knowledge/spds/README.md) → [00_PLATFORM.md](knowledge/spds/00_PLATFORM.md) → [38_NATIVE_OBJECT_WORKFLOW.md](knowledge/spds/38_NATIVE_OBJECT_WORKFLOW.md). Шаблоны C# и MCS: [knowledge/spds/templates](knowledge/spds/templates/README.md). Живой стенд: [nanocad-live-stand](skills/nanocad-live-stand/SKILL.md).
-
-Проверка: наблюдение отделяется от ограничения стенда; нет данных — `not_evaluated`. Эталонный элемент базы и эталонный DWG остаются без правок; опыт ставится на копии.
-
-Ограничение: MCSUID и handles примеров относятся к конкретной базе и документу. Исследовательские маршруты `host__*` дают технический доступ и требуют отдельной приёмки сценария.
+MCSUID и handles примеров относятся к конкретной базе и документу. Исследовательские маршруты `host__*` дают технический доступ и требуют отдельной приёмки сценария.
 
 ## Другие процедуры
-
-Назначение раздела: сохранить маршруты, которые не входят в четыре основных сценария.
 
 | Задача | Навык |
 |---|---|
@@ -137,19 +119,15 @@
 
 ## Ограничения и лицензии
 
-Назначение раздела: зафиксировать внешние зависимости, лицензии и границы готовности.
-
 - Наличие маршрута MCP подтверждает интерфейс. Результат операции проверяется на рабочей копии DWG.
 - Экспертная база находится в статусе черновика. Записи `expert_review` поддерживают разбор и ждут отдельной приёмки как правила автоматической экспертизы.
 - Учебник обобщает корпус примеров и опирается на исходники текущего комплекта как на источник значений.
 - Живой стенд координируется через `runtime/COORDINATION.md`. Запись идёт в рабочую копию чертежа.
 - Собственный код пакета — [LICENSE](LICENSE) (MIT). Сторонние компоненты — [THIRD_PARTY.md](THIRD_PARTY.md). Лицензионная инвентаризация — [docs/LICENSE_AUDIT.md](docs/LICENSE_AUDIT.md). Разметка PDF — [PDF_DEPENDENCY.md](PDF_DEPENDENCY.md). MIT пакета не заменяет условия nanoCAD, SDK и PyMuPDF.
 
-## Связанные документы
+## Документы
 
-Назначение раздела: указать каноны после чтения заглавной страницы.
-
-- [docs/INDEX.md](docs/INDEX.md) — единственный навигатор канонов
+- [docs/INDEX.md](docs/INDEX.md) — карта комплекта
 - [FIRST_START.md](FIRST_START.md) — установка
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — компоненты, процессы и порты
 - [docs/CAPABILITIES.md](docs/CAPABILITIES.md) — зрелость операций
