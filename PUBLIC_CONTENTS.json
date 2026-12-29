@@ -2546,7 +2546,7 @@
     },
     {
       "path": "tests/test_check_product_docs.py",
-      "sha256": "a8896a02e16c3f7049bf15fb709885e874000a91292be0456d7d8de66f853641",
+      "sha256": "b84500751b4159e9d1f0faa5d9691f343d52d8b2f6d5aead07fdb9a5184ca8d7",
       "origin": "authored_product_content"
     },
     {
@@ -2556,7 +2556,7 @@
     },
     {
       "path": "tests/test_public_hygiene.py",
-      "sha256": "e562973393d1fa645f46e1e8a05ef9abcb2c425879f945441a65f2bd7393cb8c",
+      "sha256": "7fcbc8afaeac15681e425a6dc41b8913854ae70a58822848e1fd14d7c11efb7d",
       "origin": "authored_product_content"
     },
     {
@@ -2821,7 +2821,7 @@
     },
     {
       "path": "tools/check_product_docs.py",
-      "sha256": "a887ea3ae66c9004e0c8860e9af0934531e0406a3a0e4ded87095441c2e476b1",
+      "sha256": "67a0eae39830d6dcb6371c211647f1974768ca989e7e75009acf5ede47e932bb",
       "origin": "authored_product_content"
     },
     {
