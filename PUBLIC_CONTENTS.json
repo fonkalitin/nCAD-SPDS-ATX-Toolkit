@@ -81,7 +81,7 @@
     },
     {
       "path": ".github/workflows/tests.yml",
-      "sha256": "04f7ee44c84889f28521b3563213ef8e2bb140bfb3474b9fc7d2f1efaecef33b",
+      "sha256": "f390672c4c7feaf6b82e78d2aeae608c6092cc200a8a2740c2c57d6beda3633a",
       "origin": "authored_product_content"
     },
     {
@@ -316,7 +316,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "93c9a60702f2e91e29b4ed9e4b38a1debb04a31d671a822f35482bbf097fc1f9",
+      "sha256": "34141b46e1ab1eb4df00d1a811a681fbf2045a0f171a3675e003af4847dd3e92",
       "origin": "authored_product_content"
     },
     {
@@ -2556,7 +2556,7 @@
     },
     {
       "path": "tests/test_public_hygiene.py",
-      "sha256": "e87c794243e0d06b55cf3457a11bcb3df7812109b26bb2b4d40f4f51ef15a3fd",
+      "sha256": "e562973393d1fa645f46e1e8a05ef9abcb2c425879f945441a65f2bd7393cb8c",
       "origin": "authored_product_content"
     },
     {
@@ -2596,7 +2596,7 @@
     },
     {
       "path": "tools/atx-wiring/test_anonymous_reference.py",
-      "sha256": "3438650a63bc4d489e081032f797d3a47f894dacd73c84bc0813ccc4b98b3774",
+      "sha256": "ebd21e509da99d2916b9af314d2a1144b28463a5f74b67e68fed3c7b3e47e178",
       "origin": "authored_product_content"
     },
     {
@@ -2821,7 +2821,7 @@
     },
     {
       "path": "tools/check_product_docs.py",
-      "sha256": "ee8346e4a2109d00b40e731f1a87b2592a897d4efd422c93c2f2ee977b79bdfd",
+      "sha256": "a887ea3ae66c9004e0c8860e9af0934531e0406a3a0e4ded87095441c2e476b1",
       "origin": "authored_product_content"
     },
     {
@@ -11191,7 +11191,7 @@
     },
     {
       "path": "tools/prepare_expert_kb.py",
-      "sha256": "0724493d8766e593fb92fca4aebad4bb4915499d2e2bce249b73af4dd63c7990",
+      "sha256": "20befde5dbe995071c48d81a9ceb1b80df4e9aded9c23d6d46f74ef2c16c35d8",
       "origin": "authored_product_content"
     },
     {
