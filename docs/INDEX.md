@@ -12,6 +12,7 @@
 
 | Вопрос | Документ |
 |---|---|
+| По каким словам искать комплект | [README.md](../README.md#ключевые-слова) |
 | Как установить и запустить стек | [FIRST_START.md](../FIRST_START.md) |
 | Какие операции реализованы и чем подтверждены | [CAPABILITIES.md](CAPABILITIES.md) |
 | Что известно о CAD, СПДС и АТХ | [knowledge/README.md](../knowledge/README.md) |
