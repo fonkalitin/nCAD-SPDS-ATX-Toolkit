@@ -1,7 +1,7 @@
 # Агентам
 
 Репозиторий связывает nanoCAD СПДС 26 с MCP: загрузчик `PRPR_APISTART_NC`, HTTP API СПДС (8734),
-CAD-мост (5080) и шлюз MCP (8765). Состояние комплекта — `docs/SESSION_HANDOFF.md`. На новой машине сначала `FIRST_START.md`.
+HTTP-слушатель (5080) и шлюз MCP (8765). Состояние комплекта — `docs/PUBLIC_STATUS.md`. Архитектура запуска — `docs/ARCHITECTURE.md`. На новой машине сначала `FIRST_START.md`.
 
 Репозиторий ведётся как [единый инженерный комплект агента](docs/AGENT_SYSTEM.md).
 При генерации и проверке использовать общие знания/правила; по завершении задачи
@@ -11,6 +11,7 @@ CAD-мост (5080) и шлюз MCP (8765). Состояние комплект�
 Для любой проверки или генерации документации **АТХ/АК, КИПиА, АСУТП, ПАЗ,
 схем подключения и внешних проводок** обязательно читать
 [единый вход агента](knowledge/atx/START_HERE.md) и учебный датасет `knowledge/atx/textbook/atx_agent_textbook.json`.
+Общие сведения nanoCAD и СПДС — [knowledge/spds/README.md](knowledge/spds/README.md).
 
 ## Навыки
 
@@ -62,4 +63,5 @@ $py = "runtime\nc2-venv\Scripts\python.exe"
 & $py -m unittest discover -s tools/sketch2dwg -q
 & $py -m unittest discover -s tools/atx_review -q
 & $py -m unittest discover -s tools/atx_plans -q
+& $py tools/check_product_docs.py
 ```

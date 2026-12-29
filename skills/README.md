@@ -7,7 +7,8 @@
 Править нужно канон в `skills/`.
 
 Вход в предметные задачи АТХ: [knowledge/atx/START_HERE.md](../knowledge/atx/START_HERE.md).
-Правила репозитория: [AGENTS.md](../AGENTS.md). Состояние комплекта: [docs/SESSION_HANDOFF.md](../docs/SESSION_HANDOFF.md).
+Общие сведения СПДС: [knowledge/spds/README.md](../knowledge/spds/README.md).
+Правила репозитория: [AGENTS.md](../AGENTS.md). Состояние комплекта: [docs/PUBLIC_STATUS.md](../docs/PUBLIC_STATUS.md).
 
 ## Каталог
 

@@ -1,0 +1,81 @@
+// MCDI Object Script Starter — P&ID pattern (плагин-style)
+// Графика: MCDI_PIDR_Object_Starter.graphics.mcs (отдельный блок!)
+
+Version = 2;
+ObjectDescription = "Шаблон технологического объекта";
+
+function ActHeader {
+    NSelect = 1;
+    NPart = 0;
+    Public(
+        devide1, "●●●[01. ПОЗИЦИОННОЕ ОБОЗНАЧЕНИЕ]●●●",
+        pos_tag, "01.01. Позиция на схеме",
+        pos_name, "01.02. Наименование",
+        devide2, "●●●[04. ЭКСПОРТ]●●●",
+        export, "04.01. Экспорт в отчётные таблицы"
+    );
+    Protected(
+        seted,
+        linkedPos_GUID,
+        thisObjectID,
+        pntOrigin,
+        vecDirection,
+        WP1
+    );
+    Changeable(pos_tag, pos_name);
+};
+
+function OnInitialization {
+    if (seted == UnknownVal) {
+        seted = 1;
+        pos_tag = "";
+        pos_name = "";
+        export = 1;
+        pntOrigin = Point(0, 0, 0);
+        vecDirection = Vector(1, 0, 0);
+        WP1 = Plane(pntOrigin, vecDirection);
+        thisObjectID = CreateGUID();
+    };
+};
+
+function OnMakeParameters {
+    strTheName = "[ПРПР] Шаблон объекта";
+    strTheType = "[ПРПР] Технология производства";
+    strTheSubType = "Template";
+    WP1 = Plane(pntOrigin, vecDirection);
+};
+
+function OnDialog {
+    ShowForm("Form1");
+};
+
+function SetGripPoint {
+    NGrip = 1;
+    pntGrip0 = pntOrigin;
+};
+
+function OnMoveGripPoint {
+    if (NMovingGrip == 0) {
+        pntOrigin = pntGrip0;
+        WP1 = Plane(pntOrigin, vecDirection);
+    };
+};
+
+function BeforeConnect {
+    onConnectHandled = FALSE;
+};
+
+function OnConnect {
+    if (obj.strTheType == "[ПРПР] Технология производства") {
+        if (obj.strTheName == "[ПРПР] Участок трубопровода") {
+            SetParamConstraint(linkedPos_GUID, obj, EXPR, "obj.linkedPos_GUID", FALSE);
+            onConnectHandled = TRUE;
+        };
+    };
+};
+
+function OnChangeParameters {
+    Handled = OBJ_HANDLED;
+    pos_tag = new.pos_tag;
+    pos_name = new.pos_name;
+};

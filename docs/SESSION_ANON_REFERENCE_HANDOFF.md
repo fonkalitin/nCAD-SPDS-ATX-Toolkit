@@ -1,7 +1,8 @@
-# Пауза — обезличенный эталон АТХ
+# Совместимый указатель обезличенного эталона
 
-Эталон содержит индекс и геометрию в `knowledge/atx/reference/external-wiring-v1`, пояснение в `docs/44_ANONYMIZED_EXTERNAL_WIRING_REFERENCE.md` и профиль выборки в `docs/40_ATX_DATASET_STRUCTURE.md`.
+Этот путь сохранён для прежних ссылок. Эталон схемы внешних читается в каноне.
 
-Следующая сессия начинает с README эталона и запускает `python -m unittest discover -s tools/atx-wiring`. Граф связей учебный. Печатное подтверждение и реальные марки/длины берутся только из текущего комплекта. Отдельные примеры вторичного преобразователя и межлистовых переходов добавлять после проверки исходных данных.
-
-Изменения ATX MCP проверять на копии DWG. Исходные проектные данные и временные файлы в этот чекпоинт не входят.
+- индекс эталона: [external-wiring-v1](../knowledge/atx/reference/external-wiring-v1/README.md)
+- пояснение: [44_ANONYMIZED_EXTERNAL_WIRING_REFERENCE.md](44_ANONYMIZED_EXTERNAL_WIRING_REFERENCE.md)
+- структура комплекта: [40_ATX_DATASET_STRUCTURE.md](40_ATX_DATASET_STRUCTURE.md)
+- проверка: `python -m unittest discover -s tools/atx-wiring`

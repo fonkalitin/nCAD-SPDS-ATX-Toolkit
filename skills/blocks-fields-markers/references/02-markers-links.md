@@ -167,7 +167,7 @@ McUMarker.SetFeedBackAtribute(string szTag, McObjectId id, string szProp, int iP
   ClassID `57cb55f8-a02f-42cb-9b6f-f3dc325fe52d` (а также вложенность `ab6aac65…`).
   Наш `ObjectReader.ReadFeedBackLinks` дополнительно обходит `McProperty.ExtendedAtributes`
   (одна `t` в «Atributes»!) и `MarkerLinks` (reflection по внутренним полям `IdFrom/strTag/
-  strPropName/lFlags/lData`, как `nCAD_Base/examples/PRPR_markerField`).
+  strPropName/lFlags/lData`, как `knowledge/spds/templates/19_McUMarker_FeedBackLink.cs`).
   В `MarkerLogicReader` это даёт `feedbackLinks[]` и `related[]` — паспорт источника
   (`sourceId`, `sourceProp`, `dest`, `feedType`). В примере
   `report_cable_marker_writeback.json` у кабельного маркера `PosKIP`/`cableFullName` связаны
@@ -176,9 +176,9 @@ McUMarker.SetFeedBackAtribute(string szTag, McObjectId id, string szProp, int iP
 Практическое правило: связь **не заменяет** явные свойства маркера; после создания
 проверяйте `nativeResult=true` и `connected`, а значения-приёмники задавайте в `params`
 (или через `markers.update`), так как автоподстановка зависит от формул/UI шаблона в БД.
-Учебные шаблоны и проверенные константы: `nCAD_Base/templates/19_McUMarker_FeedBackLink.cs`,
+Учебные шаблоны и проверенные константы: `knowledge/spds/templates/19_McUMarker_FeedBackLink.cs`,
 `21_MarkerBidirectionalPair_Scenario.cs`; описание:
-`nCAD-SPDS-ATX/docs/05_TABLES_MARKERS_UI.md` §1.
+`knowledge/spds/02_TABLES_MARKERS_UI.md` §1.
 
 ### 4.2. `ReferenceItems` (сборки, таблицы, вложенность)
 
@@ -240,8 +240,8 @@ Project/Unknown`), `TargetPropertyName`, `Formula` (`"$"` — подстанов
 чтение — `MarkerLinks.ReadReferenceLinks` через `McDbObject.GetReferences()` и
 `getMarkerLogic.feedbackLinks` (`method: "reference"`). Проверено: `refId` создаётся,
 RTF пишется в свойство, ссылка читается. Не смешивать с `SetFeedBackAtribute` (feedback)
-и полями ACAD (`AcDbField`). Источник: `nCAD-SPDS-ATX/docs/05_TABLES_MARKERS_UI.md` §4,
-`nCAD_Base/templates/20_MarkerPropertyReference_RtfLink.cs`.
+и полями ACAD (`AcDbField`). Источник: `knowledge/spds/02_TABLES_MARKERS_UI.md` §4,
+`knowledge/spds/templates/20_MarkerPropertyReference_RtfLink.cs`.
 
 ### 4.6. Таблицы-отчёты (`McTable`, `ReportSource`)
 
@@ -266,22 +266,13 @@ RTF пишется в свойство, ссылка читается. Не см
   (`McUMarker` и др.). Для подсчёта по блокам — скрытые атрибуты + извлечение данных
   (скрипт/таблица), либо маркеры (метод 3).
 
-### 4.7. MCDI, AutoCalc и формы (из `nCAD-SPDS-ATX`)
+### 4.7. MCDI, AutoCalc и формы
 
-- `.mcdi` — бинарный контейнер базы элементов СПДС (`MCS_SCRIPT` + отдельная графика);
-  вручную не редактируется, только Мастер объектов/редактор БД/импорт
-  (`Connection`/`Folder.Import`, см. `nCAD-SPDS-ATX/docs/03_SPDS_MCDI_OBJECTS.md`).
-- Атрибуты маркера в шаблоне могут быть `AutoCalcAttrib` (`{ iff(...) }`, `ceil(...)`,
-  self-latch `saveMat==N`), `CustomFormAttrib` (пишет форма `Main`), служебные `*`.
-  Каталог формы — `Table0`; типовой поток: форма пишет `table*` и `saveMat=N`, защёлки
-  слота N сворачивают формулы в значения.
-- Полное чтение формул — не только live `getMarkerLogic` (значения часто свёрнуты):
-  `nCAD-SPDS-ATX/tools/export_marker_logic_snapshot.py` (каналы live/template/stream/
-  PostgreSQL/grid TSV, `coverage.level`), см. skill `spds-marker-fields-formulas` и
-  `docs/design/04_MARKER_FULL_READ_PLAYBOOK.md`.
-- Навыки `nCAD-SPDS-ATX/skills/spds-marker-to-object-form-clone`, `spds-form-editor-handler-binding`,
-  `spds-native-form-codec` и др. — для клонирования форм/обработчиков и нативных отчётов.
-- Подробный конспект — `05-mcdi-autocalc-forms.md`.
+- MCDI и MCS_SCRIPT: `knowledge/spds/01_MCDI_OBJECTS.md`.
+- AutoCalc и staging-поля формы: `knowledge/spds/05_MARKER_AUTOCALC.md`.
+- Полнота чтения: `knowledge/spds/11_MARKER_FULL_READ.md`; live-значение не восстанавливает исходную формулу.
+- Клонирование формы и обработчики: `knowledge/spds/25_MARKER_FORM_CLONE.md` и `23_FORM_HANDLER_BINDING.md` в том же каталоге.
+- Порядок применения к экземплярам — `05-mcdi-autocalc-forms.md` рядом с этим файлом.
 
 ## 5. Пример сценария «кабель + материалы»
 
@@ -297,7 +288,7 @@ RTF пишется в свойство, ссылка читается. Не см
    `probeMarkerTemplate`), связать с кабельным маркером/трассой.
 3. Трасса `McTraceObj2` + коннектор `McConnectorObj2` шагами `trace`/`connector`/`connect`;
    `CabL`/`cableFullName` — в свойствах трассы/маркера (не выводятся из геометрии сами).
-4. Для отчёта вставить таблицу из БД (`table`, лучше 5266417160531154474) и выполнить
+4. Для отчёта вставить таблицу из БД (`table`, MCSUID проверенной собственной копии шаблона) и выполнить
    `reporttrigger`/`reportrebuild`; проверить строки `getTable`.
 5. Скрытые/расчётные данные для собственных сводок хранить в свойствах маркеров
    (например, `matType*`, `cabL`) и в скрытых атрибутах блоков; не дублировать вручную
@@ -312,6 +303,6 @@ RTF пишется в свойство, ссылка читается. Не см
 - Активный документ: все шаги `/api/svpNative`, кроме `describe`/`inspect`, проверяют
   `document`, что защищает соседние открытые чертежи. После открытия чертежей с СПДС
   `DBMOD` может стать 1 без правок (пересчёт при открытии) — не сохранять чужие.
-- Тяжёлые эталоны (87 МБ) не открывать через COM при чужих несохранённых правках.
+- Чертежи открывать через MCP по процедуре `skills/nanocad-live-stand/SKILL.md`; не вмешиваться в несохраненную работу других процессов.
 - `McUMarker` без `params` может показать в свойствах сырые формулы AutoCalc; это не
   означает, что значение вычислено. Проверяйте `getMarkerLogic` (`formulas`, `summary`).

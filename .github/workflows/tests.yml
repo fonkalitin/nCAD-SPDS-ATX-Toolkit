@@ -8,9 +8,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m pip install jsonschema
       - run: python -m unittest discover -s tests -q
       - run: python -m unittest discover -s tools/nanocad-mcp -q
       - run: python -m unittest discover -s tools/nanocad-combine -p test_gateway.py -q
       - run: python -m unittest discover -s tools/nanocad-combine -p test_svp_server.py -q
       - run: python -m unittest discover -s tools/nanocad-combine -p test_blocks_markers.py -q
       - run: python -m unittest discover -s tools/atx-wiring -q
+      - run: python -m unittest tests.test_check_product_docs -q
+      - run: python tools/check_product_docs.py

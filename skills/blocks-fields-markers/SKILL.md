@@ -11,6 +11,16 @@ description: >-
 
 # Блоки с полями и маркеры СПДС
 
+Назначение: создать блоки с атрибутами и полями ACAD либо маркеры СПДС со связями.
+
+Предпосылки: копия DWG, доступный MCP, словарь [knowledge/spds](../../knowledge/spds/README.md). Handle локален документу.
+
+Вход: состав примитивов или шаблон маркера текущей базы. Выход: блок, поля или маркер и проверка inspect.
+
+Порядок: выбрать метод, создать объект, задать атрибуты, связать поля или feedback, проверить чтением.
+
+Ограничение: MCSUID примера не является константой API. Отсутствующий шаблон — `unsupported`.
+
 Автономный навык: не требует истории чата. Сначала прочитай разделы ниже и нужные файлы
 `references/` этого навыка. Примеры запросов — в `examples/`.
 
@@ -147,7 +157,7 @@ description: >-
 - **Формулы/поля СПДС** (`AutoCalc`, `iff(...)`, `ctlSetValue(...)`) — это не поля ACAD;
   не путать. Поля ACAD создают объекты `AcDbField` в словаре `ACAD_FIELD`/`TEXT` владельца.
   Про `.mcdi`, MCS_SCRIPT, AutoCalc, формы и полное чтение маркеров —
-  `references/05-mcdi-autocalc-forms.md` и наработки `nCAD-SPDS-ATX`.
+  `references/05-mcdi-autocalc-forms.md` и `knowledge/spds/README.md`.
 - **`SetFeedBackAtribute`**: `iPtyType` — это `mcsPropertyType` (`Object=0x2000`,
   `Field=0x10000`, `Project=0x80000`), НЕ `ReferenceInfo.PropertyType`; `iFeedType`
   `1` = двусторонняя, `2` = односторонняя («Базовая»). Метод возвращает bool; созданная
@@ -179,6 +189,6 @@ description: >-
 - `references/04-svp-application.md` — применение к СВП АТХ (методы 2 и 3, состав блоков,
   скрытые атрибуты, жёлтые кабельные вводы коробки, подсчёт материалов).
 - `references/05-mcdi-autocalc-forms.md` — `.mcdi`/MCS_SCRIPT, AutoCalc `{ iff… }`,
-  CustomForm/Table0, полное чтение маркеров (наработки `nCAD-SPDS-ATX`/`nCAD_Base`).
+  CustomForm/Table0, полное чтение маркеров. Канон: `knowledge/spds/README.md`.
 - `examples/*.json` — готовые payload-примеры.
 - `scripts/dump_dxf_fields.py` — офлайн-разбор блоков/полей из DXF-снимка (без nanoCAD).

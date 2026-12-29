@@ -1,7 +1,12 @@
-# PRPR_APISTART_NC — автономный API реверс-инжиниринга объектов СПДС из DWG
+# PRPR_APISTART_NC — HTTP API объектов СПДС
 
-Независимый плагин **nanoCAD** (Multicad .NET 6, x64), поднимающий HTTP-API для чтения
-объектов из **любого** открытого чертежа.
+Назначение: загрузчик nanoCAD поднимает HTTP API объектов чертежа СПДС.
+
+Предпосылки: nanoCAD СПДС 26 x64, собранная DLL, копия DWG. Handle локален текущему документу.
+
+Вход: HTTP-запрос к `127.0.0.1:8734`. Выход: JSON маршрута. Наличие ответа не подтверждает native-приёмку.
+
+Плагин **nanoCAD** (Multicad .NET 6, x64) поднимает HTTP API чтения и записи объектов открытого чертежа. Запись требует подтверждения на стороне MCP-каталога `host__*`. Канон запуска: [docs/ARCHITECTURE.md](../docs/ARCHITECTURE.md).
 
 Видит: пользовательские и параметрические объекты, штатные СПДС (`McUMarker`, `McTable`, `McGroup`, …),
 обычные `McEntity`. Включая **GeometryCache** (`/api/getGeometry`).
@@ -28,7 +33,7 @@ NETLOAD  …\PRPR_APISTART_NC\dist\PRPR_APISTART_NC.dll
 другое имя сборки, грузится параллельно и занимает порт 8734 (старый сервер сначала
 `PRPR_APISTOP_NC`).
 
-## Эндпоинты (READ-ONLY)
+## Эндпоинты чтения
 
 | Путь | Тело | Возвращает |
 |------|------|-----------|
@@ -47,7 +52,7 @@ NETLOAD  …\PRPR_APISTART_NC\dist\PRPR_APISTART_NC.dll
 | `POST /api/spdsDbBounce` | `{db?, alt?}` | `SetParam(alt,9)`→`SetParam(db,9)` — сброс кэша форм после SQL MainForm |
 | `POST /api/spdsDbReselect` | `{db?}` | `SetParam(db,9)` |
 
-`id` = `McObjectId.Handle`. Дефолты: `pgsql:localhost:nspds240` / alt **`nspds99`** (несуществующая — быстрее).
+`id` = `McObjectId.Handle` текущего документа. Имя базы PostgreSQL сверять с установленным продуктом; учебные умолчания стенда не переносить как константу API.
 
 ### Маркеры: что реально извлекается
 
@@ -78,12 +83,10 @@ dotnet build PRPR_APISTART_NC.csproj -c Release -p:Platform=x64
 copy bin\x64\Release\PRPR_APISTART_NC.dll dist\
 ```
 
-SDK: `NanocadSdk` → `C:\Program Files\Nanosoft\nanoCAD x64 26.0\bin_nPlat`.
+SDK берётся из каталога `bin_nPlat` установленного nanoCAD. Путь установки задаёт [NANOCAD_PREREQUISITES.md](../NANOCAD_PREREQUISITES.md).
 
 ## Клиент геометрии
 
-```bash
-python ../migration/cases/dwg_graph/tools/dump_sheet_geometry.py --tag JBAI1 --ids …
-```
+Геометрию читать маршрутом `/api/getGeometry`. Отдельный клиент выгрузки листа в этот комплект не входит. Отсутствующий клиент даёт `unsupported`.
 
-См. `migration/cases/dwg_graph/TOOLS_GEOMETRY_DUMP.md`, семья коробки — `00_JBAI1_BOX_PORT.md`.
+Проверка: `/api/ping`, затем чтение объекта текущего документа. Ограничение: команда `PRPR_APISTART_NC` поднимает только API, не весь стек MCP.

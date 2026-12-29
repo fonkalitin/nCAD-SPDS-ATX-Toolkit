@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/spds-template-manifest.schema.json",
+  "title": "Manifest шаблона или элемента СПДС",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "logical_id",
+    "version",
+    "kind",
+    "supported_host_versions",
+    "provenance",
+    "license",
+    "publication_status",
+    "dependencies",
+    "required_properties",
+    "installation",
+    "validation_cases"
+  ],
+  "properties": {
+    "logical_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9][a-z0-9._-]*$"
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "element",
+        "mcdi",
+        "table_prototype",
+        "document_template",
+        "catalog_table"
+      ]
+    },
+    "supported_host_versions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "origin"],
+      "properties": {
+        "source_id": { "type": "string", "minLength": 1 },
+        "origin": { "type": "string", "minLength": 1 },
+        "reviewed": { "type": "boolean" }
+      }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "redistribution"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "redistribution": {
+          "type": "string",
+          "enum": ["allowed", "restricted", "forbidden", "unknown"]
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "publication_status": {
+      "type": "string",
+      "enum": ["private", "internal", "public_candidate", "public_approved"]
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["logical_id", "kind"],
+        "properties": {
+          "logical_id": { "type": "string", "minLength": 1 },
+          "kind": { "type": "string", "minLength": 1 },
+          "required": { "type": "boolean" }
+        }
+      }
+    },
+    "required_properties": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "type"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "type": { "type": "string", "minLength": 1 },
+          "unit": { "type": "string" },
+          "required": { "type": "boolean" }
+        }
+      }
+    },
+    "installation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "overwrite_stock", "missing_result"],
+      "properties": {
+        "target": {
+          "type": "string",
+          "const": "new_user_copy"
+        },
+        "overwrite_stock": {
+          "type": "boolean",
+          "const": false
+        },
+        "missing_result": {
+          "type": "string",
+          "const": "unsupported"
+        },
+        "missing_reason": { "type": "string" }
+      }
+    },
+    "validation_cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "expect"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "expect": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "resolved_binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mcsuid": { "type": "string", "minLength": 1 },
+        "host_version": { "type": "string" },
+        "library_id": { "type": "string" }
+      }
+    }
+  }
+}

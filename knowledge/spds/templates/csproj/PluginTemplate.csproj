@@ -1,0 +1,54 @@
+<!-- Template csproj: minimal nanoCAD/MultiCAD plugin (SDK 26.0 pattern) -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>MyPlugin</AssemblyName>
+    <RootNamespace>MyPlugin</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- Set NanoCadSdkPath in Directory.Build.props or environment -->
+  <PropertyGroup>
+    <NanoCadSdkPath Condition="'$(NanoCadSdkPath)'==''">C:\Program Files\Nanosoft\nanoCAD x64 26.0\bin_nPlat</NanoCadSdkPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="hostmgd">
+      <HintPath>$(NanoCadSdkPath)\hostmgd.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="hostdbmgd">
+      <HintPath>$(NanoCadSdkPath)\hostdbmgd.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="mapimgd">
+      <HintPath>$(NanoCadSdkPath)\mapimgd.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="imapimgd">
+      <HintPath>$(NanoCadSdkPath)\imapimgd.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="mapibasetypes">
+      <HintPath>$(NanoCadSdkPath)\mapibasetypes.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="mapibasetypes2">
+      <HintPath>$(NanoCadSdkPath)\mapibasetypes2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Optional for WPF palettes / property grids -->
+  <!--
+  <ItemGroup>
+    <Reference Include="mapiforms"><HintPath>$(NanoCadSdkPath)\mapiforms.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="mapinet"><HintPath>$(NanoCadSdkPath)\mapinet.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="mapiwpf"><HintPath>$(NanoCadSdkPath)\mapiwpf.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  -->
+</Project>

@@ -1,0 +1,8 @@
+// Standalone graphics for MCDI_PIDR_Object_Starter.object.mcs
+// Правило: графика ВСЕГДА в отдельном блоке, не в object script!
+
+Version = 2;
+
+// Условное обозначение — placeholder circle + text
+Circle(pntOrigin, 5, 0, 360, 1, 1);
+UText(pntOrigin, 0, 3.5, 0, 0, pos_tag, 1, 1);

@@ -6025,7 +6025,7 @@
       "id": "knowledge/atx/docs/203_ACCEPTED_BASELINE_AND_TEST_MATRIX_2026-12-22.md:1",
       "title": "Принятый эталон и матрица проверок",
       "points": [
-        "Пользователь подтвердил на скриншоте визуальную графику выносок,",
+        "Эталон фиксирует визуальную графику выносок,",
         "визуальное представление и структуру таблицы, суммы, группировку внутри",
         "слотов, разбивку материалов по слотам и заголовки групп.",
         "Эталон cases/dwg/ATX-ACCEPTED-baseline-20261222.dwg — копия сохранённого",
@@ -6125,21 +6125,21 @@
       "id": "knowledge/atx/docs/205_SVP_USER_CORRECTIONS_ETALON.md:1",
       "title": "Эталон схемы соединений внешних проводок",
       "points": [
-        "Источник: правки пользователя в `runtime/svp/SVP_3PT_2LS.dwg`, сохранённые копией",
-        "`runtime/svp/SVP_3PT_2LS_user_ref.dwg`. Красный цвет в этой копии отмечает только",
-        "изменённые объекты. Рабочий чертёж и генератор `runtime/svp/gen_svp.py` строят ту же",
-        "Базовая графика блоков КИП, капсул, полок и таблиц — листы 2 и 8 комплекта",
-        "`DEMO-RD`. Ниже — то, что пользователь исправил поверх этой базы.",
-        "Эти правила обязательны для следующих схем соединений внешних проводок.",
-        "Комплект схем внешних всегда один DWG: листы слева направо, лист к листу.",
-        "Сводный канон: `PRPR_ATX/docs/153_EXTERNAL_WIRING_SHEET_CANON.md`.",
-        "2026-12-27 пользователь утвердил результат («схема прекрасная»). Снимок утверждённого генератора",
-        "и вида: `knowledge/atx/etalon/svp_3pt_2ls/` (`gen_svp.py`, DXF, превью для печати и для чёрного фона).",
-        "`SVP_3PT_2LS_user_ref.dwg` — правки пользователя, не изменять;",
-        "`SVP_3PT_2LS_r1_промежуточный_требует_корректировки.dwg` — промежуточный вариант с правками.",
-        "Требует корректировки: таблицы и форматка в нём из примитивов, тексты однострочные;",
-        "`SVP_3PT_2LS_r2.dwg` — новый лист по этим правилам. Схема готова; форматку и таблицы СПДС",
-        "добавит `gen_svp.to_spds(path)` после перезапуска nanoCAD с новой сборкой `PRPR_APISTART_NC`."
+        "Канон графики листа схемы соединений внешних проводок.",
+        "Эталон генератора и вида: `knowledge/atx/etalon/svp_3pt_2ls/`.",
+        "Правила обязательны для следующих схем соединений внешних проводок.",
+        "Комплект схем внешних — один DWG: листы слева направо, лист к листу.",
+        "Сводный канон: `docs/39_ATX_EXTERNAL_WIRING_CANON.md`.",
+        "Порядок генерации: `knowledge/atx/docs/215_ATX_WIRING_GENERATION_CANON.md`.",
+        "Форматка и таблицы листа — объекты СПДС `McFormat` и `McTable`.",
+        "Учебные эталоны хранятся в `knowledge/atx/etalon/`.",
+        "Рабочие копии и промежуточные DWG в публичный комплект не входят.",
+        "Генератор: `gen_svp.py`, DXF и превью.",
+        "Эталонные DWG не изменять.",
+        "Промежуточные копии в публичный комплект не входят.",
+        "Таблицы и форматка листа строятся объектами СПДС.",
+        "Тексты, которые могут быть многострочными, оформляются MText.",
+        "Запись в чертёж выполняется через MCP на копии."
       ]
     },
     {
@@ -6220,20 +6220,20 @@
       "id": "knowledge/atx/docs/205_SVP_USER_CORRECTIONS_ETALON.md:7",
       "title": "Раскладка листа 21 и кабельные вводы коробки (2026-12-28)",
       "points": [
-        "Пользователь утвердил оптимизированный лист 21 комплекта «учебный объект» (`RAIL_AT`, AT17–AT19)",
-        "как эталон вертикальной раскладки. Генератор `svp_book` держит эти отметки:",
+        "Эталон вертикальной раскладки — лист 21 комплекта (`RAIL_AT`, AT17–AT19).",
+        "Генератор `svp_book` держит эти отметки:",
         "верх коробки `Y = 193.50`, низ `Y = 127.06` (коробка опущена относительно прежних 273.08 / 206.64);",
         "полка кабелей 15 м — `Y = 256.50`;",
         "изгибы 2-го и 3-го кабеля — `Y = 234.50` и `Y = 224.00`, зазор около 10 мм;",
         "капсула магистрали сразу под коробкой: `Y = 87.50…110.50`;",
         "полка магистрали 250 м — `Y = 77.20`.",
         "На каждом входящем кабеле и на каждой магистрали у коробки стоит кабельный ввод:",
-        "прямоугольник 6 × 2.99 мм, как сальник прибора. Верхний ввод сидит на верхнем крае коробки,",
-        "нижний — на нижнем. 27.12.2026 эти вводы были сняты с жёлтой разметки",
-        "`SVP_2FT_LT_TT_r2.dwg` и записаны в навык `skills/blocks-fields-markers/SKILL.md` (`SVP_CABLE_INPUT`, координаты",
-        "`(81.36, 273.08)–(87.36, 276.07)` и нижний вывод). В генераторы примитивов",
-        "`svp_3pt_2ls` / `svp_2ft_lt_tt` / `svp_book` их тогда не перенесли: в блочных DWG r3/r4",
-        "вводы были, на листах из `gen_svp.py` — нет. Комплект КИП копировал генератор без вводов.",
+        "прямоугольник 6 × 2.99 мм, как сальник прибора. Верхний ввод стоит на верхнем крае коробки,",
+        "нижний — на нижнем. Размеры и слой ввода задаёт навык",
+        "`skills/blocks-fields-markers/SKILL.md` (`SVP_CABLE_INPUT`).",
+        "Вводы входят в состав листа.",
+        "Генераторы `svp_3pt_2ls`, `svp_2ft_lt_tt` и `svp_book` ставят эти вводы.",
+        "Каждый входящий кабель и магистраль у коробки имеют кабельный ввод.",
         "`LS` через коробку: один кабель — один верхний ввод; жилы `3`/`4` отделяются уже внутри коробки."
       ]
     },
@@ -6316,7 +6316,7 @@
         "Запись идёт только в активный документ и только если его путь равен `documentPath`.",
         "Генератор `runtime/svp/gen_svp.py` описывает таблицы и форматку данными (`TABLES`, `FORMAT`)",
         "и отправляет их через `to_spds(document_path)`; в DXF-превью они рисуются линиями только для просмотра.",
-        "Так устроен эталон `DEMO-RD`: на каждом листе схемы",
+        "Так устроен учебный эталон листа: на каждом листе схемы",
         "форматка — `McFormat`, а шапка таблицы КИП, колонки приборов, перечень элементов",
         "и подпись аппаратной — отдельные `McTable`."
       ]
@@ -6348,10 +6348,10 @@
       "points": [
         "Разбор 2026-12-27, только чтение. Цель — понять, из каких объектов СПДС собрать схему соединений",
         "внешних проводок со связями, вместо примитивов генератора `gen_svp.py` (документ 205).",
-        "эталон `DEMO-RD`, активный лист: `runtime/test-dwg/active-sheet-index.json`,",
+        "учебный эталон, активный лист: `runtime/test-dwg/active-sheet-index.json`,",
         "свойства представителей классов `runtime/test-dwg/class-samples.json`;",
         "граф ссылок листа `учебный шаблон` (288 узлов, 639 рёбер), снятый в",
-        "`PRPR_ATX/migration/cases/dwg_graph/` (`graph.json`, `00_учебный шаблон`,",
+        "учебный граф листа (`graph.json`, `00_учебный шаблон`,",
         "`01_ASSEMBLY_PATTERNS.md`, `02_DATA_ENTRY_GRAPHICS_TRUTH.md`, `00_JBAI1_BOX_PORT.md`).",
         "Самого `учебный шаблон` на этой машине нет;",
         "открытые типы `NanoSPDS\\bin\\McConnection.dll` (метаданные, документации SDK нет):",
@@ -6413,7 +6413,7 @@
         "Открытый API `McConnection.dll`: конструкторы `McTraceObj2`/`McConnectorObj2`/`McEquipmentObj2`,",
         "`TemplateName`, `LoadFromXmlTemplate`, `Trace` (полилиния), `ParamStart/End`, `PlaceObject`",
         "(интерактивная вставка), `McTraceCustomPlacer.FinalizePlaceObject(attachStart, attachEnd)`.",
-        "Сырой `Entity.Clone()` объект СПДС не создаёт (проверено на `McUMarker`, SESSION_HANDOFF);",
+        "Сырой `Entity.Clone()` объект СПДС не создаёт (проверено на `McUMarker`);",
         "маркеры и таблицы создаются из БД (`LoadFromBase`), как `cornerSpecNew`.",
         "Создание трассы и её привязка к коннектору программно не проверялись."
       ]
@@ -6451,7 +6451,7 @@
       "points": [
         "PostgreSQL nanoCAD 26: `localhost:5433`, база `nspds260`, роль `mclogin` (умолчание установки),",
         "клиент `локальный путь Files\\Nanosoft\\nanoCAD x64 26.0\\PGSQL\\psql.exe`. Схема таблиц — в",
-        "`nCAD-SPDS-ATX/docs/20_SPDS_ELEMENT_DB_TABLES.md`.",
+        "`knowledge/spds/04_ELEMENT_DB_TABLES.md`.",
         "Имя элемента — `Resources.Russian` с `Element = Elements.Counter` и `ElementRID = 1`",
         "(у RID 0 имени нет; другие RID — подписи полей и старые имена).",
         "Имя папки — `Resources.Counter = Folders.NameRID`.",
@@ -6568,7 +6568,7 @@
         "Ответы — `knowledge/atx/etalon/svp_native_probe/report_*.json`, снимок `report_r1.webp`.",
         "Шаблон из БД: две строки `ReportSource`, обе с областью `Box` (пусто) и фильтром по имени:",
         "Триггер перестроения — изменение формулы ячейки `ReportSource` (`SetCellFormula` с другим текстом)",
-        "после настройки фильтров; так же развернулась угловая спецификация в `nCAD-SPDS-ATX` (сессия 120).",
+        "после настройки фильтров; так же развернулась угловая спецификация на исследованном стенде.",
         "Новые фильтры без нового изменения формулы не применяются.",
         "Новые маркеры шаблон не подхватывает по имени: секция КИП ищет старое ядро. Рабочий источник",
         "секции КИП — маркер прибора «КИП-ОЛ-Дистанционный» (`pos`, `kipParam`, место в процессе), у ядра",
@@ -6600,8 +6600,8 @@
       "id": "knowledge/atx/docs/208_SVP_NATIVE_PROBE.md:7",
       "title": "6. Своя исправленная копия «Перечня КИПиА» в БД",
       "points": [
-        "Общие факты (SSetData, триггер, `SaveToBase`) вынесены в канон: nCAD_Base",
-        "`docs/39_SPDS_REPORT_TABLE_FROM_DB_AND_MCCONNECTION.md`. Здесь — что сделано в этом стенде.",
+        "Общие факты (`SSetData`, триггер, `SaveToBase`) входят в канон `knowledge/spds/15_NATIVE_REPORT_TABLE.md`.",
+        "",
         "Код: `PRPR_APISTART_NC/src/ReportTemplate.cs` (шаги `report*`/`tablesave` маршрута `/api/svpNative`),",
         "`tools/spds_db/sset_filter.py` (чтение и правка имени в SSetData, тест `tests/test_sset_filter.py`),",
         "`tools/spds_db/kip_list.py` (исправление и перестроение «Перечня», тест `tests/test_kip_list.py`),",
@@ -6625,7 +6625,7 @@
     },
     {
       "id": "knowledge/atx/docs/209_ATX_VALIDATION_PROBE_2026-12-27.md:1",
-      "title": "Проверка снимка АТХ `DEMO-RD` (2026-12-27)",
+      "title": "Проверка учебного снимка АТХ",
       "points": [
         "Состояние на 27.12.2026, только чтение. Локальные артефакты прогона — `runtime/validation-probe/` (вне Git): `index.json`, `marker.jsonl`, `generated_issues.json`, `audit.json`, `atx_model_observations.json`, `plain_dwg_example_model.json`, `combined_example_model.json`, `FINDINGS.md`. Инструменты — `tools/atx_review/` (README с командами).",
         "Во время получения данных nanoCAD показал `MAPI: FATAL! MECHCTL.DLL has been loaded incorrectly!`; запросы сразу остановлены. Причина сообщения не установлена. После закрытия сообщения nanoCAD, по подтверждению пользователя, продолжил работать."
@@ -7019,8 +7019,8 @@
       "title": "Принятое основание",
       "points": [
         "`_внешний корпус интегрированная объектная модель проекта АТХ 7.3/` — первичный проект онтологии. Его файлы атрибутов и примеров 7.3 разбираются как JSON. Каркас `ATX_FullObjectModel_ver7.3.0.json` не разбирается из-за одной незакрытой структуры около `definitions.attribute_group`.",
-        "`PRPR_ATX/docs/atx_ontology/ATX_FullObjectModel_ver7.3.0.json` — та же версия 7.3 с исправленной закрывающей скобкой; используем как машинно читаемый каркас. В ней 18 типов сущностей, включая `KipPosition`, `Cable`, `JunctionBox`, `InstallationView`, `Specification`, `Document`. В `PRPR_ATX/sandboxes/kip-position-panel/Model/PositionCard.cs` отдельно различаются стабильный UID, позиционный тег и временный ID карточки; это важно для идентичности.",
-        "`nCAD-SPDS-ATX/native/CornerMatLine/table-contract.json` и `db-exports/marker-formula-inventory/mat_slot_map.json` — нативный контракт материалов: для строк таблицы требуется `ScopeId`; код, позиция, единица и количество берутся из полей слотов СПДС. Эти данные относятся к представлению и расчёту спецификации, а не заменяют онтологию оборудования.",
+        "`knowledge/atx/model/ontology-7.3/ATX_FullObjectModel_ver7.3.0.json` — та же версия 7.3 с исправленной закрывающей скобкой; используем как машинно читаемый каркас. В ней 18 типов сущностей, включая `KipPosition`, `Cable`, `JunctionBox`, `InstallationView`, `Specification`, `Document`. В `knowledge/atx/model/ontology-7.3/README.md` отдельно различаются стабильный UID, позиционный тег и временный ID карточки; это важно для идентичности.",
+        "`knowledge/spds/08_CALLOUT_SHELF.md` и `db-exports/marker-formula-inventory/mat_slot_map.json` — нативный контракт материалов: для строк таблицы требуется `ScopeId`; код, позиция, единица и количество берутся из полей слотов СПДС. Эти данные относятся к представлению и расчёту спецификации, а не заменяют онтологию оборудования.",
         "`knowledge/atx/checklists/atx-rd-expanded.json` — правила проверки, а не схема экземпляров. Замечания ссылаются на сущности и наблюдения."
       ]
     },
@@ -7049,7 +7049,7 @@
       "id": "knowledge/atx/docs/ATX_REVIEW_CANON.md:1",
       "title": "Канон предметной экспертизы АТХ",
       "points": [
-        "Единая предметная модель — существующая онтология АТХ 7.3, с поправленным машинно читаемым каркасом из `PRPR_ATX`. Соответствие источников описано в `ATX_MODEL_SOURCE_CROSSWALK.md`.",
+        "Единая предметная модель — существующая онтология АТХ 7.3, с поправленным машинно читаемым каркасом онтологии 7.3. Соответствие источников описано в `ATX_MODEL_SOURCE_CROSSWALK.md`.",
         "Детерминированные правила и арифметика исполняются кодом по `knowledge/atx/checklists/atx-rd-expanded.json`. Агент выполняет смысловую проверку и объясняет выводы, но не подменяет исходные данные.",
         "Комплект РД проверяется маршрутом `skills/atx-rd-kit-review/SKILL.md`: инвентарь и охват, предметная сверка `skills/atx-semantic-review/SKILL.md`, независимый аудит `skills/atx-review-audit/SKILL.md`, цветной отчёт и СУЗ. Аудитор сначала анализирует источники, затем читает вывод первого прохода. Вход — `knowledge/atx/START_HERE.md`, каталог — `skills/README.md`. Схема проверки и учебный эталон отчёта с СУЗ — `knowledge/atx/etalon/rd-kit-review/`.",
         "Любое замечание хранит правило, статус, исходные значения и единицы, документ/лист, ID объекта и отпечаток снимка. Неполные данные дают `not_evaluated`. Формулировка в отчёте и в СУЗ пишется полным текстом: документы, листы, таблицы и позиции; оба наблюдённых значения; суть и причина расхождения; последствие; рекомендуемое действие. Краткая строка без места и причины в СУЗ не допускается. В отчёте упоминания документов и листов выделяются цветом и шрифтом по типу документа. СУЗ остаётся компактной и читаемой. Копия PDF размечается тонкой приглушённой рамкой только вокруг неверного значения и короткой выноской, без яркой заливки и без захвата соседних пустых ячеек. Полноту проверяет `tools/atx_review/kit_wording.py`, отчёт собирает `tools/atx_review/render_kit_report.py`, разметку имён делает `tools/atx_review/doc_refs.py`, пометки PDF — `tools/atx_review/pdf_markup.py`. Правило и эталон — `knowledge/atx/docs/212_ATX_RD_KIT_REVIEW_WORDING_AND_ETALON.md`.",
@@ -7169,7 +7169,7 @@
       "title": "Охват",
       "points": [
         "{'structural': 29, 'mapped': 199, 'unmapped': 28}",
-        "Разметка относится только к непустым строкам сырого индекса. Повторные ОЛ/позиции не объединяются. Разрывы текстовых runs могут искажать слова; рисунки, скрытые поля, макросы и оригинальное отображение не исследованы. Единицы, потерянные при извлечении, не восстановлены предположением."
+        "Разметка относится только к непустым строкам сырого индекса. Повторные ОЛ/позиции не объединяются. Разрывы текстовых runs могут искажать слова; рисунки, скрытые поля, макросы и оригинальное отображение не исследованы. Единицы, потерянные при извлечении, не восстанавливаются."
       ]
     },
     {
@@ -7411,7 +7411,7 @@
       "points": [
         "Проводит экспертизу комплекта РД АТХ/АК по PDF, исходным данным и при необходимости DWG:",
         "инвентарь и SHA-256, чтение схем/ОЛ/таблиц/планов, сверка цепочки сигнал–кабель–коробка–СО,",
-        "цветной отчёт и СУЗ, независимый аудит. Применять, когда просят проверить комплект АТХ,",
+        "цветной отчёт и СУЗ, независимый аудит. Применяется для проверки комплекта АТХ,",
         "экспертизу РД, замечания, СУЗ или согласованность АТХ1/АТХ2 с ТХ, адресацией и заданием."
       ]
     },
@@ -7427,7 +7427,7 @@
       "id": "skills/atx-rd-kit-review/SKILL.md:3",
       "title": "Когда включать",
       "points": [
-        "Пользователь просит проверить, провести экспертизу или выдать замечания по комплекту АТХ/АК.",
+        "Проверка комплекта АТХ/АК, экспертиза или замечания.",
         "Есть PDF РД и каталог исходных данных; DWG читать только если PDF не закрывает факт.",
         "Нужны цветной отчёт и справка учёта замечаний.",
         "Генерация СВП этим навыком не выполняется."
@@ -7437,7 +7437,7 @@
       "id": "skills/atx-rd-kit-review/SKILL.md:4",
       "title": "Порядок",
       "points": [
-        "Прочитать `docs/SESSION_HANDOFF.md`, `knowledge/atx/START_HERE.md`, канон, crosswalk 7.3, чеклист, `review_policy.json`, справочники `expert-kb` и `knowledge/atx/reference`. Навык материалов СВП применять как правило состава перечня, марки эталона не считать ошибкой проекта без профиля проекта.",
+        "Прочитать `docs/PUBLIC_STATUS.md`, `knowledge/atx/START_HERE.md`, канон, crosswalk 7.3, чеклист, `review_policy.json`, справочники `expert-kb` и `knowledge/atx/reference`. Навык материалов СВП применять как правило состава перечня, марки эталона не считать ошибкой проекта без профиля проекта.",
         "Зафиксировать project_id, ревизии, пути и SHA-256 всех исходников. Недостающий исходник — `not_evaluated`, не `pass`.",
         "Снять индекс PDF: число страниц, наличие текстового слоя, какие листы — схемы, ОЛ, таблицы, планы. Пустой OCR схем не считать прочтением. Формат листа сверить с `knowledge/atx/docs/213_ATX_SHEET_FORMATS.md`: схема A2, опросный лист и обычный документ A4; штамп первого листа не должен стоять на последующих листах.",
         "Собрать наблюдения с локатором: документ, лист/страница PDF, позиция, исходное значение, единица. Тег — кандидатный ключ, не UID.",
@@ -7611,7 +7611,7 @@
         "Читать `knowledge/atx/docs/ATX_MODEL_SOURCE_CROSSWALK.md`: проект использует существующую онтологию АТХ 7.3, а не новую схему.",
         "Правила брать из `knowledge/atx/checklists/atx-rd-expanded.json`; политику решений — из `tools/atx_review/review_policy.json`.",
         "Сырые значения брать из исходного DWG/документа или сохранённого снимка с SHA-256. Вывод другого агента не является источником факта. Для PDF схем с пустым OCR читать изображение листа; похожий соседний лист не подставлять вместо текущего.",
-        "Учитывать `PRPR_ATX/docs/atx_ontology/` для семантики позиций и связей, `nCAD-SPDS-ATX/native/CornerMatLine/table-contract.json` для полей нативной спецификации. Документы могут лежать вне текущего репозитория: при отсутствии доступа ставить `not_evaluated`."
+        "Учитывать `knowledge/atx/model/ontology-7.3/` для семантики позиций и связей, `knowledge/spds/08_CALLOUT_SHELF.md` для полей нативной спецификации. Документы могут лежать вне текущего репозитория: при отсутствии доступа ставить `not_evaluated`."
       ]
     },
     {
@@ -7958,16 +7958,16 @@
         "ClassID `57cb55f8-a02f-42cb-9b6f-f3dc325fe52d` (а также вложенность `ab6aac65…`).",
         "Наш `ObjectReader.ReadFeedBackLinks` дополнительно обходит `McProperty.ExtendedAtributes`",
         "(одна `t` в «Atributes»!) и `MarkerLinks` (reflection по внутренним полям `IdFrom/strTag/",
-        "strPropName/lFlags/lData`, как `nCAD_Base/examples/PRPR_markerField`).",
+        "strPropName/lFlags/lData`, как `knowledge/spds/templates/19_McUMarker_FeedBackLink.cs`).",
         "В `MarkerLogicReader` это даёт `feedbackLinks[]` и `related[]` — паспорт источника",
         "(`sourceId`, `sourceProp`, `dest`, `feedType`). В примере",
         "`report_cable_marker_writeback.json` у кабельного маркера `PosKIP`/`cableFullName` связаны",
         "Практическое правило: связь **не заменяет** явные свойства маркера; после создания",
         "проверяйте `nativeResult=true` и `connected`, а значения-приёмники задавайте в `params`",
         "(или через `markers.update`), так как автоподстановка зависит от формул/UI шаблона в БД.",
-        "Учебные шаблоны и проверенные константы: `nCAD_Base/templates/19_McUMarker_FeedBackLink.cs`,",
+        "Учебные шаблоны и проверенные константы: `knowledge/spds/templates/19_McUMarker_FeedBackLink.cs`,",
         "`21_MarkerBidirectionalPair_Scenario.cs`; описание:",
-        "`nCAD-SPDS-ATX/docs/05_TABLES_MARKERS_UI.md` §1."
+        "`knowledge/spds/02_TABLES_MARKERS_UI.md` §1."
       ]
     },
     {
@@ -8033,8 +8033,8 @@
         "чтение — `MarkerLinks.ReadReferenceLinks` через `McDbObject.GetReferences()` и",
         "`getMarkerLogic.feedbackLinks` (`method: \"reference\"`). Проверено: `refId` создаётся,",
         "RTF пишется в свойство, ссылка читается. Не смешивать с `SetFeedBackAtribute` (feedback)",
-        "и полями ACAD (`AcDbField`). Источник: `nCAD-SPDS-ATX/docs/05_TABLES_MARKERS_UI.md` §4,",
-        "`nCAD_Base/templates/20_MarkerPropertyReference_RtfLink.cs`."
+        "и полями ACAD (`AcDbField`). Источник: `knowledge/spds/02_TABLES_MARKERS_UI.md` §4,",
+        "`knowledge/spds/templates/20_MarkerPropertyReference_RtfLink.cs`."
       ]
     },
     {
@@ -8062,20 +8062,20 @@
     },
     {
       "id": "skills/blocks-fields-markers/references/02-markers-links.md:16",
-      "title": "4.7. MCDI, AutoCalc и формы (из `nCAD-SPDS-ATX`)",
+      "title": "4.7. MCDI, AutoCalc и формы",
       "points": [
         "`.mcdi` — бинарный контейнер базы элементов СПДС (`MCS_SCRIPT` + отдельная графика);",
         "вручную не редактируется, только Мастер объектов/редактор БД/импорт",
-        "(`Connection`/`Folder.Import`, см. `nCAD-SPDS-ATX/docs/03_SPDS_MCDI_OBJECTS.md`).",
+        "(`Connection`/`Folder.Import`, см. `knowledge/spds/01_MCDI_OBJECTS.md`).",
         "Атрибуты маркера в шаблоне могут быть `AutoCalcAttrib` (`{ iff(...) }`, `ceil(...)`,",
         "self-latch `saveMat==N`), `CustomFormAttrib` (пишет форма `Main`), служебные `*`.",
         "Каталог формы — `Table0`; типовой поток: форма пишет `table*` и `saveMat=N`, защёлки",
         "Полное чтение формул — не только live `getMarkerLogic` (значения часто свёрнуты):",
-        "`nCAD-SPDS-ATX/tools/export_marker_logic_snapshot.py` (каналы live/template/stream/",
-        "PostgreSQL/grid TSV, `coverage.level`), см. skill `spds-marker-fields-formulas` и",
-        "`docs/design/04_MARKER_FULL_READ_PLAYBOOK.md`.",
-        "Навыки `nCAD-SPDS-ATX/skills/spds-marker-to-object-form-clone`, `spds-form-editor-handler-binding`,",
-        "`spds-native-form-codec` и др. — для клонирования форм/обработчиков и нативных отчётов.",
+        "маршруты API хоста (каналы live/template/stream/",
+        "PostgreSQL/grid TSV), см. `knowledge/spds/11_MARKER_FULL_READ.md` и",
+        "`knowledge/spds/21_MARKER_FIELDS_FORMULAS.md`.",
+        "Клонирование форм, обработчики и нативные отчёты описаны в `knowledge/spds/`.",
+        "Отсутствующий исследовательский модуль даёт `unsupported`.",
         "Подробный конспект — `05-mcdi-autocalc-forms.md`."
       ]
     },
@@ -8329,7 +8329,7 @@
       "points": [
         "Марки/материалы/рукава в таблице — по фактическому генератору r2; для реальных марок",
         "брать значения из `CAB_PT`/`CAB_TR` генератора. Числа ввозов/РКН по кабелям — условные,",
-        "пока пользователь не задал иное; в отчёте помечать как допущение."
+        "пока состав комплекта не задаёт иное; в отчёте такие значения помечаются как требующие уточнения."
       ]
     },
     {
@@ -8422,19 +8422,19 @@
     },
     {
       "id": "skills/blocks-fields-markers/references/04-svp-application.md:12",
-      "title": "3.4. Готовые наработки ATX v4/v6 (nCAD-SPDS-ATX) для шаблона СВП",
+      "title": "3.4. Готовые наработки ATX v4/v6 для шаблона СВП",
       "points": [
-        "В `nCAD-SPDS-ATX` уже проработан маркер-выноска материалов с каталогом и формулами:",
-        "маркер v4 (`handle 450561`) и `McTable` спецификации v6 (`450559`, `450560`),",
-        "каталог `Table0` — MCSUID 5769264079075465877;",
+        "В комплекте уже проработан маркер-выноска материалов с каталогом и формулами:",
+        "маркер v4 и `McTable` спецификации v6; handle и MCSUID относятся к одной исследованной базе",
+        "и не являются константами API;",
         "слоты материалов 1…5: `saveMat` + latch-поля `MaterialN`/`MaterialPosN`/`MaterialUnitN`/",
         "`codeMatN`/`typeMatN`/`groupMatN`/`CableTrayEnablerMatN`, количества `CalculateMatN`/",
         "`MaterialQtN` (`ceil`), отображение `PosNum`/`mcImplementation`/`String2`;",
         "CustomForm `Main` пишет staging `table*` и `saveMat`, кнопка/каталог `Table0`;",
         "полное чтение и перепись — см. `references/05-mcdi-autocalc-forms.md` и",
-        "`nCAD-SPDS-ATX/docs/22_MCU_MARKER_AUTOCALC_SYNTAX.md`,",
-        "`docs/design/03_LEGACY_MARKER_V4_MODEL_AND_REWRITE.md`, skill",
-        "`nCAD-SPDS-ATX/skills/spds-marker-fields-formulas/SKILL.md`.",
+        "`knowledge/spds/05_MARKER_AUTOCALC.md`,",
+        "`knowledge/spds/10_LEGACY_MARKER_REWRITE.md`,",
+        "`knowledge/spds/21_MARKER_FIELDS_FORMULAS.md`.",
         "Для СВП целесообразно скопировать эту архитектуру: маркер «Выноска кабеля СВП» с 1–5",
         "слотами материалов/кабелей, форма `Main` с каталогом, AutoCalc-защёлки для позиции/типа/",
         "длины/рукава/РКН/количества; экземпляры и связи создавать нашими `spds__markers.*`,",
@@ -8503,10 +8503,10 @@
     },
     {
       "id": "skills/blocks-fields-markers/references/05-mcdi-autocalc-forms.md:1",
-      "title": "MCDI, MCS_SCRIPT, AutoCalc и формы (наработки nCAD-SPDS-ATX)",
+      "title": "MCDI, MCS_SCRIPT, AutoCalc и формы",
       "points": [
         "Краткий конспект проверенных наработок из соседнего репозитория",
-        "`nCAD-SPDS-ATX` (и `nCAD_Base`), если этот checkout есть рядом. Переносимый источник",
+        "канон `knowledge/spds`. Переносимый источник",
         "этого навыка — файлы `skills/blocks-fields-markers/references/`. Если соседнего",
         "репозитория нет, работать по этим файлам; недостающую внешнюю ссылку помечать",
         "`not_evaluated`. При расхождении источник истины — фактические файлы БД/DWG."
@@ -8516,7 +8516,7 @@
       "id": "skills/blocks-fields-markers/references/05-mcdi-autocalc-forms.md:2",
       "title": "1. `.mcdi` и MCS_SCRIPT",
       "points": [
-        "Источник: `nCAD-SPDS-ATX/docs/03_SPDS_MCDI_OBJECTS.md`.",
+        "Источник: `knowledge/spds/01_MCDI_OBJECTS.md`.",
         "**MCDI** (`MC independent database format`) — бинарный контейнер базы элементов СПДС:",
         "**Object script** — `MCS_SCRIPT` (логика параметров, связей, диалогов);",
         "**Graphics script** — отдельный блок отрисовки (`MoveToA`, `LineToA`, `DrawReference`,",
@@ -8539,17 +8539,16 @@
         "Импорт MCDI в runtime (.NET):",
         "Folder target = root.GetSubFolder(folderName) ?? root.CreateSubFolder(folderName);",
         "Конфиг `prPr_DBConfig.ini` (`[MCDI_N]`, `[dbStructure]`, `[spdsDB]`); шаблон",
-        "`nCAD-SPDS-ATX/templates/07_MCDI_Database_Import.cs`.",
-        "Богатый корпус: `_MCDI_ObjectCode/00_docs/SPDS_MCDI_SCRIPT_GUIDE.md` (23 раздела),",
-        "`02_extracted_code/*.extracted.mcs`, `03_llm_training/mcdi_spds_llm_dataset.jsonl`."
+        "`knowledge/spds/templates/07_MCDI_Database_Import.cs`.",
+        "Дополнительный закрытый корпус в поставку не входит. Недостающий источник — `not_evaluated`."
       ]
     },
     {
       "id": "skills/blocks-fields-markers/references/05-mcdi-autocalc-forms.md:3",
       "title": "2. AutoCalc универсального маркера (`McUMarker`)",
       "points": [
-        "Источник: `nCAD-SPDS-ATX/docs/22_MCU_MARKER_AUTOCALC_SYNTAX.md` (снято с маркера",
-        "«Монтажные элементы и материалы v4»; каталог `Table0` — MCSUID 5769264079075465877).",
+        "Источник: `knowledge/spds/05_MARKER_AUTOCALC.md` (снято с маркера",
+        "«Монтажные элементы и материалы v4»; MCSUID каталога относится к одной поставке элемента).",
         "Формула атрибута — строка в фигурных скобках: `{ выражение }`; движок MCS при успехе",
         "Функции: `iff(условие ; тогда ; иначе)` (разделитель `;`!), `ceil(x)`, `string(x)`;",
         "операторы `== != && / *`, логика по непустому/ненулевому.",
@@ -8582,13 +8581,10 @@
       "id": "skills/blocks-fields-markers/references/05-mcdi-autocalc-forms.md:4",
       "title": "3. Полное чтение любого McUMarker (playbook)",
       "points": [
-        "Канон: `nCAD-SPDS-ATX/docs/design/04_MARKER_FULL_READ_PLAYBOOK.md`;",
-        "навык `nCAD-SPDS-ATX/skills/spds-marker-fields-formulas/SKILL.md`;",
-        "экспортёр `nCAD-SPDS-ATX/tools/export_marker_logic_snapshot.py`.",
-        "python tools/export_marker_logic_snapshot.py",
-        "python tools/export_marker_logic_snapshot.py --handle <id>",
-        "python tools/export_marker_logic_snapshot.py --mcsuid <templateMCSUID>",
-        "python tools/export_marker_logic_snapshot.py --grid-tsv <marker_grid_rows.tsv>",
+        "Канон: `knowledge/spds/11_MARKER_FULL_READ.md`;",
+        "поля и формулы: `knowledge/spds/21_MARKER_FIELDS_FORMULAS.md`.",
+        "Отдельный экспортёр снимка маркера в комплект не входит.",
+        "Чтение: `/api/getMarkerLogic`, `/api/harvestFormulas`, `/api/probeMarkerTemplate`.",
         "Каналы (все доступные): `/api/getMarkerLogic` (live), `/api/harvestFormulas`,",
         "`/api/explainRawFormulas`, `/api/probeMarkerTemplate`, `/api/probeMarkerStream`,",
         "PostgreSQL `Resources.Russian`/`Documents.Header`/Tables, память открытой сетки",
@@ -8597,7 +8593,7 @@
         "формулы `formulas[].raw`, поля, `handlers[]` тела функций Header, шаблонные документы/таблицы).",
         "Правила: перед переписью маркера — сначала снимок; если `partial-live-folded` — добрать",
         "template/stream/grid; `formulas[].raw` — истина по тексту, live value — результат.",
-        "Не путать с `spds-marker-fields-formulas` из nCAD-SPDS-ATX: это инструмент исследования",
+        "Не путать чтение шаблона маркера с созданием экземпляров:",
         "шаблонов БД, а наши MCP-инструменты `spds__markers.*` — создание/связывание экземпляров."
       ]
     },
@@ -8605,13 +8601,10 @@
       "id": "skills/blocks-fields-markers/references/05-mcdi-autocalc-forms.md:5",
       "title": "4. Формы и клонирование маркер↔объект",
       "points": [
-        "В `nCAD-SPDS-ATX` есть отдельные навыки (полезны при разработке своих шаблонов в `.mcdi`):",
-        "`spds-marker-to-object-form-clone` — клонирование CustomForm/Table0 у маркера;",
-        "`spds-form-editor-handler-binding` — привязка обработчиков формы/кнопок;",
-        "`spds-native-form-codec`, `spds-native-form-lists`, `spds-native-dynamic-form-rows` —",
-        "`spds-native-report-table`, `spds-tableedit-catalog` — таблицы-отчёты и каталог `Table0`;",
-        "`spds-native-insert-leader`, `spds-native-callout-shelf` — нативные выноски/полки;",
-        "`spds-marker-fields-formulas` — полное чтение и формулы."
+        "Для разработки своих шаблонов в `.mcdi` использовать документы `knowledge/spds/`:",
+        "клонирование формы, обработчики, списки, динамические строки,",
+        "таблицы-отчёты и каталог `Table0`, нативные выноски и полки,",
+        "полное чтение маркера и формулы."
       ]
     },
     {
@@ -8625,7 +8618,7 @@
         "Экземпляры создавать `spds__markers.create` (template/MCSUID), свойства задавать",
         "`markers.update`, связи — `markers.link` (feedback, типы 1/2) и `markers.reference`",
         "Отчёты — `McTable` с `ReportSource` по маркерам (`spds.native` шаги `report*`/",
-        "`reporttrigger`); см. `references/02-markers-links.md` и `nCAD-SPDS-ATX/docs/28_...`.",
+        "`reporttrigger`); см. `references/02-markers-links.md` и `knowledge/spds/15_NATIVE_REPORT_TABLE.md`.",
         "Если шаблон ещё не в БД: можно временно использовать `InitMarker` + `AddTag` или",
         "универсальный существующий шаблон (например, «Кабельный маркер» 5079389768976474628),",
         "но полноценные формулы/форма/скрытые поля живут именно в шаблоне `.mcdi`/БД."
@@ -8758,7 +8751,7 @@
         "**Формулы/поля СПДС** (`AutoCalc`, `iff(...)`, `ctlSetValue(...)`) — это не поля ACAD;",
         "не путать. Поля ACAD создают объекты `AcDbField` в словаре `ACAD_FIELD`/`TEXT` владельца.",
         "Про `.mcdi`, MCS_SCRIPT, AutoCalc, формы и полное чтение маркеров —",
-        "`references/05-mcdi-autocalc-forms.md` и наработки `nCAD-SPDS-ATX`.",
+        "`references/05-mcdi-autocalc-forms.md` и `knowledge/spds/README.md`.",
         "**`SetFeedBackAtribute`**: `iPtyType` — это `mcsPropertyType` (`Object=0x2000`,",
         "`Field=0x10000`, `Project=0x80000`), НЕ `ReferenceInfo.PropertyType`; `iFeedType`",
         "`1` = двусторонняя, `2` = односторонняя («Базовая»). Метод возвращает bool; созданная",
@@ -8791,7 +8784,7 @@
         "`references/04-svp-application.md` — применение к СВП АТХ (методы 2 и 3, состав блоков,",
         "скрытые атрибуты, жёлтые кабельные вводы коробки, подсчёт материалов).",
         "`references/05-mcdi-autocalc-forms.md` — `.mcdi`/MCS_SCRIPT, AutoCalc `{ iff… }`,",
-        "CustomForm/Table0, полное чтение маркеров (наработки `nCAD-SPDS-ATX`/`nCAD_Base`).",
+        "CustomForm/Table0, полное чтение маркеров. Канон: `knowledge/spds/README.md`.",
         "`examples/*.json` — готовые payload-примеры.",
         "`scripts/dump_dxf_fields.py` — офлайн-разбор блоков/полей из DXF-снимка (без nanoCAD)."
       ]
@@ -8862,7 +8855,7 @@
         "`POST /api/agentHighlight {\"ids\":[...], \"zoom\":true}` — штатная подсветка СПДС зелёным и плавный",
         "зум 700 мс к рамке объектов; набор выделения не меняется. Снятие — `agentHighlightRelease` (через 2 с)",
         "или `agentHighlightClear`. Зелёным подсвечиваются только объекты СПДС (`McTable`, `McFormat`,",
-        "маркеры); примитивы остаются синими. Подробно — `docs/SESSION_HANDOFF.md`, «Правило подсветки агента»."
+        "маркеры); примитивы остаются синими. Подробно — `docs/ARCHITECTURE.md`."
       ]
     },
     {
@@ -8907,7 +8900,7 @@
       "title": "SKILL",
       "points": [
         "Подъём 2D-плана здания в 3D-модель nanoCAD (3DSOLID): стены, башни, купола, галереи, арочные окна",
-        "и двери, подиум; недостающее по плану додумывается. Использовать, когда просят «поднять план в 3D»,",
+        "и двери, подиум; недостающее по плану додумывается. Применяется для подъёма плана в 3D,",
         "сделать объёмную модель, макет или визуализацию здания по плану или эскизу."
       ]
     },
@@ -8917,7 +8910,7 @@
       "points": [
         "Инструмент — `tools/sketch2dwg/solid_kit.py` (ActiveX nanoCAD через pywin32 из `runtime\\nc2-venv`).",
         "Эталон — `tools/sketch2dwg/examples/round_hall_3d.py` поверх плана `round_hall_sym4.py`",
-        "(56 тел, результат понравился пользователю). Новую задачу начинать с копии эталона."
+        "(56 тел). Новую задачу начинать с копии эталона."
       ]
     },
     {
@@ -8995,7 +8988,7 @@
         "Любой агент читает файл `skills/<имя>/SKILL.md` от корня репозитория. История чата не нужна.",
         "`.cursor/skills/<имя>/SKILL.md` — только указатель, чтобы Cursor обнаружил тот же навык.",
         "Вход в предметные задачи АТХ: [knowledge/atx/START_HERE.md](../knowledge/atx/START_HERE.md).",
-        "Правила репозитория: [AGENTS.md](../AGENTS.md). Состояние работ: [docs/SESSION_HANDOFF.md](../docs/SESSION_HANDOFF.md)."
+        "Правила репозитория: [AGENTS.md](../AGENTS.md). Состояние комплекта: [docs/PUBLIC_STATUS.md](../docs/PUBLIC_STATUS.md)."
       ]
     },
     {
@@ -9022,7 +9015,7 @@
       "points": [
         "Быстрое построение чертежа nanoCAD (DWG) по картинке, фото или эскизу на клетчатой бумаге:",
         "калибровка сетки, обмер в клетках, спецификация на Python с симметрией, превью поверх эскиза,",
-        "выгрузка через MCP. Использовать, когда пользователь присылает изображение плана/схемы и просит",
+        "выгрузка через MCP. Применяется, когда есть изображение плана или схемы и нужно",
         "начертить его в nanoCAD, достроить симметрию или перенести эскиз в DWG."
       ]
     },
@@ -9200,7 +9193,7 @@
     },
     {
       "id": "skills/spds-native-links/SKILL.md:7",
-      "title": "Таблица-отчёт из БД (208, разделы 4 и 6; nCAD_Base docs/39)",
+      "title": "Таблица-отчёт из БД (208, разделы 4 и 6; knowledge/spds/15_NATIVE_REPORT_TABLE.md)",
       "points": [
         "Вставленная `McTable.LoadFromBase` таблица «сухая» (область `Box`, старое имя в условии фильтра).",
         "Исправление без пресетов: `reportfiltername {source, name, area:\"Document\"}` → `reportcells` (снять",
@@ -9266,7 +9259,7 @@
         "Резервные жилы не оконцовываются и не маркируются.",
         "Местный кабель TE→TT считается по клеммам `1`, `2`, `3`.",
         "Магистраль коробки считается по занятым жилам этой магистрали, без резерва.",
-        "Пользователь называет проводник от прибора МГ-заземлителем. В разобранных спецификациях",
+        "Проводник от прибора к заземлителю в спецификациях называется МГ. В разобранных спецификациях",
         "эта позиция записана как гибкий заземляющий проводник 1х6 П-750, а не как металлорукав.",
         "В `группа` для той же роли стоят провод ПуГВ 1х6 и полоса Б-4х20 ГОСТ 103-76.",
         "Для комплекта «учебный объект» приняты П-750 и полоса 25х4 NC2254, потому что они повторяются",
@@ -9383,8 +9376,8 @@
       "title": "SKILL",
       "points": [
         "Построение схемы соединений внешних проводок (СВП, марка АТХ) в nanoCAD СПДС по составу,",
-        "который задаёт пользователь: датчики, преобразователи, сигнализаторы, коробка, кабели, форматка",
-        "и таблицы СПДС. Использовать, когда просят создать или изменить схему соединений внешних",
+        "по заданному составу: датчики, преобразователи, сигнализаторы, коробка, кабели, форматка",
+        "и таблицы СПДС. Применяется для создания или изменения схемы соединений внешних",
         "проводок, добавить или убрать прибор, преобразователь, коробку, поменять кабели или длины."
       ]
     },
@@ -9479,7 +9472,7 @@
       "id": "knowledge/atx/START_HERE.md:2",
       "title": "1. Прочитать перед работой",
       "points": [
-        "[AGENTS.md](../../AGENTS.md), [каталог навыков](../../skills/README.md) и [текущее состояние](../../docs/SESSION_HANDOFF.md): правила совместной работы и ограничения стенда.",
+        "[AGENTS.md](../../AGENTS.md), [каталог навыков](../../skills/README.md) и [состояние комплекта](../../docs/PUBLIC_STATUS.md): правила совместной работы и ограничения стенда.",
         "[Матрицу возможностей](../../docs/CAPABILITIES.md): различать наличие кода, offline-проверку и нативную приёмку.",
         "[Основание предметной модели](docs/ATX_MODEL_SOURCE_CROSSWALK.md): существующая онтология описывает экземпляры проекта; не создавать параллельную модель без явного решения.",
         "[Экспертную базу](expert-kb/README.md), [JSON-карту](expert-kb/knowledge-map.json) и [схему записей](expert-kb/kb.schema.json): источники понятий, применимости и требований.",
@@ -9539,7 +9532,7 @@
       "title": "Типовой промпт: схемы внешних проводок из исходных данных КИП",
       "points": [
         "Ключевая фраза запуска: **`СВП из исходных данных`**.",
-        "Одна строка пользователя с этой фразой означает полный проход по схеме ниже.",
+        "Ключевая фраза запускает полный проход по схеме ниже.",
         "Путь к заданию и имя объекта можно дописать в той же строке.",
         "Если пути нет, взять исходники из контекста или спросить путь и не начинать рисование.",
         "Полный промпт ниже — для ручной вставки. Маршрут задаёт `START_HERE.md`."
@@ -9691,7 +9684,7 @@
       "id": "docs/40_внешний корпус:7",
       "title": "Схема внешних электрических проводок",
       "points": [
-        "Показывает связь полевых приборов и исполнительных устройств с соединительными коробками, клеммами, шкафами и далее с оборудованием. Повторяющаяся единица чтения — цепь/позиция прибора с указанным кабельным маршрутом, типом кабеля или провода, длиной, терминалами, экранированием и ссылками на листы или шкафы. В старых образцах присутствуют кабели, коробки, клеммные ряды, термоэлектродные провода и отметки существующих цепей. На схемах встречаются разные степени детализации, поэтому отсутствующий атрибут нельзя домысливать."
+        "Показывает связь полевых приборов и исполнительных устройств с соединительными коробками, клеммами, шкафами и далее с оборудованием. Повторяющаяся единица чтения — цепь/позиция прибора с указанным кабельным маршрутом, типом кабеля или провода, длиной, терминалами, экранированием и ссылками на листы или шкафы. В старых образцах присутствуют кабели, коробки, клеммные ряды, термоэлектродные провода и отметки существующих цепей. На схемах встречаются разные степени детализации. Отсутствующий атрибут остаётся незаполненным."
       ]
     },
     {

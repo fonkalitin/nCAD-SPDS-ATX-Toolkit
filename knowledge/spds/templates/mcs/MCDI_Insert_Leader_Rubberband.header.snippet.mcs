@@ -1,0 +1,45 @@
+// Portable snippet — SPDS insert leader rubber-band
+// Canon: 13_INSERT_LEADER.md
+// Канон вставки: 17_INSERT_LEADER_SKILL.md
+// Rename LeadX/LeadY to your stem params (KIP-OL uses x/y).
+
+function ActHeader {
+    NSelect=1;
+    NPart=2;
+    OnDlgBeforeSelectParam=0;
+    ShowWhenSelPnt=1;
+    // Public(...);
+    Protected(dynamic_selection);
+};
+
+function BeforeConnect(){
+    ResetLastConstraint();
+    dynamic_selection=TRUE;
+    LeadX=0;
+    LeadY=0;
+};
+
+function OnConnect(){
+    if(rPart == 0) {
+        strPromt="Укажите точку вставки";
+        NoVectorSelect=1;
+        Handled=OBJ_HANDLED;
+    };
+};
+
+function OnSelectParam {
+    if(rPart == 0) {
+        if(dynamic_selection == TRUE) {
+            if(abs(rXcoord) < 5) { LeadX=0; } else { LeadX=rXcoord; };
+            if(abs(rYcoord) < 5) { LeadY=0; } else { LeadY=rYcoord; };
+            UpdateDisplay();
+        } else {
+            BreakAll=1;
+        };
+    };
+    if(rPart == 1) {
+        BreakAll=1;
+        dynamic_selection=FALSE;
+        UpdateDisplay();
+    };
+};

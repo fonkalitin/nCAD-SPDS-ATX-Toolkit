@@ -1,26 +1,10 @@
-# Передача по схемам внешних проводок
+# Совместимый указатель схем внешних
 
-## Результат
+Этот путь сохранён для прежних ссылок. Порядок генерации и проверки схем соединений внешних проводок читается в каноне.
 
-Учебный исправленный лист схемы внешних опирается на канон `docs/39_ATX_EXTERNAL_WIRING_CANON.md` и обезличенный эталон `knowledge/atx/reference/external-wiring-v1`. Длины и марки учебного примера условные. Проектные данные текущего комплекта уточняются по его исходникам.
-
-## Продолжение
-
-1. Установить nanoCAD 26 со СПДС, собрать и запустить комбайн по `FIRST_START.md`.
-2. Проверить `combine__status`, затем открыть копию DWG. Все операции с чертежом выполнять через MCP.
-3. Запустить `python -m unittest discover -s tools/atx-wiring` и проверку снимка из канона.
-4. Для следующего листа использовать исправленный формат и ортогональные участки. Текст в ячейках центрировать по образцу.
-
-## Ограничения
-
-Спецификация учебного примера может быть выполнена примитивами. Автоотчёт СПДС подключается отдельно. Проверка печати и повторного открытия DWG выполняется на копии.
-
-Подсветка CAD MCP не должна менять ревизию документа. Политика — `tools/nanocad-combine/highlight_policy.py`. После изменения политики нужен перезапуск шлюза.
-
-Для нового снимка активного DWG:
-
-```powershell
-python tools/atx-wiring/export_snapshot.py --bridge <UUID-моста> --document <UUID-чертежа> --output snapshot.json
-```
-
-Экспортёр останавливается при смене ревизии или неизвестном типе объекта.
+- графика: [39_ATX_EXTERNAL_WIRING_CANON.md](39_ATX_EXTERNAL_WIRING_CANON.md)
+- генерация: [215_ATX_WIRING_GENERATION_CANON.md](../knowledge/atx/docs/215_ATX_WIRING_GENERATION_CANON.md)
+- модель комплекта: [216_ATX_DOCUMENT_MODEL.md](../knowledge/atx/docs/216_ATX_DOCUMENT_MODEL.md)
+- эталон: [external-wiring-v1](../knowledge/atx/reference/external-wiring-v1/README.md)
+- навык: [svp-wiring-scheme](../skills/svp-wiring-scheme/SKILL.md)
+- первый запуск: [FIRST_START.md](../FIRST_START.md)
