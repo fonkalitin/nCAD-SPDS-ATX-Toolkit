@@ -45,6 +45,11 @@ class PublicHygieneTest(unittest.TestCase):
             r"SDK 26\.0[/\\]include-x6",
             re.I,
         )
+        # Public README may name the adjacent P&ID product and link to its site.
+        readme_allowed = re.compile(
+            r"_MAIN_FullStack_|SDK 26\.0[/\\]include-x6",
+            re.I,
+        )
         hits = []
         skip = {".git", "__pycache__", "runtime"}
         exts = {".md", ".json", ".py", ".txt", ".csv", ".xml", ".yml", ".cs", ".csproj", ".ps1", ".props", ".targets"}
@@ -56,7 +61,8 @@ class PublicHygieneTest(unittest.TestCase):
             if path.name == "test_public_hygiene.py":
                 continue
             text = path.read_text(encoding="utf-8", errors="ignore")
-            match = banned.search(text)
+            pattern = readme_allowed if path.resolve() == (ROOT / "README.md").resolve() else banned
+            match = pattern.search(text)
             if match:
                 hits.append(f"{path.relative_to(ROOT)}: {match.group(0)}")
         self.assertEqual(hits, [])
