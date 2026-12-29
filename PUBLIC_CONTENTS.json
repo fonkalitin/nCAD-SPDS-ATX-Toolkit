@@ -91,7 +91,7 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "b80fcb9b883e606daadfb928894c0a111d1e71c1bc2ec346ff960fd213caff4d",
+      "sha256": "105ec5ca1f5192ce0cb073c81ee96df299d6f0a18d9b037b92207256179332a3",
       "origin": "authored_product_content"
     },
     {
@@ -316,7 +316,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "873de375e571d6a7b73fff880e9ab5083b8a6d6856b1c760a6e39230b0bf1e2c",
+      "sha256": "b1efb572dbf2aa96eba4d6b3ff02271383e97a9470ffff3aac8a1622400e37cf",
       "origin": "authored_product_content"
     },
     {
@@ -996,7 +996,7 @@
     },
     {
       "path": "examples/svp/README.md",
-      "sha256": "25a2e2f4e79c5ed3b38aa7bf360df3f71748d46aeebb907ba72d20f74489c63b",
+      "sha256": "2ee6dbbefb1618fc8e874b907a324a1f8c1a4e97119ee54ab7fedf5ef559ad9b",
       "origin": "authored_product_content"
     },
     {
@@ -2486,7 +2486,7 @@
     },
     {
       "path": "skills/blocks-fields-markers/references/04-svp-application.md",
-      "sha256": "70a444b8b207860452a6eeeefc95f2e76e5224deff086644fe568e1e3d414fc2",
+      "sha256": "a02c6f912522c7e984844cd74d960a314ce5a40abe0bc7b4f9542ceefbce5bd3",
       "origin": "authored_skill"
     },
     {
@@ -2531,7 +2531,7 @@
     },
     {
       "path": "skills/svp-wiring-scheme/SKILL.md",
-      "sha256": "69371b6c51facd2efb76fe8d76bc2ffc8faa5e80fec047dbd89c83436cde661f",
+      "sha256": "40e3415f305a95828b4aa33a2e036c772fc66b090105faa98cb54a97b8af766a",
       "origin": "authored_skill"
     },
     {
@@ -11317,6 +11317,36 @@
     {
       "path": "tools/validate_probe_snapshot.py",
       "sha256": "5a46fb8d6c11d497cfe378d1d034d2011efa06ad58670d22b24ad2125c8279a0",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/README.md",
+      "sha256": "b344c892540204886c65c9e3ee788173203475e3c6246e22d151d4b16f620b49",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/source.json",
+      "sha256": "4a92d20c1d83760a135378c15fb8417ede70acc6f0b48a8ccd49b19bde9b3382",
+      "origin": "generated_svp_sheet"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/SVP_LENGTH_AUTOSPEC_r3.dwg",
+      "sha256": "28a72e6e0c329476d28581c9bbbe5e588211a1faa410ca58c8d8c1cc7f866e65",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/SVP_LENGTH_AUTOSPEC_r3_preview.png",
+      "sha256": "279899f8d2ba0b09dfe5ecabfed4ceedaef4ae664cb36d74339f9291d3b7f49d",
+      "origin": "generated_svp_sheet"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/generator/gen_svp.py",
+      "sha256": "78404a7c300eb0aa50f9d13edc712d5ef6dc1f9be9c759523cf44d1f2935b0f9",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/generator/sheets.py",
+      "sha256": "d7fad2d84acd812a906340189521ecc38e398465269c3bdd6774b1d1b909f08b",
       "origin": "authored_product_content"
     }
   ]

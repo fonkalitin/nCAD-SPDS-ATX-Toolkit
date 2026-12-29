@@ -1,0 +1,86 @@
+{
+  "id": "svp_length_autospec",
+  "title": "Схема соединений внешних проводок: Насосная №1. Давление бачков — канонический лист с автообновляемой угловой спецификацией",
+  "origin": "generated_svp_sheet",
+  "format": "A2",
+  "stamp": "СВП-01-2026",
+  "drawing_name": "Учебный пример",
+  "sheet_title": "Насосная №1. Давление бачков",
+  "subsystem": "РСУ",
+  "cabinet": "ШК-1",
+  "canon_graphics": {
+    "generator": "knowledge/atx/etalon/svp_book/gen_svp.py",
+    "copy_in_example": "generator/gen_svp.py",
+    "sheet_id": "NS_PT",
+    "layers": ["SVP_KIP", "SVP_JB", "SVP_JB_BUS", "SVP_CAB_RUN", "SVP_CAB_TAG", "SVP_CAB_SHELF", "SVP_WIRE_MARK", "SVP_FE", "SVP_FE_GND", "SVP_ROOM", "SVP_NOTE", "SVP_TBL", "SVP_FRMT"],
+    "scheme_entities": 155
+  },
+  "junction_box": {
+    "tag": "JBAI02",
+    "terminals": 8,
+    "used_terminals": 6,
+    "reserve_terminals": [7, 8],
+    "trunk_cable": "C-JBAI02",
+    "trunk_length_m": 250
+  },
+  "devices": [
+    {"tag": "PT2", "param": "Давление", "place": "Бачок Б-1", "terms": ["+", "-"], "length_m": 15, "route": "jb", "cable": "C-PT2", "cable_type": "ИнСил-ОЭз-нг(А)-FRLS 2x2x1,0 (Синий)"},
+    {"tag": "PT3", "param": "Давление", "place": "Бачок Б-2", "terms": ["+", "-"], "length_m": 15, "route": "jb", "cable": "C-PT3", "cable_type": "ИнСил-ОЭз-нг(А)-FRLS 2x2x1,0 (Синий)"},
+    {"tag": "PT4", "param": "Давление", "place": "Бачок Б-3", "terms": ["+", "-"], "length_m": 15, "route": "jb", "cable": "C-PT4", "cable_type": "ИнСил-ОЭз-нг(А)-FRLS 2x2x1,0 (Синий)"}
+  ],
+  "trunk": {"cable": "C-JBAI02", "type": "ИнСил-ОЭз-нг(А)-FRLS 4x2x1,0 (Синий)", "length_m": 250, "to": "Аппаратная, шкаф ШК-1"},
+  "cable_tu": "ТУ 3581-008-92800518-2016",
+  "materials": {
+    "hose_20": {"name": "Герда-МГ-20-нг-LS-ХЛ", "length_m": 3, "per_device_cable": true},
+    "hose_25": {"name": "Герда-МГ-25-нг-LS-ХЛ", "length_m": 3},
+    "fit_20": {"name": "РКн20", "qty": 2, "per_device_cable": true},
+    "fit_25": {"name": "РКн25", "qty": 2},
+    "hose_tu": "ТУ 4833-011-76960731-2008",
+    "fit_tu": "ТУ 3449-011-99856433-2011",
+    "accessories_slots_on_C-JBAI02": [
+      {"slot": "matType3", "name": "Хомут для стяжки кабелей и проводов Р6.6, 4,8х200 мм", "qty": 8, "unit": "шт.", "note": "DKC 25215"},
+      {"slot": "matType4", "name": "Наконечник кабельный гильзовый с изолирующей втулкой, AI 1-8, длина 8 мм, для жилы 1,0 мм2", "qty": 24, "unit": "шт.", "note": "Phoenix Contact"},
+      {"slot": "matType5", "name": "Держатель маркировки проводника, PATG 2/23, диаметр проводника 2,0...4,0 мм", "qty": 24, "unit": "шт.", "note": "Phoenix Contact"},
+      {"slot": "matType6", "name": "Вставная табличка для держателя маркировки, PABA WH/23, поле 4х23 мм, белая", "qty": 24, "unit": "шт.", "note": "Phoenix Contact"},
+      {"slot": "matType7", "name": "Маркировка для кабелей с крышкой, KMK, диаметр кабеля 10...25 мм, 8х29 мм", "qty": 8, "unit": "шт.", "note": "Phoenix Contact"},
+      {"slot": "matType8", "name": "Маркировочные полосы для маркировки кабелей, ES/LP-BW-GB, поле 29х8 мм", "qty": 8, "unit": "шт.", "note": "Phoenix Contact"},
+      {"slot": "matType11", "name": "Заземлитель гибкий 1х6 с двумя медными лужёными наконечниками, П-750", "qty": 4, "unit": "шт.", "note": "П-750"},
+      {"slot": "matType12", "name": "Полоса стальная 25х4 мм, горячеоцинкованная, для заземления, 1 м на точку принято", "qty": 4, "unit": "м", "note": "DKC NC2254"}
+    ]
+  },
+  "autospec": {
+    "length_marker_mcsuid": "5867240038996249724",
+    "report_table_mcsuid": "5577592112116068051",
+    "report_sources_area": "Document (18/18)",
+    "report_table_extents_mm": [404.39, 191.54, 589.39, 395.26],
+    "report_source_fix": "ReportSource rows 9..16, 18, 19: name formula replaced with constant =\"<canonical name>\" for stable grouping (accessories under own header, both grounding items under «Материалы для заземления»); quantities/units/notes remain dynamic from markers",
+    "object_ids": {
+      "format": 1517,
+      "table_kip": 1524,
+      "table_apparatskaya": 1525,
+      "report_table": 1526
+    },
+    "length_markers": [
+      {"cable": "C-PT2", "id": 1528, "xy": [83.36, 256.5], "cabL": 15},
+      {"cable": "C-PT3", "id": 1530, "xy": [125.36, 256.5], "cabL": 15},
+      {"cable": "C-PT4", "id": 1531, "xy": [167.36, 256.5], "cabL": 15},
+      {"cable": "C-JBAI02", "id": 1532, "xy": [83.36, 77.2], "cabL": 250, "carries_materials": true}
+    ],
+    "acceptance": {
+      "in_memory": {"change": "cabL 15 -> 40 (C-PT2, id 1528)", "marker_caption": "40 м", "table_before_rebuild": "45 м / 250 м", "after_rebuild": "70 м / 250 м", "rollback_15": "45 м / 250 м"},
+      "reopen_autocalc": {"saved_cabL": 40, "table_after_reopen": "70 м / 250 м", "filters_document": "18/18", "material_grouping": "canonical"},
+      "final": {"cables": "45 м / 250 м", "objects_total": 163, "scheme_entities": 155}
+    }
+  },
+  "optional_not_included": [
+    "Объектные выноски кабелей: нативные маркеры «Кабельный маркер» (5079389768976474628), «Кабельный маркер коробки» (6041628151032438463), «Кабель и способ прокладки» (5779737567157818921) — опция; полная схема будет собрана с ними.",
+    "Связанные с ними нативные засечки «Длина кабеля» (feedback-связи «кабельный маркер → маркер длины»)."
+  ],
+  "known_limitations": [
+    "Все данные условные (учебный пример).",
+    "Нет строки «Коробки соединительные»: нативная «Клеммная коробка» (5246987148440947793) в БД — пустой параметрический объект без геометрии и Pos/JBname; коробка JBAI02 нарисована примитивами генератора.",
+    "Имена материалов в таблице — константы строк-источников; количества динамические из маркеров.",
+    "Таблица-отчёт на слое СПДС_ТАБЛИЦЫ, маркеры «Длина кабеля» на слое 0 (мост не меняет слой СПДС-объектов); остальные объекты — на SVP_*.",
+    "Шаблоны БД (.mcdi) в репозитории отсутствуют; нужна локальная БД элементов nanoCAD СПДС (MCSUID 5577592112116068051, 5867240038996249724)."
+  ]
+}
