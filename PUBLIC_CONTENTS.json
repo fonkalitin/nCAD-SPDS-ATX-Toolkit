@@ -316,7 +316,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "34141b46e1ab1eb4df00d1a811a681fbf2045a0f171a3675e003af4847dd3e92",
+      "sha256": "93c9a60702f2e91e29b4ed9e4b38a1debb04a31d671a822f35482bbf097fc1f9",
       "origin": "authored_product_content"
     },
     {
@@ -2556,7 +2556,7 @@
     },
     {
       "path": "tests/test_public_hygiene.py",
-      "sha256": "32f56ee4605c498392755111076b617c08cf6e6995453eba9461c19169c997bf",
+      "sha256": "e77540ea40da4a48df4b183aed7152ecb7bd157861aa1a583194f52521ecf163",
       "origin": "authored_product_content"
     },
     {
