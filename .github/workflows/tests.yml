@@ -10,7 +10,7 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install jsonschema pillow
       - run: python -c "import PIL, jsonschema"
-      - run: python -m unittest discover -s tests -v
+      - run: python tools/run_ci_tests.py
       - run: python -m unittest discover -s tools/nanocad-mcp -q
       - run: python -m unittest discover -s tools/nanocad-combine -p test_gateway.py -q
       - run: python -m unittest discover -s tools/nanocad-combine -p test_svp_server.py -q
