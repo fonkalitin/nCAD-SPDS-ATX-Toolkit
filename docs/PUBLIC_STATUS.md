@@ -14,7 +14,8 @@
 - онтология 7.3 как каркас экземпляров, [чекпоинт полноты](../knowledge/atx/docs/ATX_ONTOLOGY_7_3_CHECKPOINT.md), правила листа, форматы A2/A4, чеклист, экспертная база и учебный датасет;
 - учебные листы `examples/svp`, учебная книга и учебные отчёты `examples/atx-review`;
 - сгенерированная книга DWG и цветной снимок листа в `examples/svp/generated_book/`;
-- нейтральные JSON-шаблоны ОЛ и черновики документов марки без метаданных.
+- нейтральные JSON-шаблоны ОЛ и черновики документов марки без метаданных;
+- JSON-снимки 16 шаблонов БД СПДС ([spds_db_templates](../examples/svp/svp_length_autospec/spds_db_templates/README.md)), CLI-инструменты `tools/spds_db/snapshot_export.py` / `snapshot_restore.py` и MCP-инструменты `spds__snapshot.catalog|inspect|validate|export|restore` ([knowledge/mcp/README.md](../knowledge/mcp/README.md)); проверены SQL round-trip и MCP на отдельной чистой БД, host-приёмка в nanoCAD не заявлена.
 
 ## Согласованные границы
 

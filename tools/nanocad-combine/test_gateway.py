@@ -55,6 +55,18 @@ for line in sys.stdin:
         finally:
             gateway.close()
 
+    def test_spds_substack_publishes_db_snapshot_tools(self):
+        server = Path(__file__).with_name("spds_server.py")
+        gateway = Gateway({"spds": {"command": [sys.executable, "-u", str(server)]}})
+        try:
+            self.assertFalse(gateway.errors)
+            self.assertTrue({
+                "spds__snapshot.catalog", "spds__snapshot.inspect", "spds__snapshot.validate",
+                "spds__snapshot.export", "spds__snapshot.restore",
+            }.issubset(gateway.routes))
+        finally:
+            gateway.close()
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -31,7 +31,7 @@ INK = "#071018"
 
 WRITE_MARKS = (
     "create", "modify", "delete", "set", "save", "move", "copy", "insert",
-    "book.build", "native", "erase", "write", "apply", "rebuild",
+    "book.build", "native", "erase", "write", "apply", "rebuild", "restore",
 )
 HISTORY_BYTES = 1_500_000
 HISTORY_ROWS = 280
@@ -63,6 +63,11 @@ def describe_tool(name):
         "sheets.list": "Список листов СВП",
         "scheme.preview": "Просмотр схемы СВП",
         "status": "Состояние шлюза",
+        "snapshot.catalog": "Каталог JSON-снимков БД СПДС",
+        "snapshot.inspect": "Чтение JSON-снимка БД СПДС",
+        "snapshot.validate": "Проверка JSON-снимка БД СПДС",
+        "snapshot.export": "Экспорт JSON-снимка БД СПДС",
+        "snapshot.restore": "Восстановление JSON-снимка БД СПДС",
     }
     if key in labels:
         return labels[key]

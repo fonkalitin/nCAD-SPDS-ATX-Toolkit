@@ -19,7 +19,7 @@
 | `cad__` | базовый CAD-мост |
 | `cad2__` | второй CAD-адаптер; специализированные BIM-команды отфильтрованы |
 | `host__` | список, открытие, закрытие и копирование документов |
-| `spds__` | объекты СПДС, форматка, таблицы, блоки, маркеры, подсветка |
+| `spds__` | объекты СПДС, форматка, таблицы, блоки, маркеры, подсветка, JSON-снимки БД СПДС (`spds__snapshot.*`) |
 | `atx__` | типизированная сборка схем АТХ, если доступен нативный адаптер |
 | `svp__` | учебные листы схем внешних: `sheets.list`, `scheme.preview`, `book.build` |
 | `combine__status` | доступность серверов и число инструментов |
@@ -33,3 +33,27 @@
 ## Учебные вызовы без nanoCAD
 
 `svp__sheets.list` и `svp__scheme.preview` собирают DXF учебных листов в `runtime/`. `svp__book.build` собирает учебную книгу в один DWG и требует `confirm=true`. Полный DWG с нативной форматкой требует живого стенда.
+
+## JSON-снимки БД СПДС
+
+Инструменты подключены в `tools/nanocad-combine/spds_snapshots.py` к бэкенду `spds`; в шлюзе доступны как `spds__snapshot.*`. Формат — `spds-db-element-snapshot-v1` (Elements + Documents + Resources + Tables/TableColumns/TableRows/TableValues). Чтение и проверка снимков работают без nanoCAD и без БД; export/restore используют PostgreSQL и `psql.exe` (как CLI-скрипты [tools/spds_db/README.md](../../tools/spds_db/README.md)).
+
+| Инструмент | Назначение | Запись |
+|---|---|---|
+| `spds__snapshot.catalog` | Каталог 16 снимков шаблонов (`examples/svp/svp_length_autospec/spds_db_templates/index.json`), фильтр `roleGroup` | нет |
+| `spds__snapshot.inspect` | Прочитать снимок(и): MCSUID, имя, счётчики, документы, таблицы, при необходимости исходные секции (`sections`) | нет |
+| `spds__snapshot.validate` | Проверить формат, счётчики, ссылки `TableValues` на `ColumnID`/`RowID`, `DataHex`/`DataBase64`, `Double` | нет |
+| `spds__snapshot.export` | Снять JSON-снимки из PostgreSQL (только `SELECT`): `mcsuid`/`mcsuids`/`index`, `output`/`outDir`, `dataEncoding` | файлы JSON |
+| `spds__snapshot.restore` | Восстановить снимки в БД: Elements → Documents → Resources → таблицы, папки по `index.json`/`folder`, `newMcsuid`, `onExists`, `dryRun` | да: `confirm=true` и явная `database` |
+
+Примеры:
+
+```json
+{"name": "spds__snapshot.catalog", "arguments": {"roleGroup": "core"}}
+{"name": "spds__snapshot.inspect", "arguments": {"path": "examples/svp/svp_length_autospec/spds_db_templates/objects/dlina_kabelya__5867240038996249724.database.json"}}
+{"name": "spds__snapshot.validate", "arguments": {"path": "examples/svp/svp_length_autospec/spds_db_templates/objects"}}
+{"name": "spds__snapshot.export", "arguments": {"mcsuid": 5867240038996249724, "output": "runtime/exports/mark.json", "dataEncoding": "hex", "database": "nspds240"}}
+{"name": "spds__snapshot.restore", "arguments": {"path": "examples/svp/svp_length_autospec/spds_db_templates/objects", "index": "examples/svp/svp_length_autospec/spds_db_templates/index.json", "database": "nspds_restore_test", "confirm": true}}
+```
+
+`spds__snapshot.restore` — запись в БД: только новая/изолированная БД или копия под новым MCSUID, штатную БД не перезаписывать; `dryRun=true` проверяет без записи. Правила — [37_DATABASE_TEMPLATE_POLICY.md](../spds/37_DATABASE_TEMPLATE_POLICY.md), пример и результаты проверки — [spds_db_templates](../../examples/svp/svp_length_autospec/spds_db_templates/README.md). После изменения Python-сервера шлюза перезапустите процесс `gateway_http.py` (не nanoCAD).

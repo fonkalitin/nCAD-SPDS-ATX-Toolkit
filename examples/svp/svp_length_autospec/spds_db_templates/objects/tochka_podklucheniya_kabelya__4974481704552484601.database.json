@@ -1,0 +1,89 @@
+{
+  "format": "spds-db-element-snapshot-v1",
+  "source": "pgsql:localhost:nspds240",
+  "exportedAt": "2026-12-30T08:47:00+06",
+  "element": {
+    "Time": "2025-03-07T12:43:13+06:00",
+    "Folder": 1063,
+    "MCSUID": 4974481704552484601,
+    "UserID": 2,
+    "Counter": 30643,
+    "Preview": "\\x01000000880000004a00000049000000b6090000b7090000000000000000000000fa000000fa000020454d4600000100280600005a000000030000000e0000006c00000000000000000a000040060000800200009001000000000000000000000000000000c40900801a060021041f04140421040000500072006500760069006500770000000000110000000c00000008000000090000001000000064fa000000fa00000b0000001000000064fa000000fa0000260000001c00000001000000000000000100000000000000000000fe250000000c000000010000001b0000001000000000050000b7090000360000001000000061050000b30900003600000010000000c2050000a70900003600000010000000210600009409000036000000100000007e060000790900003600000010000000d9060000560900003600000010000000310700002d090000360000001000000085070000fc0800003600000010000000d5070000c508000036000000100000002008000087080000360000001000000066080000440800003600000010000000a7080000fb0700003600000010000000e1080000ae0700003600000010000000150900005b07000036000000100000004209000005070000360000001000000068090000ac0600003600000010000000870900005006000036000000100000009e090000f10500003600000010000000ae090000910500003600000010000000b6090000310500003600000010000000b6090000cf0400003600000010000000ae0900006f04000036000000100000009e0900000f040000360000001000000087090000b003000036000000100000006809000054030000360000001000000042090000fb020000360000001000000015090000a50200003600000010000000e1080000520200003600000010000000a708000005020000360000001000000066080000bc010000360000001000000020080000790100003600000010000000d50700003b01000036000000100000008507000004010000360000001000000031070000d30000003600000010000000d9060000aa00000036000000100000007e060000870000003600000010000000210600006c0000003600000010000000c2050000590000003600000010000000610500004d0000003600000010000000000500004900000036000000100000009f0400004d00000036000000100000003e040000590000003600000010000000df0300006c00000036000000100000008203000087000000360000001000000027030000aa0000003600000010000000cf020000d300000036000000100000007b0200000401000036000000100000002b0200003b0100003600000010000000e00100007901000036000000100000009a010000bc0100003600000010000000590100000502000036000000100000001f010000520200003600000010000000eb000000a50200003600000010000000be000000fb02000036000000100000009800000054030000360000001000000079000000b00300003600000010000000620000000f0400003600000010000000520000006f04000036000000100000004a000000cf04000036000000100000004a0000003105000036000000100000005200000091050000360000001000000062000000f105000036000000100000007900000050060000360000001000000098000000ac0600003600000010000000be000000050700003600000010000000eb0000005b07000036000000100000001f010000ae070000360000001000000059010000fb07000036000000100000009a010000440800003600000010000000e00100008708000036000000100000002b020000c508000036000000100000007b020000fc0800003600000010000000cf0200002d09000036000000100000002703000056090000360000001000000082030000790900003600000010000000df0300009409000036000000100000003e040000a709000036000000100000009f040000b3090000360000001000000000050000b709000027000000180000000200000000000000000000fe00000000250000000c00000002000000250000000c000000010000002a00000018000000ff040000b609000000050000b70900000e00000014000000000000001000000014000000280600003d9afe470100040000000100000000000000",
+    "PartType": 268468224,
+    "ObjectClass": 820,
+    "TargetElement": 0
+  },
+  "documents": [
+    {
+      "GUID": "a948f4e1-9f22-4d45-825e-bafe8b8ffab3",
+      "Text": "{E318FD91-96FA-4E03-8C86-58621E84C6CB}",
+      "Time": "2022-11-22T16:28:39+06:00",
+      "Type": 0,
+      "Counter": 110571,
+      "Element": 30643,
+      "ModelID": 4194304,
+      "NameRID": 0,
+      "Preview": null,
+      "ViewType": 0,
+      "SystemName": "ContainerInfo",
+      "DataHex": null
+    },
+    {
+      "GUID": "8fede9a9-9b25-0d4f-bc41-502d9ab68bc5",
+      "Text": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>\n<root version=\"2.1\">\n  <Templates>\n    <Template object=\"McConnection.McConnectorObj2\">\n      <group userName=\"Параметры объекта\">\n        <prop sysName=\"TemplateGraphics\" userName=\"TemplateGraphics\" ctrlType=\"EditBox\" dataType=\"string\" value=\"BgAAAAAAAQBKAgAAHAAAAOMEAAAAAAAAAAAAACACARym8J6u+GV9R49zqWMkJuYeIAUHDSQ85BN2VbZCqGRqGBUBCOwEAAAAJgIBAwICMiABASIaIgMEMd4LIjIDBQAAAPwD/gQiKSYCAR8BAwMAQBorNDk5IiYCATEyAwJkHwMiGh8BIhofASIaGiABARkBMyIWA80BBcgBAAAGAAAAAAABAKwBAAAcAAAA4wQAAAAAAAAAAAAAIAIBEwOfAZsBAAABAQcaTQBjAEcAcgBhAHAAaABpAGMAcwBPAGIAagABCk0AYQBqAG8AcgACCk0AaQBuAG8AcgADDEcAQwBvAHUAbgB0AAQERwAwAAUIRABhAHQAYQAGBEcAMQAHBjEALgAyAAkBBjEALgAzAAkBBjEALgA0AAkCCjEALgA1AC4AMgAJAQoxAC4ANQAuADMACQEKMQAuADUALgA2AAGGfwYAAAAAAAAAYwAAABwAAADjBAAAAAAAAAAAAAAPAmAfAQMEADECHwIDAgMCAgICJgIBAgMCAQkCJ90CEiIEPgQ7BEkEOAQ9BDAEIAA7BDgEPQQ4BDgEIAAwAC4AMgA1AAIBAgADAgEaLDAuJQYYLURU+yEZQAYA1sYdqrXxPxoKMQAuADcALgAyAAkBCjEALgA3AC4AMwAJAQoxAC4ANwAuADYAAYZWBgAAAAAAAAA6AAAAHAAAAOMEAAAAAAAAAAAAAA8CNx8BAwMAMQMCAR8CAwIDAgICAiYCAQIDAgEJAgTuAgEwAgECAAMCAhoLAgsGANbGHaq18T8lJRo6MgMCARoaIho=\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"InsertPoint\" userName=\"InsertPoint\" ctrlType=\"StaticBox\" dataType=\"point3d\" value=\"(1.10685168868565; 0; 0)\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocParam\" userName=\"AssocParam\" ctrlType=\"EditBox\" dataType=\"real\" value=\"1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocGSMarker\" userName=\"AssocGSMarker\" ctrlType=\"EditBox\" dataType=\"int\" value=\"-1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AssocData\" userName=\"AssocData\" ctrlType=\"EditBox\" dataType=\"int64\" value=\"1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"TemplateTrace\" userName=\"Шаблон трассы\" ctrlType=\"EditBox\" dataType=\"int64\" value=\"0\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"AttachToTrace\" userName=\"Привязка к трассе\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Ось\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomName\" userName=\"Наименование\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Точка подключения кабеля\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomId\" userName=\"Номер\" ctrlType=\"EditBox\" dataType=\"uint\" value=\"12\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"HasDirection\" userName=\"Направление коннектора\" ctrlType=\"CheckBox\" dataType=\"bool\" value=\"False\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"ConnectType\" userName=\"Тип соединения\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Электроснабжение\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"ExistedLinks\" userName=\"Существующие соединения\" ctrlType=\"EditBox\" dataType=\"string\" value=\"\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Свойства\">\n        <prop sysName=\"SystemComboBox_layer\" userName=\"Слой\" ctrlType=\"SystemComboBox\" dataType=\"layer\" value=\"СПДС_КИПиА - кабель на схеме\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_color\" userName=\"Цвет\" ctrlType=\"SystemComboBox\" dataType=\"color\" value=\"ByLayer\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_lineweight\" userName=\"Вес линии\" ctrlType=\"SystemComboBox\" dataType=\"lineweight\" value=\"35\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_linetype\" userName=\"Тип линии\" ctrlType=\"SystemComboBox\" dataType=\"linetype\" value=\"Continuous\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Автоматизация (АТХ)\">\n        <prop sysName=\"cableFullName\" userName=\"Поз. кабеля\" ctrlType=\"EditBox\" dataType=\"string\" value=\"C-123\" depend=\"Double\" readonly=\"False\" />\n      </group>\n      <Markers />\n    </Template>\n  </Templates>\n</root>",
+      "Time": "2022-11-22T16:28:39+06:00",
+      "Type": 0,
+      "Counter": 110570,
+      "Element": 30643,
+      "ModelID": 4194304,
+      "NameRID": 4,
+      "Preview": null,
+      "ViewType": 0,
+      "SystemName": "Template",
+      "DataHex": null
+    }
+  ],
+  "resources": [
+    {
+      "Czech": null,
+      "French": null,
+      "German": null,
+      "Korean": null,
+      "Polish": null,
+      "Chinese": null,
+      "Counter": 2072957,
+      "Element": 30643,
+      "English": null,
+      "Russian": "Точка подключения кабеля",
+      "Spanish": null,
+      "ElementRID": 1,
+      "Identificator": null
+    },
+    {
+      "Czech": null,
+      "French": null,
+      "German": null,
+      "Korean": null,
+      "Polish": null,
+      "Chinese": null,
+      "Counter": 2072958,
+      "Element": 30643,
+      "English": null,
+      "Russian": "Template",
+      "Spanish": null,
+      "ElementRID": 4,
+      "Identificator": null
+    }
+  ],
+  "tables": [],
+  "counts": {
+    "documents": 2,
+    "resources": 2,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+  },
+  "data_encoding": "hex (DataHex: hex-байты через пробел)",
+  "publication_note": "Documents.Data перенесены из DataBase64 в DataHex (hex-байты через пробел); содержимое элемента не изменено"
+}

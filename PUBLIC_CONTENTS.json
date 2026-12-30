@@ -81,7 +81,7 @@
     },
     {
       "path": ".github/workflows/tests.yml",
-      "sha256": "ef5ac4f38b2ab8087f803c866c99c74f2a8a92daecd322dcd9b3984cc33d16ff",
+      "sha256": "f6207776860de3acb7230169659046d3650fe032d05fd442e28cb249913e387c",
       "origin": "authored_product_content"
     },
     {
@@ -316,7 +316,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "b1efb572dbf2aa96eba4d6b3ff02271383e97a9470ffff3aac8a1622400e37cf",
+      "sha256": "dac30ca16de9416d415f01ca15d329683261e6c2a54de1984dd354d77fc149c1",
       "origin": "authored_product_content"
     },
     {
@@ -396,7 +396,7 @@
     },
     {
       "path": "docs/PUBLIC_STATUS.md",
-      "sha256": "07ceb5ba5615295144779ec1c077a30dbf210dae05ae10baf87e53149ddfccf1",
+      "sha256": "d3a8bc8bd309bf8a5c7b594f1cfe15b093a2a500bcbf1c7882bbe3cad55ba987",
       "origin": "authored_product_content"
     },
     {
@@ -996,7 +996,7 @@
     },
     {
       "path": "examples/svp/README.md",
-      "sha256": "2ee6dbbefb1618fc8e874b907a324a1f8c1a4e97119ee54ab7fedf5ef559ad9b",
+      "sha256": "2b1328883f89125344b35c68abdffb0f1558a031ea2ba0222bb225bc99ff7df8",
       "origin": "authored_product_content"
     },
     {
@@ -2021,7 +2021,7 @@
     },
     {
       "path": "knowledge/mcp/README.md",
-      "sha256": "5c631591e726605414ce7b9d5d649fcc4ed1d3cc08103193be7b63f58805ec47",
+      "sha256": "f0ce4379d9c97385e61777c0846e4585a73f1004ee32c32e43989959f4bc6c38",
       "origin": "authored_knowledge"
     },
     {
@@ -2046,7 +2046,7 @@
     },
     {
       "path": "knowledge/spds/04_ELEMENT_DB_TABLES.md",
-      "sha256": "c962515da412edf68a00dc4b314d1fc9cf752cd2e2d655fa6b0a5de5117d3d21",
+      "sha256": "51d295cd1aaf1f719a68ed34ec6eaf0684b5346a22d2a0e005a4c10fe8c9c6f6",
       "origin": "authored_knowledge"
     },
     {
@@ -2136,7 +2136,7 @@
     },
     {
       "path": "knowledge/spds/22_FORM_CODEC.md",
-      "sha256": "8e5827fda13ccdf4147322ebe23bc78ae8b81687c07faa9c8b4959a12a421f47",
+      "sha256": "c717d8a85395dac1251e939002f8578e6806247af74a8667581c4eab8857fad8",
       "origin": "authored_knowledge"
     },
     {
@@ -2206,7 +2206,7 @@
     },
     {
       "path": "knowledge/spds/37_DATABASE_TEMPLATE_POLICY.md",
-      "sha256": "449404293a5d9bfaa7aac828ff59e5342ce6e04705289d063cf1033876fbf506",
+      "sha256": "4a581ad9472483169e338c83c4f5c12beb5fdd0e463a9a1cd223b72ddc84973a",
       "origin": "authored_knowledge"
     },
     {
@@ -2216,7 +2216,7 @@
     },
     {
       "path": "knowledge/spds/README.md",
-      "sha256": "896e63aa3adc4cbd4ac9fd84035b6f464eb367bfdb7b40634ae231edcded1ebf",
+      "sha256": "671874c367dde47aa90ea19accd351d4f0972da8a10da40b1a1567b2b9e66bdf",
       "origin": "authored_knowledge"
     },
     {
@@ -2531,7 +2531,7 @@
     },
     {
       "path": "skills/svp-wiring-scheme/SKILL.md",
-      "sha256": "40e3415f305a95828b4aa33a2e036c772fc66b090105faa98cb54a97b8af766a",
+      "sha256": "0de8fbe75304e88b89a7007b3e5c2c808690bda42f7fcfc192781620b10f127f",
       "origin": "authored_skill"
     },
     {
@@ -2831,7 +2831,7 @@
     },
     {
       "path": "tools/nanocad-combine/README.md",
-      "sha256": "713243b4cd6e550941a90d1bd589fc895e0df2b0748b389292c7bd5ca9fef82d",
+      "sha256": "3023a368d9282da78efd44761289ab39f034a30d73cce556d4863bb3de3ee99b",
       "origin": "authored_product_content"
     },
     {
@@ -2841,7 +2841,7 @@
     },
     {
       "path": "tools/nanocad-combine/activity_ui.py",
-      "sha256": "0d50c939cdd92d6812f4ca44b8723872ed79fa437eb9c798421cba66f17a47cb",
+      "sha256": "bf5da34b32ad4d44128e4481db6128962bc8d376003d22b73cb64955b88a381f",
       "origin": "authored_product_content"
     },
     {
@@ -2896,7 +2896,7 @@
     },
     {
       "path": "tools/nanocad-combine/spds_server.py",
-      "sha256": "f77c475224c66af6a070cfae8ce05317917c93439cef487055f59ef93c364029",
+      "sha256": "1c401eb316bd4e47bd39a403bf4c57b45c62b5dafb658c3b9e2fc1e8f4090125",
       "origin": "authored_product_content"
     },
     {
@@ -2906,7 +2906,7 @@
     },
     {
       "path": "tools/nanocad-combine/test_activity_ui.py",
-      "sha256": "181262bc79511036731281fe265034438a32fd9bd4afdc9e039b1a0900b92373",
+      "sha256": "6a65ec86a3811a0df4a4fb1867002c94b23619445c86a3707a7640125817576a",
       "origin": "authored_product_content"
     },
     {
@@ -2921,7 +2921,7 @@
     },
     {
       "path": "tools/nanocad-combine/test_gateway.py",
-      "sha256": "1fe64872dccc98a8ee495d43650f2a6c2d9a2f6fd6b111945a62fa6fdc681b0e",
+      "sha256": "93e7ed14e6b09b3ec45f6ed6fd61f9ce012fbb8307ce8375a0a378325508b502",
       "origin": "authored_product_content"
     },
     {
@@ -11321,7 +11321,7 @@
     },
     {
       "path": "examples/svp/svp_length_autospec/README.md",
-      "sha256": "b344c892540204886c65c9e3ee788173203475e3c6246e22d151d4b16f620b49",
+      "sha256": "84e84ee047d14e3f2ddffaa392166df61afe4ea96578bf25e464668e680d7ab5",
       "origin": "authored_product_content"
     },
     {
@@ -11347,6 +11347,126 @@
     {
       "path": "examples/svp/svp_length_autospec/generator/sheets.py",
       "sha256": "d7fad2d84acd812a906340189521ecc38e398465269c3bdd6774b1d1b909f08b",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/spds_db/snapshot_export.py",
+      "sha256": "d337e53022254beba82936b1f6656185986e964a9cbedb36d19dbf53eee890a9",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/spds_db/snapshot_restore.py",
+      "sha256": "3428cf43931af8ca321f7d38dc606bc14c01eb539a4041ab902e0193e6cb7126",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/spds_db/README.md",
+      "sha256": "db1fe080fe4e46438f2fd49787c8f5d94fb5697275f144f20ce05456a8d6c5ab",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tests/test_spds_snapshot_tools.py",
+      "sha256": "5b7ed9a15bbfc34b127aa98dfb09696524018ebeb002f6e45d0c874aecd809c6",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/README.md",
+      "sha256": "81f04b4e417b7ea5349e2871e5da983b3b0fc08f81144d69aca9b7496fca148a",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/index.json",
+      "sha256": "abacc919be9d4a155adb0c6b668b6cbd0360a990279a1324fbeaa806e3f19501",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/dlina_kabelya__5867240038996249724.database.json",
+      "sha256": "3f34385888e8705e5615bbc0c8af63f23774305c0a330617b24d92c67d85e414",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/kabel_i_sposob_prokladki__5779737567157818921.database.json",
+      "sha256": "84760be8c397c4c10e85954a4d4ac385318d87104548c78e288b6e1808cb7e05",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/kabel_kipia_trace__5338861761166525758.database.json",
+      "sha256": "9f8d750623eccc6425a4ccc7433ebd6c97bf8b56dc3b283918a0e99ac0ae06f5",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/kabelny_marker__5079389768976474628.database.json",
+      "sha256": "1d4e0279d739fc082ab0cc9df5e6de90c407c722b120e654935068ca77b3b487",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/kabelny_marker_korobki__6041628151032438463.database.json",
+      "sha256": "5ca5b4d73e8c784522f611a82527a01d2f6d7b59d2d27862eb1bb6093db61990",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/kip_s_kabelem_v1__6129448862968939297.database.json",
+      "sha256": "74a8869d369dbb4b5798653fb8ff62a3060e71fcb31e4ca543ee92823dbe0f70",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/kipia_shema_vneshnih__5767403248786411062.database.json",
+      "sha256": "81c4a67423405774ede52b2b8cc65ac23259615b56812e2cc858288b7dd88113",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/klemmnaya_korobka__5246987148440947793.database.json",
+      "sha256": "bc51041f3e81800bdda995d0da6a53a8eeb2abf860300fa1596f88c9e6720202",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/korobka_s_1_kabelem__5890347166962791695.database.json",
+      "sha256": "3bf4b3a10d758fa24f9d7910de61e63088b114ae0d361b1b2e073fb99b2e425b",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/perechen_elementov__5525139739717999387.database.json",
+      "sha256": "83f2db12e7a972d1c6df30bbf999a6c046e08fa5e7ea83047d373b38a075bf13",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/tochka_podklucheniya_kabelya__4974481704552484601.database.json",
+      "sha256": "794408d2d4b67f9742a21d553abe64beb7b2480b0e9b958cb96dcdb2554595cf",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/uglovaya_spec_shem_vneshnih__6235818812692995857.database.json",
+      "sha256": "0b0699b3d250eca896db121b09b0ea5cfcd9dfc0560bb4adf302e0bd1e85ff62",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/uglovaya_spec_v1__4926892184123249601.database.json",
+      "sha256": "2ee63a1dedccfd14c30391d00ed0497257c90658b8c664bcb7de12778f602a31",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/uglovaya_spec_ver2__4829842146260990816.database.json",
+      "sha256": "4999ee3ca8264bc8693b10bdba779fadf677860c25e9e815a828d1d4d3c7a37d",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/uglovaya_spec_ver3__5577592112116068051.database.json",
+      "sha256": "839f651e6f4777b1b141b4bf7ccd2c48706e64315100c1c2401c8a7adba7fb3c",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "examples/svp/svp_length_autospec/spds_db_templates/objects/zazemlenie_pe_fe__6071661467881437979.database.json",
+      "sha256": "6943e3f400002b4c670fa9508e5e9d0289ee0894cda47ca6f3ad09d3a525ac9b",
+      "origin": "vendored_upstream"
+    },
+    {
+      "path": "tools/nanocad-combine/spds_snapshots.py",
+      "sha256": "8cc452aa68adbb6ce529c4f5a79425b83cba90ab51b3e846142ac8b3aaebe487",
+      "origin": "authored_product_content"
+    },
+    {
+      "path": "tools/nanocad-combine/test_spds_snapshots.py",
+      "sha256": "00ac17c70b23616f9123333b96d27a3d4c28da20d0b7a7591ef5d442969a7450",
       "origin": "authored_product_content"
     }
   ]

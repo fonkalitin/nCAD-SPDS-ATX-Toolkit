@@ -29,7 +29,8 @@
 - исходники загрузчика `PRPR_APISTART_NC`, шлюз MCP и адаптеры CAD/СПДС;
 - скрипты первого запуска, навыки, знания и учебные примеры;
 - учебные листы схем внешних со составом, DXF A2 и PNG;
-- учебные отчёты проверки, JSON-шаблоны и черновики документов марки.
+- учебные отчёты проверки, JSON-шаблоны и черновики документов марки;
+- JSON-снимки 16 шаблонов БД СПДС ([spds_db_templates](examples/svp/svp_length_autospec/spds_db_templates/README.md)), CLI `tools/spds_db/snapshot_export.py` / `snapshot_restore.py` и MCP `spds__snapshot.catalog|inspect|validate|export|restore` ([knowledge/mcp/README.md](knowledge/mcp/README.md)) для переноса БД → JSON → БД (Elements, Documents, Resources, Tables/TableColumns/TableRows/TableValues; проверены SQL round-trip и MCP на отдельной чистой БД, host-приёмка не заявлена).
 
 Отдельно ставятся nanoCAD 26 x64 и модуль СПДС. SDK и host-библиотеки берутся из установленного продукта. Исходники заказчика и комплекты с шифром объекта в поставку не входят.
 
@@ -62,11 +63,11 @@
 | [SVP_2FT_LT_TT](examples/svp/svp_2ft_lt_tt/README.md) | FT101/FT102 через JBAI101; TE101 → TT101 и LT201 напрямую |
 | [Учебная книга, 22 листа](examples/svp/svp_book/README.md) | площадка А, парк ёмкостей, резервуары, эстакады |
 | [Сгенерированная книга DWG](examples/svp/generated_book/README.md) | книга схем внешних и листов марки в одном DWG |
-| [SVP_LENGTH_AUTOSPEC_r3](examples/svp/svp_length_autospec/README.md) | «Насосная №1. Давление бачков»: канонический лист + 4 маркера «Длина кабеля» → штатная угловая спецификация (автосуммы); объектные выноски кабелей — опция (пока не включены) |
+| [SVP_LENGTH_AUTOSPEC_r3](examples/svp/svp_length_autospec/README.md) | «Насосная №1. Давление бачков»: канонический лист + 4 маркера «Длина кабеля» → штатная угловая спецификация (автосуммы); объектные выноски кабелей — опция (пока не включены); [JSON-снимки шаблонов БД СПДС](examples/svp/svp_length_autospec/spds_db_templates/README.md) |
 
 ![Лист схемы соединений внешних проводок](examples/svp/generated_book/SVP_KIP_BAZA_r12_NS_PT.png)
 
-Интерактивный вариант того же листа: [svp_length_autospec](examples/svp/svp_length_autospec/README.md) — нативные маркеры «Длина кабеля» и штатная угловая спецификация СПДС (длины и материалы пересчитываются автоматически; объектные выноски кабелей в эталон пока не включены — это опция, полная схема будет с ними и со связанными с ними засечками на кабелях).
+Интерактивный вариант того же листа: [svp_length_autospec](examples/svp/svp_length_autospec/README.md) — нативные маркеры «Длина кабеля» и штатная угловая спецификация СПДС (длины и материалы пересчитываются автоматически; объектные выноски кабелей в эталон пока не включены — это опция, полная схема будет с ними и со связанными с ними засечками на кабелях). Шаблоны БД для этого листа приложены JSON-снимками в [spds_db_templates](examples/svp/svp_length_autospec/spds_db_templates/README.md) и переносятся CLI `tools/spds_db/snapshot_export.py` / `snapshot_restore.py` и MCP `spds__snapshot.*`.
 
 Задание: [сгенерировать схемы внешних по P&ID или таблице данных](examples/prompts/01-generate-svp.md). Обзор примеров: [examples/svp/README.md](examples/svp/README.md).
 

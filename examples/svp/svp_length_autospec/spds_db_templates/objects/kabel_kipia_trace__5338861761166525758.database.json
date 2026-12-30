@@ -1,0 +1,89 @@
+{
+  "format": "spds-db-element-snapshot-v1",
+  "source": "pgsql:localhost:nspds240",
+  "exportedAt": "2026-12-30T08:47:00+06",
+  "element": {
+    "Time": "2025-03-07T14:14:49+06:00",
+    "Folder": 1061,
+    "MCSUID": 5338861761166525758,
+    "UserID": 2,
+    "Counter": 30627,
+    "Preview": "\\x0100000088000000ff0400004800000000050000b7090000000000000000000000fa000000fa000020454d4600000100a801000012000000030000000e0000006c00000000000000000a000040060000800200009001000000000000000000000000000000c40900801a060021041f04140421040000500072006500760069006500770000000000110000000c00000008000000090000001000000064fa000000fa00000b0000001000000064fa000000fa000027000000180000000100000000000000007fff0000000000250000000c00000001000000260000001c00000002000000000000000100000000000000007fff00250000000c000000020000002a00000018000000ff040000480000000005000049000000250000000c00000001000000250000000c000000020000002a00000018000000ff040000b609000000050000b7090000250000000c000000020000001b0000001000000000050000490000003600000010000000000500009a050000360000001000000000050000ed040000360000001000000000050000b70900000e00000014000000000000001000000014000000a80100003d9afe470100040000000100000000000000",
+    "PartType": 268468224,
+    "ObjectClass": 821,
+    "TargetElement": 0
+  },
+  "documents": [
+    {
+      "GUID": "2c61e957-2cec-8744-9dbf-1f21ea658f3e",
+      "Text": "{E318FD91-96FA-4E03-8C86-58621E84C6CB}",
+      "Time": "2025-03-07T14:14:49+06:00",
+      "Type": 0,
+      "Counter": 110473,
+      "Element": 30627,
+      "ModelID": 4194304,
+      "NameRID": 0,
+      "Preview": null,
+      "ViewType": 0,
+      "SystemName": "ContainerInfo",
+      "DataHex": null
+    },
+    {
+      "GUID": "30916596-b2bc-584c-919d-2fd632d0b276",
+      "Text": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>\n<root version=\"2.1\">\n  <Templates>\n    <Template object=\"McConnection.McTraceObj2\">\n      <group userName=\"Параметры объекта\">\n        <prop sysName=\"CustomLT\" userName=\"Тип линии\" ctrlType=\"ComboBox\" dataType=\"string\" value=\"ByLayer\" depend=\"Internal\" readonly=\"False\" fixed=\"True\">\n          <ListItems />\n        </prop>\n        <prop sysName=\"OffsetStep\" userName=\"OffsetStep\" ctrlType=\"EditBox\" dataType=\"real\" value=\"1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"Directional\" userName=\"Directional\" ctrlType=\"CheckBox\" dataType=\"bool\" value=\"True\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomName\" userName=\"Наименование\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Кабель КИПиА\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"CustomId\" userName=\"Номер\" ctrlType=\"EditBox\" dataType=\"uint\" value=\"1\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"ConnectType\" userName=\"Тип соединения\" ctrlType=\"EditBox\" dataType=\"string\" value=\"Кабель\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Свойства\">\n        <prop sysName=\"SystemComboBox_layer\" userName=\"Слой\" ctrlType=\"SystemComboBox\" dataType=\"layer\" value=\"КИПиА - кабель на схеме\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_color\" userName=\"Цвет\" ctrlType=\"SystemComboBox\" dataType=\"color\" value=\"RGB(0,127,255)\" depend=\"Internal\" readonly=\"False\" />\n        <prop sysName=\"SystemComboBox_lineweight\" userName=\"Вес линии\" ctrlType=\"SystemComboBox\" dataType=\"lineweight\" value=\"60\" depend=\"Internal\" readonly=\"False\" />\n      </group>\n      <group userName=\"Автоматизация (АТХ)\">\n        <prop sysName=\"PosKIP\" userName=\"Поз. КИПиА\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112\" depend=\"Double\" readonly=\"False\" />\n      </group>\n      <group userName=\"Провода\">\n        <prop sysName=\"wire1\" userName=\"wire1\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112+\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"wire2\" userName=\"wire2\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112-\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"wire3\" userName=\"wire3\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112-3\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"wire4\" userName=\"wire4\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112-4\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"wire5\" userName=\"wire5\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112-5\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"wire6\" userName=\"wire6\" ctrlType=\"EditBox\" dataType=\"string\" value=\"PT112-6\" depend=\"Double\" readonly=\"False\" />\n      </group>\n      <group userName=\"Автоматизация (АТХ)\">\n        <prop sysName=\"cableFullName\" userName=\"Поз. кабеля\" ctrlType=\"EditBox\" dataType=\"string\" value=\"C-PT112\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"Wires\" userName=\"Кол-во проводов\" ctrlType=\"EditBox\" dataType=\"string\" value=\"В корпусе - 2 клеммы\" depend=\"Double\" readonly=\"False\" />\n      </group>\n      <group userName=\"Кабельная линия\">\n        <prop sysName=\"cabL\" userName=\"Длина кабельной линии\" ctrlType=\"EditBox\" dataType=\"string\" value=\"10\" depend=\"Double\" readonly=\"False\" />\n        <prop sysName=\"CableType\" userName=\"Тип кабеля\" ctrlType=\"EditBox\" dataType=\"string\" value=\"\" depend=\"Double\" readonly=\"False\" />\n      </group>\n      <Markers />\n    </Template>\n  </Templates>\n</root>",
+      "Time": "2025-03-07T14:14:49+06:00",
+      "Type": 0,
+      "Counter": 110472,
+      "Element": 30627,
+      "ModelID": 4194304,
+      "NameRID": 4,
+      "Preview": null,
+      "ViewType": 0,
+      "SystemName": "Template",
+      "DataHex": null
+    }
+  ],
+  "resources": [
+    {
+      "Czech": null,
+      "French": null,
+      "German": null,
+      "Korean": null,
+      "Polish": null,
+      "Chinese": null,
+      "Counter": 2069964,
+      "Element": 30627,
+      "English": null,
+      "Russian": "Кабель КИПиА",
+      "Spanish": null,
+      "ElementRID": 1,
+      "Identificator": null
+    },
+    {
+      "Czech": null,
+      "French": null,
+      "German": null,
+      "Korean": null,
+      "Polish": null,
+      "Chinese": null,
+      "Counter": 2069965,
+      "Element": 30627,
+      "English": null,
+      "Russian": "Template",
+      "Spanish": null,
+      "ElementRID": 4,
+      "Identificator": null
+    }
+  ],
+  "tables": [],
+  "counts": {
+    "documents": 2,
+    "resources": 2,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+  },
+  "data_encoding": "hex (DataHex: hex-байты через пробел)",
+  "publication_note": "Documents.Data перенесены из DataBase64 в DataHex (hex-байты через пробел); содержимое элемента не изменено"
+}

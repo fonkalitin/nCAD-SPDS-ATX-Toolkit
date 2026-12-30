@@ -85,6 +85,10 @@ Resources                             локализация (Russian, …) по
 
 Параллельная правка psql и открытого редактора СПДС затирает скрипт: один канал за раз.
 
+### Перенос строк таблиц
+
+Строки `Tables` / `TableColumns` / `TableRows` / `TableValues` вместе с `Elements`, `Documents` и `Resources` переносятся JSON-снимками: `tools/spds_db/snapshot_export.py` (БД → снимок, только SELECT) и `tools/spds_db/snapshot_restore.py` (снимок → БД, новые Counter и переназначение TableID/ColumnID/RowID). Те же операции доступны в MCP: `spds__snapshot.export`, `spds__snapshot.restore`, `spds__snapshot.inspect`, `spds__snapshot.validate`, `spds__snapshot.catalog` — см. [knowledge/mcp/README.md](../mcp/README.md). Пример — [spds_db_templates](../../examples/svp/svp_length_autospec/spds_db_templates/README.md): у 3 из 16 шаблонов есть таблицы данных (6 таблиц, 16 колонок, 144 строки, 437 значений). Восстанавливать только в новую/изолированную БД или копией под новым MCSUID.
+
 ---
 
 ## 5. Как это ложится на CustomEntity

@@ -13,6 +13,7 @@ jobs:
       - run: python tools/run_ci_tests.py
       - run: python -m unittest discover -s tools/nanocad-mcp -q
       - run: python -m unittest discover -s tools/nanocad-combine -p test_gateway.py -q
+      - run: python -m unittest discover -s tools/nanocad-combine -p test_spds_snapshots.py -q
       - run: python -m unittest discover -s tools/nanocad-combine -p test_svp_server.py -q
       - run: python -m unittest discover -s tools/nanocad-combine -p test_blocks_markers.py -q
       - run: python -m unittest discover -s tools/atx-wiring -q

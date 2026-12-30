@@ -1,0 +1,598 @@
+{
+ "format": "svp-spds-db-template-map-v1",
+ "source_db": "локальная БД элементов nanoCAD СПДС (PostgreSQL nspds240, localhost:5432); MCSUID проверены также по каталогу knowledge/atx/etalon/spds_db_svp_templates.json",
+ "snapshot_format": "spds-db-element-snapshot-v1: Elements + Documents(DataBase64|DataHex) + Resources + Tables/TableColumns/TableRows/TableValues; бинарные Documents.Data в публичном наборе — DataHex (hex-байты через пробел), инструменты понимают также DataBase64",
+ "restore_tools": {
+  "export": "tools/spds_db/snapshot_export.py",
+  "restore": "tools/spds_db/snapshot_restore.py",
+  "note": "snapshot_export.py — БД → JSON-снимок (только SELECT); snapshot_restore.py — JSON-снимок → Elements + Documents + Resources + Tables/TableColumns/TableRows/TableValues в целевой БД (новые Counter, MCSUID сохраняется), папку создаёт по нейтрализованному folder_path. Проверено round-trip на отдельной чистой БД со схемой nspds240."
+ },
+ "about_mcdi": "Бинарные .mcdi не публикуются: переносимое представление — JSON-снимки + tools/spds_db/snapshot_export.py и snapshot_restore.py. Настоящие .mcdi при необходимости экспортируются из UI nanoCAD (Мастер объектов / База элементов).",
+ "folder_path_note": "folder_path — нейтрализованный путь папки для создания в чистой БД (организационные корни локальной БД опущены). leaf-имя папки — в поле folder.",
+ "role_groups": {
+  "core": "Использованы в итоговом эталоне SVP_LENGTH_AUTOSPEC_r3.dwg",
+  "related_probe": "Использованы в первой попытке/пробах; ограничения зафиксированы",
+  "cable_object_markers_option": "Связанные объектные маркеры кабелей/трассы/сборки — опция полной схемы (в r3 не включены)",
+  "alternative_rejected": "Альтернативные таблицы-отчёты, проверенные и отклонённые"
+ },
+ "counts": {
+  "objects": 16,
+  "bytes": 5587836
+ },
+ "objects": [
+  {
+   "mcsuid": "5577592112116068051",
+   "name": "Угловая спецификация для схемы внешних (ver.3)",
+   "slug": "uglovaya_spec_ver3",
+   "object_class": 601,
+   "kind": "McTable (прототип таблицы-отчёта)",
+   "folder_id": 1061,
+   "folder": "Схемы внешних проводок",
+   "changed": "2026-01-15",
+   "file": "objects/uglovaya_spec_ver3__5577592112116068051.database.json",
+   "sha256": "02eacb9dfca206c55ab4384f54d9957b4af667a573a8f5dbdcf15ad4a20193a7",
+   "bytes": 918991,
+   "counts": {
+    "documents": 1,
+    "resources": 1,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "role_group": "core",
+   "status": "used_in_final",
+   "description": "Штатная таблица-отчёт «Угловая спецификация для схемы внешних (ver.3)» — перечень элементов. В эталоне SVP_LENGTH_AUTOSPEC_r3 — таблица id 1526: 18 источников переведены в область «Документ»; строки-источники ReportSource 9..16, 18, 19 (matType3..10, 11, 12) переведены на константные имена материалов, чтобы движок не перемешивал группы (принадлежности под своим заголовком, заземление под «Материалы для заземления»); количества/единицы/примечания динамические из маркеров.",
+   "used_in_example": "SVP_LENGTH_AUTOSPEC_r3.dwg: report table id 1526; 45/250 м, рукава 9/3 м, вводы 6/2 шт., 6 принадлежностей, 2 позиции заземления",
+   "folder_path": [
+    "Схемы внешних проводок"
+   ]
+  },
+  {
+   "mcsuid": "5867240038996249724",
+   "name": "Длина кабеля",
+   "slug": "dlina_kabelya",
+   "object_class": 648,
+   "kind": "McUMarker",
+   "folder_id": 1063,
+   "folder": "Кабель",
+   "changed": "2026-01-15",
+   "file": "objects/dlina_kabelya__5867240038996249724.database.json",
+   "sha256": "39525a1be5656533ed5434773df21c00b83960c854f97d939c005baa081554dc",
+   "bytes": 826677,
+   "counts": {
+    "documents": 10,
+    "resources": 1708,
+    "tables": 2,
+    "tableColumns": 2,
+    "tableRows": 21,
+    "tableValues": 21
+   },
+   "documents": [
+    "CustomForm",
+    "DataStorage",
+    "Marker",
+    "Без засечки",
+    "С засечкой",
+    "С засечкой - кабель + мат.№1",
+    "С засечкой - кабель + мат.№1 + №2",
+    "С засечкой - кабель + мат.№2",
+    "С засечкой – только кабель",
+    "Только засечка"
+   ],
+   "role_group": "core",
+   "status": "used_in_final",
+   "description": "Нативный маркер «Длина кабеля» (единица, длины, материалы). Точка вставки — центр косой засечки, три строки текста справа (+2.03 мм): cabL unit1, matType1L unit2, matType2L unit3. Слоты matType3..12 — принадлежности/заземление (заполнены на маркере магистрали). Значения по умолчанию (ИнСил, ТУ, matType1L=3, matType2L=2, matType3..12L) обязательно перезаписывать/очищать.",
+   "used_in_example": "SVP_LENGTH_AUTOSPEC_r3.dwg: 4 маркера — id 1528 (C-PT2), 1530 (C-PT3), 1531 (C-PT4), 1532 (C-JBAI02, с материалами)",
+   "folder_path": [
+    "Схемы внешних проводок",
+    "Кабель"
+   ]
+  },
+  {
+   "mcsuid": "5767403248786411062",
+   "name": "КИПиА на схеме внешних",
+   "slug": "kipia_shema_vneshnih",
+   "object_class": 648,
+   "kind": "McUMarker",
+   "folder_id": 1062,
+   "folder": "Прибор с проводами",
+   "changed": "2025-03-07",
+   "file": "objects/kipia_shema_vneshnih__5767403248786411062.database.json",
+   "sha256": "9585698f761c1a0e6f4d1a9fd493212dc77022dabb2da25e4a3c74e6906f7811",
+   "bytes": 177634,
+   "counts": {
+    "documents": 16,
+    "resources": 140,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "CustomForm",
+    "DataStorage",
+    "Header",
+    "Marker",
+    "Без корпуса - 2 клеммы",
+    "Без корпуса - 3 клеммы",
+    "Без корпуса - 4 клеммы",
+    "Без корпуса - 5 клемм",
+    "Без корпуса - 6 клемм",
+    "В корпусе - 2 клеммы",
+    "В корпусе - 3 клеммы",
+    "В корпусе - 4 клеммы",
+    "В корпусе - 5 клемм",
+    "В корпусе - 6 клемм",
+    "Трансмиттер - 2 провода",
+    "Трансмиттер 2 провода"
+   ],
+   "role_group": "related_probe",
+   "status": "used_in_probe",
+   "description": "Маркер прибора КИПиА на схеме внешних (KIPpos, KIPparam, KIPplace, KIPasu, mcImplementation «В корпусе - 2 клеммы», ConnectToJB, cableFullName, cabL). Видимой подписи KIPpos нет — только марки жил; позицию на листе добавляли текстом. Использован в первой попытке r1 и пробах; в r3 графика КИП — примитивы канонического генератора.",
+   "used_in_example": "SVP_LENGTH_AUTOSPEC_r1 (архив), probe-документы; в r3 не используется",
+   "folder_path": [
+    "Схемы внешних проводок",
+    "Прибор с проводами"
+   ]
+  },
+  {
+   "mcsuid": "5246987148440947793",
+   "name": "Клеммная коробка",
+   "slug": "klemmnaya_korobka",
+   "object_class": 647,
+   "kind": "параметрический объект (McParametricObject)",
+   "folder_id": 1061,
+   "folder": "Схемы внешних проводок",
+   "changed": "2025-11-28",
+   "file": "objects/klemmnaya_korobka__5246987148440947793.database.json",
+   "sha256": "87d6ae7a3ebac1e19e007545bf4aae38a3bfa85a15ef7b517cb12d5e836a693e",
+   "bytes": 804508,
+   "counts": {
+    "documents": 3,
+    "resources": 605,
+    "tables": 1,
+    "tableColumns": 2,
+    "tableRows": 1,
+    "tableValues": 2
+   },
+   "documents": [
+    "DataStorage",
+    "ObjectForm",
+    "ObjectTemplate"
+   ],
+   "role_group": "related_probe",
+   "status": "optional_limited",
+   "description": "Параметрический объект «Клеммная коробка» (класс 647). Шаг param создаёт пустой McParametricObject: геометрии нет, свойств Pos/JBname нет — в таблицу-отчёт «Коробки соединительные» не попадает. ОПАСНО: host__paramSet с неизвестным параметром (JBname) приводил к падению nanoCAD.",
+   "used_in_example": "Исследовано; коробка JBAI02 в r3 нарисована примитивами генератора",
+   "folder_path": [
+    "Схемы внешних проводок"
+   ]
+  },
+  {
+   "mcsuid": "5079389768976474628",
+   "name": "Кабельный маркер",
+   "slug": "kabelny_marker",
+   "object_class": 648,
+   "kind": "McUMarker",
+   "folder_id": 1063,
+   "folder": "Кабель",
+   "changed": "2025-03-07",
+   "file": "objects/kabelny_marker__5079389768976474628.database.json",
+   "sha256": "5889b5df931c12709053f149f376480836f1ce5b4275ef7f4cff24af72df5a1a",
+   "bytes": 56608,
+   "counts": {
+    "documents": 10,
+    "resources": 57,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "CustomForm",
+    "DataStorage",
+    "Header",
+    "Marker",
+    "Вертикальный длинный",
+    "Вертикальный удлиненный",
+    "Горизонтальный длинный",
+    "Горизонтальный стандартный",
+    "Горизонтальный удлиненный",
+    "Стандартный"
+   ],
+   "role_group": "cable_object_markers_option",
+   "status": "optional",
+   "description": "Объектный кабельный маркер «Кабельный маркер» (выноска кабеля: PosKIP, Pos, CabName, cableFullName, cablePrefix, cabL, w1..w6, mcImplementation «Горизонтальный/Вертикальный стандартный»). Опция полной схемы: объектные выноски кабелей, с которыми связаны засечки «Длина кабеля».",
+   "used_in_example": "Опция; в r3 не включён (пометка в README/manifest)",
+   "folder_path": [
+    "Схемы внешних проводок",
+    "Кабель"
+   ]
+  },
+  {
+   "mcsuid": "6041628151032438463",
+   "name": "Кабельный маркер коробки",
+   "slug": "kabelny_marker_korobki",
+   "object_class": 648,
+   "kind": "McUMarker",
+   "folder_id": 1063,
+   "folder": "Кабель",
+   "changed": "2025-11-28",
+   "file": "objects/kabelny_marker_korobki__6041628151032438463.database.json",
+   "sha256": "a0ef29a126c0aec77863df1d32dc2d3d9bf8bd520896b05b2b61c163f5ad6215",
+   "bytes": 41178,
+   "counts": {
+    "documents": 10,
+    "resources": 8,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "CustomForm",
+    "DataStorage",
+    "Header",
+    "Marker",
+    "Вертикальный длинный",
+    "Вертикальный удлиненный",
+    "Горизонтальный длинный",
+    "Горизонтальный стандартный",
+    "Горизонтальный удлиненный",
+    "Стандартный"
+   ],
+   "role_group": "cable_object_markers_option",
+   "status": "optional",
+   "description": "Объектный кабельный маркер коробки («Кабельный маркер коробки»): Pos=JBAI…, PosKIP, cableFullName, вертикальный. Опция полной схемы.",
+   "used_in_example": "Опция; в r3 не включён",
+   "folder_path": [
+    "Схемы внешних проводок",
+    "Кабель"
+   ]
+  },
+  {
+   "mcsuid": "5779737567157818921",
+   "name": "Кабель и способ прокладки",
+   "slug": "kabel_i_sposob_prokladki",
+   "object_class": 648,
+   "kind": "McUMarker",
+   "folder_id": 1063,
+   "folder": "Кабель",
+   "changed": "2025-03-07",
+   "file": "objects/kabel_i_sposob_prokladki__5779737567157818921.database.json",
+   "sha256": "76983b20c43b22b5ad94ad0288d7b60597d78df45059456502a54c0cc5a63115",
+   "bytes": 210241,
+   "counts": {
+    "documents": 4,
+    "resources": 70,
+    "tables": 3,
+    "tableColumns": 12,
+    "tableRows": 122,
+    "tableValues": 414
+   },
+   "documents": [
+    "CustomForm",
+    "DataStorage",
+    "Header",
+    "Marker"
+   ],
+   "role_group": "cable_object_markers_option",
+   "status": "optional",
+   "description": "Маркер «Кабель и способ прокладки» (Material1Type, Material2Type, cabType, cableColor, cabL). Использовался в эталонной пробе r4_markers; опция полной схемы.",
+   "used_in_example": "Опция; в r3 не включён",
+   "folder_path": [
+    "Схемы внешних проводок",
+    "Кабель"
+   ]
+  },
+  {
+   "mcsuid": "5338861761166525758",
+   "name": "Кабель КИПиА",
+   "slug": "kabel_kipia_trace",
+   "object_class": 821,
+   "kind": "McTraceObj2 (XML-шаблон)",
+   "folder_id": 1061,
+   "folder": "Схемы внешних проводок",
+   "changed": "2025-03-07",
+   "file": "objects/kabel_kipia_trace__5338861761166525758.database.json",
+   "sha256": "35f80532a4d23cad9323d46354e8f72d964f21a03b4c9676f51cb1caca022eb8",
+   "bytes": 7287,
+   "counts": {
+    "documents": 2,
+    "resources": 2,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "ContainerInfo",
+    "Template"
+   ],
+   "role_group": "cable_object_markers_option",
+   "status": "optional",
+   "description": "XML-шаблон трассы McTraceObj2 «Кабель КИПиА» — кабельная линия для объектных маркеров и связей (проба r4_markers: 73 трассы).",
+   "used_in_example": "Опция; в r3 не используется (кабели — примитивы генератора)",
+   "folder_path": [
+    "Схемы внешних проводок"
+   ]
+  },
+  {
+   "mcsuid": "4974481704552484601",
+   "name": "Точка подключения кабеля",
+   "slug": "tochka_podklucheniya_kabelya",
+   "object_class": 820,
+   "kind": "McConnectorObj2 (XML-шаблон)",
+   "folder_id": 1063,
+   "folder": "Кабель",
+   "changed": "2025-03-07",
+   "file": "objects/tochka_podklucheniya_kabelya__4974481704552484601.database.json",
+   "sha256": "e23bf213e04441a085e4a928a7b9b1aad219b1c29030ee8ae9210aec59d3ae3a",
+   "bytes": 9886,
+   "counts": {
+    "documents": 2,
+    "resources": 2,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "ContainerInfo",
+    "Template"
+   ],
+   "role_group": "cable_object_markers_option",
+   "status": "optional",
+   "description": "XML-шаблон коннектора McConnectorObj2 «Точка подключения кабеля» — точка подключения кабеля к прибору/коробке (связи полной схемы).",
+   "used_in_example": "Опция; в r3 не используется",
+   "folder_path": [
+    "Схемы внешних проводок",
+    "Кабель"
+   ]
+  },
+  {
+   "mcsuid": "6071661467881437979",
+   "name": "Заземление (PE/FE)",
+   "slug": "zazemlenie_pe_fe",
+   "object_class": 648,
+   "kind": "McUMarker",
+   "folder_id": 1064,
+   "folder": "Заземление",
+   "changed": "2025-03-07",
+   "file": "objects/zazemlenie_pe_fe__6071661467881437979.database.json",
+   "sha256": "e3fe2d9a6921a7bd305adffa247eda779da9db4de5fe9bee2d258a0f7959242e",
+   "bytes": 244656,
+   "counts": {
+    "documents": 10,
+    "resources": 33,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "CustomForm",
+    "DataStorage",
+    "FE (слева)",
+    "FE (снизу)",
+    "FE (справа)",
+    "Header",
+    "Marker",
+    "PE (слева)",
+    "PE (снизу)",
+    "PE (справа)"
+   ],
+   "role_group": "cable_object_markers_option",
+   "status": "optional",
+   "description": "Маркер «Заземление (PE/FE)» — заземление экранов/приборов для полной схемы с объектными маркерами.",
+   "used_in_example": "Опция; в r3 не используется",
+   "folder_path": [
+    "Схемы внешних проводок",
+    "Кабель",
+    "Заземление"
+   ]
+  },
+  {
+   "mcsuid": "6129448862968939297",
+   "name": "КИП с кабелем v1",
+   "slug": "kip_s_kabelem_v1",
+   "object_class": 650,
+   "kind": "McGroup (сборка)",
+   "folder_id": 1062,
+   "folder": "Прибор с проводами",
+   "changed": "2026-01-21",
+   "file": "objects/kip_s_kabelem_v1__6129448862968939297.database.json",
+   "sha256": "88b90943a0406bd07e95344c4e4d6fa7cbb416fecec9883241813904bd528dff",
+   "bytes": 267401,
+   "counts": {
+    "documents": 5,
+    "resources": 76,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "CustomForm",
+    "CustomOptions",
+    "DataStorage",
+    "GroupBin",
+    "Parts"
+   ],
+   "role_group": "cable_object_markers_option",
+   "status": "optional",
+   "description": "Сборка McGroup «КИП с кабелем v1»: КИПиА на схеме внешних + Кабельный маркер + трасса Кабель КИПиА + Точка подключения кабеля + Длина кабеля + описание. Опция полной схемы с объектными выносками кабелей.",
+   "used_in_example": "Опция; в r3 не используется",
+   "folder_path": [
+    "Схемы внешних проводок",
+    "Прибор с проводами"
+   ]
+  },
+  {
+   "mcsuid": "5890347166962791695",
+   "name": "Коробка с 1 кабелем",
+   "slug": "korobka_s_1_kabelem",
+   "object_class": 650,
+   "kind": "McGroup (сборка)",
+   "folder_id": 1061,
+   "folder": "Схемы внешних проводок",
+   "changed": "2026-01-21",
+   "file": "objects/korobka_s_1_kabelem__5890347166962791695.database.json",
+   "sha256": "01a66ce6fc289f218d48fc18977c61d6ddd63d4d3645097d9a52bb7ebab6f589",
+   "bytes": 562852,
+   "counts": {
+    "documents": 4,
+    "resources": 46,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "CustomForm",
+    "CustomOptions",
+    "GroupBin",
+    "Parts"
+   ],
+   "role_group": "cable_object_markers_option",
+   "status": "optional",
+   "description": "Сборка McGroup «Коробка с 1 кабелем»: Клеммная коробка + Кабельный маркер коробки + трасса + Точка подключения + Заземление (FE/PE) + Кабель и способ прокладки + Длина кабеля и др. Опция полной схемы.",
+   "used_in_example": "Опция; в r3 не используется",
+   "folder_path": [
+    "Схемы внешних проводок"
+   ]
+  },
+  {
+   "mcsuid": "4926892184123249601",
+   "name": "Угловая спецификация для схемы внешних",
+   "slug": "uglovaya_spec_v1",
+   "object_class": 601,
+   "kind": "McTable (прототип таблицы-отчёта)",
+   "folder_id": 1084,
+   "folder": "Схемы внешних - старые версии",
+   "changed": "2025-03-07",
+   "file": "objects/uglovaya_spec_v1__4926892184123249601.database.json",
+   "sha256": "92932f102de8c44dcb8bdc61e730eb48e54c41e42f5d35b127f1699b48ca742b",
+   "bytes": 489554,
+   "counts": {
+    "documents": 1,
+    "resources": 2,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "role_group": "alternative_rejected",
+   "status": "rejected",
+   "description": "«Угловая спецификация для схемы внешних» (v1). Проверена: даёт канонический порядок строк, но НЕТ слотов заземления (matType11/12) и другое имя раздела принадлежностей. Дописать статические строки 48–50 формулами не удалось (вне ReportSource формулы без контекста Object пустые).",
+   "used_in_example": "Проверена и отклонена (см. LEARNING_RECORD)",
+   "folder_path": [
+    "Старые версии",
+    "Схемы внешних - старые версии"
+   ]
+  },
+  {
+   "mcsuid": "4829842146260990816",
+   "name": "Угловая спецификация для схемы внешних (ver.2)",
+   "slug": "uglovaya_spec_ver2",
+   "object_class": 601,
+   "kind": "McTable (прототип таблицы-отчёта)",
+   "folder_id": 1084,
+   "folder": "Схемы внешних - старые версии",
+   "changed": "2025-03-07",
+   "file": "objects/uglovaya_spec_ver2__4829842146260990816.database.json",
+   "sha256": "7efa3304b0f47ef7aac92c339a3eeb21b70bcc196f2581932473ffcfdd674e67",
+   "bytes": 51094,
+   "counts": {
+    "documents": 1,
+    "resources": 1,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "role_group": "alternative_rejected",
+   "status": "rejected",
+   "description": "«Угловая спецификация для схемы внешних (ver.2)». Проверена: заголовки разделов и строки материалов перемешаны.",
+   "used_in_example": "Проверена и отклонена",
+   "folder_path": [
+    "Старые версии",
+    "Схемы внешних - старые версии"
+   ]
+  },
+  {
+   "mcsuid": "5525139739717999387",
+   "name": "Перечень элементов",
+   "slug": "perechen_elementov",
+   "object_class": 601,
+   "kind": "McTable (прототип таблицы-отчёта)",
+   "folder_id": 1061,
+   "folder": "Схемы внешних проводок",
+   "changed": "2025-03-07",
+   "file": "objects/perechen_elementov__5525139739717999387.database.json",
+   "sha256": "f24d223750aed763fae08bbb2dce24d29ff2834334b124bf93140330efeb06ca",
+   "bytes": 270451,
+   "counts": {
+    "documents": 1,
+    "resources": 2,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "role_group": "alternative_rejected",
+   "status": "rejected",
+   "description": "«Перечень элементов» (22 источника). Проверена: кабели не суммируются (4 отдельные строки), нет рукавов/вводов/заземления.",
+   "used_in_example": "Проверена и отклонена",
+   "folder_path": [
+    "Схемы внешних проводок"
+   ]
+  },
+  {
+   "mcsuid": "6235818812692995857",
+   "name": "Угловая спецификация схем внешних",
+   "slug": "uglovaya_spec_shem_vneshnih",
+   "object_class": 601,
+   "kind": "McTable (прототип таблицы-отчёта)",
+   "folder_id": 1084,
+   "folder": "Схемы внешних - старые версии",
+   "changed": "2025-03-07",
+   "file": "objects/uglovaya_spec_shem_vneshnih__6235818812692995857.database.json",
+   "sha256": "8e4ce3eca2f69776fb52144922e28182d4dff6cf01874d77dc5255bb746e9940",
+   "bytes": 648818,
+   "counts": {
+    "documents": 1,
+    "resources": 2,
+    "tables": 0,
+    "tableColumns": 0,
+    "tableRows": 0,
+    "tableValues": 0
+   },
+   "documents": [
+    "McTablePrototype_ver3"
+   ],
+   "role_group": "alternative_rejected",
+   "status": "rejected",
+   "description": "«Угловая спецификация схем внешних». Проверена: без заголовков разделов и без заземления.",
+   "used_in_example": "Проверена и отклонена",
+   "folder_path": [
+    "Старые версии",
+    "Схемы внешних - старые версии"
+   ]
+  }
+ ],
+ "not_published_here": []
+}

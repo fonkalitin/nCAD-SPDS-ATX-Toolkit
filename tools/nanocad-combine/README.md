@@ -21,6 +21,8 @@
 
 Сохранены инструменты исходного моста. Дополнительные операции чтения объекта, таблиц и поиска используют `PRPR_APISTART_NC`. Создание обычной геометрии доступно через `CAD create_entities`. Текущий SPDS подстек в основном читает штатные объекты и таблицы. Полный набор типизированных создателей для семейств СПДС и всех CustomEntity ещё не реализован.
 
+JSON-снимки БД СПДС доступны как `spds__snapshot.*` (`spds_snapshots.py`): `catalog`/`inspect`/`validate` читают снимки без nanoCAD и БД, `export` снимает из PostgreSQL только `SELECT`, `restore` пишет в БД только с `confirm=true` и явной `database` (`dryRun=true` без записи). Описание — [knowledge/mcp/README.md](../../knowledge/mcp/README.md), CLI — [tools/spds_db/README.md](../spds_db/README.md).
+
 ## Проверки
 
 Из корня репозитория запустите python -m unittest discover -s . -p test_gateway.py для проверки маршрутизации без CAD. Отдельный ATX MCP протокол и границы записи проверяются командой python -m unittest discover -s tools/nanocad-combine -p test_atx_server.py. Сборка `PRPR_APISTART_NC` требует доступного `nanoCAD` SDK. Нативное создание следует дополнительно проверить в `nanoCAD` на копии DWG.

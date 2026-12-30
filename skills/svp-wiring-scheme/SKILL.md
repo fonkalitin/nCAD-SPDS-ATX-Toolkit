@@ -115,5 +115,10 @@ $py = "runtime\nc2-venv\Scripts\python.exe"
   (количества/единицы/примечания остаются динамическими: `summ(Object.matTypeNL)`); правка
   сгенерированных строк `ReportData` 80..87 не держится — `reporttrigger`/reopen её
   перезаписывают. Пример сборки такого листа — `examples/svp/svp_length_autospec/README.md`;
-  шаблоны БД (`.mcdi`) в репозитории отсутствуют — нужна локальная БД элементов nanoCAD СПДС
-  (каталог MCSUID — `knowledge/atx/etalon/spds_db_svp_templates.json`).
+  шаблоны БД приложены JSON-снимками в [spds_db_templates/README.md](../../examples/svp/svp_length_autospec/spds_db_templates/README.md)
+  (16 объектов, включая Tables/TableColumns/TableRows/TableValues) и восстанавливаются в
+  новую/изолированную БД инструментом `tools/spds_db/snapshot_restore.py` или MCP
+  `spds__snapshot.restore` (каталог/чтение/проверка — `spds__snapshot.catalog|inspect|validate`,
+  см. [knowledge/mcp/README.md](../../knowledge/mcp/README.md)); `.mcdi`
+  не обязателен (при необходимости — host-экспорт из UI nanoCAD); каталог MCSUID —
+  `knowledge/atx/etalon/spds_db_svp_templates.json`.
