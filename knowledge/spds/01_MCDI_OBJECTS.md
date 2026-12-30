@@ -145,7 +145,7 @@ target.Import(mcdiFilePath);
 
 Шаблон: [`templates/07_MCDI_Database_Import.cs`](templates/07_MCDI_Database_Import.cs)
 
-В API загрузчика и MCP есть штатные обёртки нативных методов: `POST /api/spdsDbImportMcdi` (`Folder.Import`) и `POST /api/spdsDbExportMcdi` (`Element.Export`) в `PRPR_APISTART_NC/src/SpdsMcdiCommands.cs`; MCP-инструменты `spds__mcdi.import`/`spds__mcdi.export` ([knowledge/mcp/README.md](../mcp/README.md)). Импорт требует `confirmDatabase=true` и только локальную/изолированную БД; экспорт не перезаписывает файл без `overwrite=true`; `.mcdi` в репозиторий не коммитить. C#-сборка проверена, host-приёмка в nanoCAD ещё не выполнялась.
+В API загрузчика и MCP есть штатные обёртки нативных методов: `POST /api/spdsDbImportMcdi` (`Folder.Import`) и `POST /api/spdsDbExportMcdi` (`Element.Export`) в `PRPR_APISTART_NC/src/SpdsMcdiCommands.cs`; MCP-инструменты `spds__mcdi.import`/`spds__mcdi.export` ([knowledge/mcp/README.md](../mcp/README.md)). Импорт требует `confirmDatabase=true` и только локальную/изолированную БД; экспорт не перезаписывает файл без `overwrite=true`; `.mcdi` в репозиторий не коммитить. C#-сборка и host-приёмка в nanoCAD 26 выполнены 30.12.2026 на копии БД: экспорт `.mcdi` 311 588 байт → импорт восстановил MCSUID, 10 документов, 1708 ресурсов и таблицы 2/2/21/21 → повторный экспорт 311 588 байт.
 
 Рабочий объект читается из базы элементов СПДС и из контейнера `.mcdi`.
 

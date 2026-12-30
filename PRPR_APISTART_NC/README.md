@@ -54,7 +54,7 @@ NETLOAD  …\PRPR_APISTART_NC\dist\PRPR_APISTART_NC.dll
 | `POST /api/spdsDbImportMcdi` | `{path, folder?, createFolder?, confirmDatabase:true}` | `Folder.Import`: импорт `.mcdi` в текущую БД; `path`/`folder`/`bytes`/`sha256`/`createdFolders`/`elementsBefore`/`elementsAfter` |
 | `POST /api/spdsDbExportMcdi` | `{mcsuid, path, overwrite?}` | `Element.Export`: запись `.mcdi` через временный файл; `mcsuid`/`elementName`/`path`/`bytes`/`sha256`/`lookup` |
 
-Импорт `.mcdi` требует `confirmDatabase=true` и пишет в текущую БД элементов СПДС (только локальная/изолированная БД; штатную не перезаписывать). Экспорт не перезаписывает существующий `.mcdi` без `overwrite=true`. MCP-обёртки — `spds__mcdi.import`/`spds__mcdi.export` ([knowledge/mcp/README.md](../knowledge/mcp/README.md)); host-приёмка в nanoCAD не выполнялась.
+Импорт `.mcdi` требует `confirmDatabase=true` и пишет в текущую БД элементов СПДС (только локальная/изолированная БД; штатную не перезаписывать). Экспорт не перезаписывает существующий `.mcdi` без `overwrite=true`. MCP-обёртки — `spds__mcdi.import`/`spds__mcdi.export` ([knowledge/mcp/README.md](../knowledge/mcp/README.md)); host-приёмка в nanoCAD 26 выполнена 30.12.2026 на копии БД (экспорт 311 588 байт → импорт → повторный экспорт 311 588 байт).
 
 `id` = `McObjectId.Handle` текущего документа. Имя базы PostgreSQL сверять с установленным продуктом; учебные умолчания стенда не переносить как константу API.
 

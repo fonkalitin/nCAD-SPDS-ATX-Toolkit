@@ -23,7 +23,7 @@
 
 JSON-снимки БД СПДС доступны как `spds__snapshot.*` (`spds_snapshots.py`): `catalog`/`inspect`/`validate` читают снимки без nanoCAD и БД, `export` снимает из PostgreSQL только `SELECT`, `restore` пишет в БД только с `confirm=true` и явной `database` (`dryRun=true` без записи). Описание — [knowledge/mcp/README.md](../../knowledge/mcp/README.md), CLI — [tools/spds_db/README.md](../spds_db/README.md).
 
-Нативный импорт/экспорт `.mcdi` доступен как `spds__mcdi.import`/`spds__mcdi.export` (`spds_mcdi.py`) через маршруты `spdsDbImportMcdi`/`spdsDbExportMcdi` загрузчика `PRPR_APISTART_NC`. Импорт требует `confirm=true` и `confirmDatabase=true`, только для новой/изолированной БД; экспорт требует `confirm=true` и не перезаписывает файл без `overwrite=true`. Host-приёмка в nanoCAD не выполнялась (нужна перезагрузка обновлённой DLL). Подробности — [knowledge/mcp/README.md](../../knowledge/mcp/README.md).
+Нативный импорт/экспорт `.mcdi` доступен как `spds__mcdi.import`/`spds__mcdi.export` (`spds_mcdi.py`) через маршруты `spdsDbImportMcdi`/`spdsDbExportMcdi` загрузчика `PRPR_APISTART_NC`. Импорт требует `confirm=true` и `confirmDatabase=true`, только для новой/изолированной БД; экспорт требует `confirm=true` и не перезаписывает файл без `overwrite=true`. Host-приёмка в nanoCAD 26 выполнена 30.12.2026 на копии БД (экспорт 311 588 байт → импорт → повторный экспорт 311 588 байт). Подробности — [knowledge/mcp/README.md](../../knowledge/mcp/README.md).
 
 ## Проверки
 
