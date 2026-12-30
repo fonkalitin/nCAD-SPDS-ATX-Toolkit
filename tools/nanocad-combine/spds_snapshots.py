@@ -430,8 +430,13 @@ def _totals(entries: list[dict[str, Any]]) -> dict[str, int]:
     return totals
 
 
+def _default_index() -> Path:
+    env_path = os.environ.get("SPDS_SNAPSHOT_INDEX")
+    return _resolve(env_path) if env_path else DEFAULT_INDEX
+
+
 def catalog(path: str | None = None, role_group: str | None = None, include_objects: bool = True) -> dict[str, Any]:
-    target = _resolve(path) if path else DEFAULT_INDEX
+    target = _resolve(path) if path else _default_index()
     if not target.is_file():
         raise ValueError(f"каталог снимков не найден: {target}. Укажите path к index.json.")
     data = json.loads(target.read_text(encoding="utf-8"))
@@ -454,7 +459,14 @@ def catalog(path: str | None = None, role_group: str | None = None, include_obje
     if role_group:
         result["roleGroup"] = role_group
     if include_objects:
-        result["objects"] = objects
+        enriched = []
+        for obj in objects:
+            item = dict(obj)
+            rel = item.get("file")
+            if rel:
+                item["snapshotPath"] = str((target.parent / rel).resolve())
+            enriched.append(item)
+        result["objects"] = enriched
     return result
 
 

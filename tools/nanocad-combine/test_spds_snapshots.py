@@ -75,13 +75,15 @@ class SpdsSnapshotsTests(unittest.TestCase):
                 "counts": {"objects": 2, "bytes": 10},
                 "role_groups": {"core": "ядро"},
                 "objects": [
-                    {"mcsuid": "1", "name": "A", "role_group": "core"},
+                    {"mcsuid": "1", "name": "A", "role_group": "core", "file": "objects/a.json"},
                     {"mcsuid": "2", "name": "B", "role_group": "alternative_rejected"},
                 ],
             }, ensure_ascii=False), encoding="utf-8")
             data = spds_snapshots.call_tool("snapshot.catalog", {"path": str(index)})[0]
             self.assertTrue(data["ok"])
             self.assertEqual(data["objectCount"], 2)
+            self.assertTrue(data["objects"][0]["snapshotPath"].endswith("objects\\a.json") or
+                            data["objects"][0]["snapshotPath"].endswith("objects/a.json"))
             core = spds_snapshots.catalog(str(index), role_group="core")
             self.assertEqual(core["objectCount"], 1)
             self.assertEqual(core["objects"][0]["mcsuid"], "1")

@@ -11461,12 +11461,12 @@
     },
     {
       "path": "tools/nanocad-combine/spds_snapshots.py",
-      "sha256": "8cc452aa68adbb6ce529c4f5a79425b83cba90ab51b3e846142ac8b3aaebe487",
+      "sha256": "8a6c2bfa3fe4bda5d1186bb35e97db14730ed127d5d50277fe835c281a640bfb",
       "origin": "authored_product_content"
     },
     {
       "path": "tools/nanocad-combine/test_spds_snapshots.py",
-      "sha256": "00ac17c70b23616f9123333b96d27a3d4c28da20d0b7a7591ef5d442969a7450",
+      "sha256": "4f8548b2077bf23dce8fc1efd77ace315215f6f782f9b304b1e9e3134f6bb42b",
       "origin": "authored_product_content"
     }
   ]
