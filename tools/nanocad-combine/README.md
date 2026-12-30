@@ -23,6 +23,8 @@
 
 JSON-снимки БД СПДС доступны как `spds__snapshot.*` (`spds_snapshots.py`): `catalog`/`inspect`/`validate` читают снимки без nanoCAD и БД, `export` снимает из PostgreSQL только `SELECT`, `restore` пишет в БД только с `confirm=true` и явной `database` (`dryRun=true` без записи). Описание — [knowledge/mcp/README.md](../../knowledge/mcp/README.md), CLI — [tools/spds_db/README.md](../spds_db/README.md).
 
+Нативный импорт/экспорт `.mcdi` доступен как `spds__mcdi.import`/`spds__mcdi.export` (`spds_mcdi.py`) через маршруты `spdsDbImportMcdi`/`spdsDbExportMcdi` загрузчика `PRPR_APISTART_NC`. Импорт требует `confirm=true` и `confirmDatabase=true`, только для новой/изолированной БД; экспорт требует `confirm=true` и не перезаписывает файл без `overwrite=true`. Host-приёмка в nanoCAD не выполнялась (нужна перезагрузка обновлённой DLL). Подробности — [knowledge/mcp/README.md](../../knowledge/mcp/README.md).
+
 ## Проверки
 
 Из корня репозитория запустите python -m unittest discover -s . -p test_gateway.py для проверки маршрутизации без CAD. Отдельный ATX MCP протокол и границы записи проверяются командой python -m unittest discover -s tools/nanocad-combine -p test_atx_server.py. Сборка `PRPR_APISTART_NC` требует доступного `nanoCAD` SDK. Нативное создание следует дополнительно проверить в `nanoCAD` на копии DWG.

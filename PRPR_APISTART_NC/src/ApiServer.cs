@@ -471,6 +471,12 @@ namespace SpdsApiNc
                 case "/api/spdsDbBounce":
                     if (method != "POST") throw new InvalidOperationException("POST required");
                     return _ui.Invoke(() => SpdsDbCommands.Bounce(Json.Str(req, "db"), Json.Str(req, "alt")));
+                case "/api/spdsDbImportMcdi":
+                    if (method != "POST") throw new InvalidOperationException("POST required");
+                    return _ui.Invoke(() => SpdsMcdiCommands.Import(req));
+                case "/api/spdsDbExportMcdi":
+                    if (method != "POST") throw new InvalidOperationException("POST required");
+                    return _ui.Invoke(() => SpdsMcdiCommands.Export(req));
                 default:
                     throw new InvalidOperationException("Неизвестный путь: " + path);
             }

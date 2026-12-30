@@ -32,6 +32,7 @@ INK = "#071018"
 WRITE_MARKS = (
     "create", "modify", "delete", "set", "save", "move", "copy", "insert",
     "book.build", "native", "erase", "write", "apply", "rebuild", "restore",
+    "mcdi.import", "mcdi.export",
 )
 HISTORY_BYTES = 1_500_000
 HISTORY_ROWS = 280
@@ -68,6 +69,8 @@ def describe_tool(name):
         "snapshot.validate": "Проверка JSON-снимка БД СПДС",
         "snapshot.export": "Экспорт JSON-снимка БД СПДС",
         "snapshot.restore": "Восстановление JSON-снимка БД СПДС",
+        "mcdi.import": "Импорт MCDI в БД СПДС",
+        "mcdi.export": "Экспорт MCDI из БД СПДС",
     }
     if key in labels:
         return labels[key]

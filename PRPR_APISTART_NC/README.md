@@ -33,7 +33,7 @@ NETLOAD  …\PRPR_APISTART_NC\dist\PRPR_APISTART_NC.dll
 другое имя сборки, грузится параллельно и занимает порт 8734 (старый сервер сначала
 `PRPR_APISTOP_NC`).
 
-## Эндпоинты чтения
+## Эндпоинты
 
 | Путь | Тело | Возвращает |
 |------|------|-----------|
@@ -51,6 +51,10 @@ NETLOAD  …\PRPR_APISTART_NC\dist\PRPR_APISTART_NC.dll
 | `POST /api/dumpAll` | `{limit?, props?}` | bulk |
 | `POST /api/spdsDbBounce` | `{db?, alt?}` | `SetParam(alt,9)`→`SetParam(db,9)` — сброс кэша форм после SQL MainForm |
 | `POST /api/spdsDbReselect` | `{db?}` | `SetParam(db,9)` |
+| `POST /api/spdsDbImportMcdi` | `{path, folder?, createFolder?, confirmDatabase:true}` | `Folder.Import`: импорт `.mcdi` в текущую БД; `path`/`folder`/`bytes`/`sha256`/`createdFolders`/`elementsBefore`/`elementsAfter` |
+| `POST /api/spdsDbExportMcdi` | `{mcsuid, path, overwrite?}` | `Element.Export`: запись `.mcdi` через временный файл; `mcsuid`/`elementName`/`path`/`bytes`/`sha256`/`lookup` |
+
+Импорт `.mcdi` требует `confirmDatabase=true` и пишет в текущую БД элементов СПДС (только локальная/изолированная БД; штатную не перезаписывать). Экспорт не перезаписывает существующий `.mcdi` без `overwrite=true`. MCP-обёртки — `spds__mcdi.import`/`spds__mcdi.export` ([knowledge/mcp/README.md](../knowledge/mcp/README.md)); host-приёмка в nanoCAD не выполнялась.
 
 `id` = `McObjectId.Handle` текущего документа. Имя базы PostgreSQL сверять с установленным продуктом; учебные умолчания стенда не переносить как константу API.
 

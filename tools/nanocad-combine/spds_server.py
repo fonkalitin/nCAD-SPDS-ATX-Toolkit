@@ -6,6 +6,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import blocks_markers
+import spds_mcdi
 import spds_snapshots
 
 path = Path(__file__).resolve().parents[1] / "nanocad-mcp" / "server.py"
@@ -50,6 +51,7 @@ EXTRA.append({"name": "spds.review.overlay.clear", "description": "Clear red rev
               "inputSchema": bridge_module.obj_schema()})
 EXTRA.extend(blocks_markers.TOOLS)
 EXTRA.extend(spds_snapshots.TOOLS)
+EXTRA.extend(spds_mcdi.TOOLS)
 
 
 def main():
@@ -77,6 +79,12 @@ def main():
                         continue
                     if name in spds_snapshots.TOOL_NAMES:
                         result, wrote = spds_snapshots.call_tool(name, args)
+                        output = bridge_module.tool_result(result, wrote)
+                        response = {"jsonrpc": "2.0", "id": msg.get("id"), "result": output}
+                        print(json.dumps(response, ensure_ascii=False), flush=True)
+                        continue
+                    if name in spds_mcdi.TOOL_NAMES:
+                        result, wrote = spds_mcdi.call_tool(name, args, bridge.post)
                         output = bridge_module.tool_result(result, wrote)
                         response = {"jsonrpc": "2.0", "id": msg.get("id"), "result": output}
                         print(json.dumps(response, ensure_ascii=False), flush=True)

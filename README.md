@@ -30,7 +30,8 @@
 - скрипты первого запуска, навыки, знания и учебные примеры;
 - учебные листы схем внешних со составом, DXF A2 и PNG;
 - учебные отчёты проверки, JSON-шаблоны и черновики документов марки;
-- JSON-снимки 16 шаблонов БД СПДС ([spds_db_templates](examples/svp/svp_length_autospec/spds_db_templates/README.md)), CLI `tools/spds_db/snapshot_export.py` / `snapshot_restore.py` и MCP `spds__snapshot.catalog|inspect|validate|export|restore` ([knowledge/mcp/README.md](knowledge/mcp/README.md)) для переноса БД → JSON → БД (Elements, Documents, Resources, Tables/TableColumns/TableRows/TableValues; проверены SQL round-trip и MCP на отдельной чистой БД, host-приёмка не заявлена).
+- JSON-снимки 16 шаблонов БД СПДС ([spds_db_templates](examples/svp/svp_length_autospec/spds_db_templates/README.md)), CLI `tools/spds_db/snapshot_export.py` / `snapshot_restore.py` и MCP `spds__snapshot.catalog|inspect|validate|export|restore` ([knowledge/mcp/README.md](knowledge/mcp/README.md)) для переноса БД → JSON → БД (Elements, Documents, Resources, Tables/TableColumns/TableRows/TableValues; проверены SQL round-trip и MCP на отдельной чистой БД, host-приёмка не заявлена);
+- нативные маршруты `POST /api/spdsDbImportMcdi` / `spdsDbExportMcdi` и MCP `spds__mcdi.import|export` для `.mcdi` через `Folder.Import`/`Element.Export` (C#-сборка и unit-тесты MCP; host-приёмка в nanoCAD не выполнялась; `.mcdi` не публикуются).
 
 Отдельно ставятся nanoCAD 26 x64 и модуль СПДС. SDK и host-библиотеки берутся из установленного продукта. Исходники заказчика и комплекты с шифром объекта в поставку не входят.
 

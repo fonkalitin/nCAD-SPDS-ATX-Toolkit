@@ -210,6 +210,7 @@ class NanoCadBridge:
             "tableCreate", "tableCellsSet", "formatCreate", "formatFieldsSet", "formatNames", "zoomExtents", "svpNative",
             "blockCreate", "blockInsert", "blockSetAttributes", "blockInspect", "getConnected",
             "documentList", "documentClose", "copyObjects",
+            "spdsDbImportMcdi", "spdsDbExportMcdi",
         }:
             raise BridgeError("endpoint is not allowlisted")
         request = Request(

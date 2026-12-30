@@ -94,6 +94,7 @@ documentClose w path:s! save:b discard:b
 copyObjects w sourcePath:s! targetPath:s! ids:a! dx:n dy:n
 invokeRect w id:i! method:s! row:i! col:i!
 groupProbe r id:i! row:i
+cellAlign w id:i! row:i! col:i! h:s
 cellBorder w id:i! row:i! col:i! side:s weight:i
 rowBorder w id:i! row:i! side:s weight:i
 rowHeightSet w id:i! row:i! h:n!
@@ -112,6 +113,8 @@ cornerMatRenumber w dryRun:b
 cornerSpecHeal w dryRun:b byCodeMat:b
 spdsDbReselect w db:s
 spdsDbBounce w db:s alt:s
+spdsDbImportMcdi w path:s! folder:s createFolder:b confirmDatabase:b!
+spdsDbExportMcdi w mcsuid:i! path:s! overwrite:b
 '''
 TYPES = {'i': {'type': 'integer'}, 'n': {'type': 'number'}, 's': {'type': 'string'},
          'b': {'type': 'boolean'}, 'a': {'type': 'array', 'items': {'type': 'integer'}}, 'v': {}}

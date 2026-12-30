@@ -63,6 +63,7 @@ for line in sys.stdin:
             self.assertTrue({
                 "spds__snapshot.catalog", "spds__snapshot.inspect", "spds__snapshot.validate",
                 "spds__snapshot.export", "spds__snapshot.restore",
+                "spds__mcdi.import", "spds__mcdi.export",
             }.issubset(gateway.routes))
         finally:
             gateway.close()

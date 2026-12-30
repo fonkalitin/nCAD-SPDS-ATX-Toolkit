@@ -57,3 +57,19 @@
 ```
 
 `spds__snapshot.restore` — запись в БД: только новая/изолированная БД или копия под новым MCSUID, штатную БД не перезаписывать; `dryRun=true` проверяет без записи. Правила — [37_DATABASE_TEMPLATE_POLICY.md](../spds/37_DATABASE_TEMPLATE_POLICY.md), пример и результаты проверки — [spds_db_templates](../../examples/svp/svp_length_autospec/spds_db_templates/README.md). После изменения Python-сервера шлюза перезапустите процесс `gateway_http.py` (не nanoCAD).
+
+## MCDI: нативный импорт и экспорт
+
+Инструменты подключены в `tools/nanocad-combine/spds_mcdi.py` к бэкенду `spds`; в шлюзе доступны как `spds__mcdi.import` и `spds__mcdi.export`. Они вызывают нативные маршруты `POST /api/spdsDbImportMcdi` и `POST /api/spdsDbExportMcdi` загрузчика `PRPR_APISTART_NC` (`PRPR_APISTART_NC/src/SpdsMcdiCommands.cs`).
+
+| Инструмент | Назначение | Запись |
+|---|---|---|
+| `spds__mcdi.import` | Импортировать локальный `.mcdi` в текущую БД элементов СПДС через `Folder.Import`: `path`, `folder` (пусто/`root` — корень), `createFolder` | да: `confirm=true` и `confirmDatabase=true` |
+| `spds__mcdi.export` | Экспортировать элемент по `mcsuid` в бинарный `.mcdi` через `Element.Export`: `path`, `overwrite`; возвращает `bytes`, `sha256`, `elementName`, `lookup` | да: `confirm=true`; существующий файл — только с `overwrite=true` |
+
+```json
+{"name": "spds__mcdi.export", "arguments": {"mcsuid": 5867240038996249724, "path": "runtime/exports/dlina_kabelya.mcdi", "confirm": true}}
+{"name": "spds__mcdi.import", "arguments": {"path": "runtime/projects/demo/run1/template.mcdi", "folder": "Тест", "confirm": true, "confirmDatabase": true}}
+```
+
+Низкоуровневые маршруты также доступны как `host__spdsDbImportMcdi` и `host__spdsDbExportMcdi`. Импорт пишет в текущую БД соединения nanoCAD: только новая/изолированная БД, штатную не перезаписывать; `Folder.Import` может обновлять элемент с тем же MCSUID. Экспорт пишет файл через временный `.tmp.mcdi` и проверяет непустой результат; при `overwrite=false` существующий файл не перезаписывается. `.mcdi` в репозиторий не коммитить. Реализация и C#-сборка проверены; **host-приёмка в nanoCAD (реальный импорт/экспорт и round-trip) ещё не выполнялась** — после обновления DLL нужен перезапуск nanoCAD. Правила — [37_DATABASE_TEMPLATE_POLICY.md](../spds/37_DATABASE_TEMPLATE_POLICY.md), контейнер — [01_MCDI_OBJECTS.md](../spds/01_MCDI_OBJECTS.md).
